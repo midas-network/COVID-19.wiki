@@ -178,7 +178,7 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 13 February 2020 - [Lin Q, Hu T, Zhou X-H. Estimating the daily trend in the size of COVID-19 infected population in Wuhan. medRxiv. February 2020:2020.02.12.20022277.](https://doi.org/10.1101/2020.02.12.20022277)
 
-13 February 2020 - [Liu T, Hu J, Kang M, et al. Time-varying transmission dynamics of Novel Coronavirus Pneumonia in China. bioRxiv. February 2020:2020.01.25.919787.](https://doi.org/:10.1101/2020.01.25.919787)
+13 February 2020 - [Liu T, Hu J, Kang M, et al. Time-varying transmission dynamics of Novel Coronavirus Pneumonia in China. bioRxiv. February 2020:2020.01.25.919787.](https://doi.org/10.1101/2020.01.25.919787)
 
 13 February 2020 - [Liu Y, Gayle AA, Wilder-Smith A, Rocklöv J. The reproductive number of COVID-19 is higher compared to SARS coronavirus. J Travel Med. February 2020.](https://doi.org/10.1093/jtm/taaa021)
 
@@ -528,7 +528,7 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 24 January 2020 - [Huang C, Wang Y, Li X, et al. Clinical features of patients infected with 2019 novel coronavirus in Wuhan , China. Lancet. 2020;6736(20):1-10.](https://doi.org/10.1016/S0140-6736(20)30183-5)
 
-24 January 2020 - [Zhu N, Zhang D, Wang W, et al. A Novel Coronavirus from Patients with Pneumonia in China, 2019. N Engl J Med. 2020:NEJMoa2001017.](https://doi.org/10.1056/NEJNEJMoa2001017)
+24 January 2020 - [Zhu N, Zhang D, Wang W, et al. A Novel Coronavirus from Patients with Pneumonia in China, 2019. N Engl J Med. 2020:NEJMoa2001017.](https://doi.org/10.1056/NEJMoa2001017)
 
 28 January 2020 - Linton NM, Kobayashi T, Yang Y, et al. Epidemiological characteristics of novel coronavirus infection: A statistical analysis of publicly available case data. medRxiv. 2020:2020.01.26.20018754.
 - [Review, Outbreak Science PREreview](https://outbreaksci.prereview.org/10.1101/2020.01.26.20018754)
@@ -755,7 +755,7 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 7 February 2020 - [Xiao S-Y, Wu Y, Liu H. Evolving status of the 2019 novel coronavirus Infection: proposal of conventional serologic assays for disease diagnosis and infection monitoring [Commentary/Review]. J Med Virol. February 2020:10.1002/jmv.25702.](https://doi.org/10.1002/jmv.25702)
 
-10 February 2020 - [Coutard B, Valle C, de Lamballerie X, Canard B, Seidah NG, Decroly E. The spike glycoprotein of the new coronavirus 2019-nCoV contains a furin-like cleavage site absent in CoV of the same clade. Antiviral Res. 2020;176:104742.](https://doi.org10.1016/j.antiviral.2020.104742)
+10 February 2020 - [Coutard B, Valle C, de Lamballerie X, Canard B, Seidah NG, Decroly E. The spike glycoprotein of the new coronavirus 2019-nCoV contains a furin-like cleavage site absent in CoV of the same clade. Antiviral Res. 2020;176:104742.](https://doi.org/10.1016/j.antiviral.2020.104742)
 
 10 February - [Zhang L, Lin D, Kusov Y, et al. Alpha-ketoamides as broad-spectrum inhibitors of coronavirus and enterovirus replication. bioRxiv. January 2020:2020.02.10.936898.](https://doi.org/10.1101/2020.02.10.936898)
 
