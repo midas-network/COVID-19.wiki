@@ -983,6 +983,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 9 February 2020 - [Chinese Society of Extracorporeal Life Support. _Recommendations on extracorporeal life support for critically ill patients with novel coronavirus pneumonia_. Zhonghua Jie He He Hu Xi Za Zhi. 2020;43(0):E009.](https://doi.org/10.3760/cma.j.issn.1001-0939.2020.0009)
 
+9 February 2020 - [Society of Pediatrics CMA, Editorial Board CJ of P. _Recommendations for the diagnosis, prevention and control of the 2019 novel coronavirus infection in children (first interim edition)_. Zhonghua er ke za zhi = Chinese J Pediatr. 2020;58(0):E004.](https://doi.org/10.3760/cma.j.issn.0578-1310.2020.0004)
+
 9 February 2020 - [Zhang MC, Xie HT, Xu KK, Cao Y. _Suggestions for disinfection of ophthalmic examination equipment and protection  of ophthalmologist against 2019 novel coronavirus infection_. Zhonghua Yan Ke Za Zhi. 2020;56(0):E001.](https://doi.org/10.3760/cma.j.issn.0412-4081.2020.0001)
 
 11 February 2020 - [Swerdlow DL, Finelli L. Preparation for Possible Sustained Transmission of 2019 Novel Coronavirus. JAMA. February 2020.](https://doi.org/10.1001/jama.2020.1960)
