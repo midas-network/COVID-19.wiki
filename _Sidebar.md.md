@@ -1,7 +1,0 @@
-* [Home](https://github.com/midas-network/COVID-19/wiki)
-* [Data](https://github.com/midas-network/COVID-19/wiki/Data)
-    + [Curation status](https://github.com/midas-network/COVID-19/wiki/Data:-Curation-status)
-    + [Data description](https://github.com/midas-network/COVID-19/wiki/Data:-Data-description)
-* [Documents](https://github.com/midas-network/COVID-19/wiki/Documents)
-* [Information for Contributors](https://github.com/midas-network/COVID-19/wiki/Information-for-Contributors)
-* [Software Tools](https://github.com/midas-network/COVID-19/wiki/Software-Tools)
