@@ -9,7 +9,7 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 ## Curation tracking table
 
 |Country|Collection|Source_url|Format|Curation_status|Extraction_status|Notes|
-|--|--|------|--|---|---|---|
+|--|--|---------|--|---|---|---|
 |Australia|NA|NA|NA|not started|NA||
 |Belgium|NA|NA|NA|not started|NA||
 |Cambodia|moh_situation_updates|[Cambodia Ministry of Heath CDC department](http://www.cdcmoh.gov.kh/448-1-2019-ncov)|PDF and TXT|not updated|not started||
