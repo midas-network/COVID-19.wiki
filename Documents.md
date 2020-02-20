@@ -186,7 +186,9 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 16 February 2020 - [Peng L, Yang W, Zhang D, Zhuge C, Hong L. Epidemic analysis of COVID-19 in China by dynamical modeling. February 2020. http://arxiv.org/abs/2002.06563.](http://arxiv.org/abs/2002.06563)
 
-17 February 2020 - [Jung S, Akhmetzhanov AR, Hayashi K, et al. Real time estimation of the risk of death from novel coronavirus (2019-nCoV) infection: Inference using exported cases. medRxiv. February 2020:2020.01.29.20019547.](https://doi.org/10.1101/2020.01.29.20019547)
+17 February 2020 - Jung S, Akhmetzhanov AR, Hayashi K, et al. Real time estimation of the risk of death from novel coronavirus (2019-nCoV) infection: Inference using exported cases. medRxiv. February 2020:2020.01.29.20019547.
+- [medRxiv](https://doi.org/10.1101/2020.01.29.20019547)
+- [Journal of Clinical Medicine](https://www.mdpi.com/2077-0383/9/2/523)
 
 17 February 2020 - [Keeling MJ, Hollingsworth TD, Read JM. The Efficacy of Contact Tracing for the Containment of the 2019 Novel Coronavirus (COVID-19). medRxiv. February 2020:2020.02.14.20023036.](https://doi.org/10.1101/2020.02.14.20023036)
 
@@ -406,7 +408,9 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 17 February 2020 - [Du Z, Wang L, Cauchemez S, et al. ​Risk of 2019 novel coronavirus importations throughout China prior to the Wuhan quarantine. medRxiv. 2020;(Jan 30):1-32.](https://doi.org/10.1101/2020.01.28.20019299)
 
-17 February 2020 - [Jung S, Akhmetzhanov AR, Hayashi K, et al. Real time estimation of the risk of death from novel coronavirus (2019-nCoV) infection: Inference using exported cases. medRxiv. February 2020:2020.01.29.20019547.](https://doi.org/10.1101/2020.01.29.20019547)
+17 February 2020 - Jung S, Akhmetzhanov AR, Hayashi K, et al. Real time estimation of the risk of death from novel coronavirus (2019-nCoV) infection: Inference using exported cases. medRxiv. February 2020:2020.01.29.20019547.
+- [medRxiv](https://doi.org/10.1101/2020.01.29.20019547)
+- [Journal of Clinical Medicine](https://www.mdpi.com/2077-0383/9/2/523)
 
 17 February 2020 - [Keeling MJ, Hollingsworth TD, Read JM. The Efficacy of Contact Tracing for the Containment of the 2019 Novel Coronavirus (COVID-19). medRxiv. February 2020:2020.02.14.20023036.](https://doi.org/10.1101/2020.02.14.20023036)
 
@@ -437,6 +441,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 18 February 2020 - [Zhou G, Chi C. A model simulation study on effects of intervention measures in Wuhan COVID-19 epidemic. medRxiv. February 2020:2020.02.14.20023168.](https://doi.org/10.1101/2020.02.14.20023168)
 
 19 February 2020 - [Ryu S, Ali ST, Lim J, Chun BC. The estimate of infected individuals of the 2019-Novel Coronavirus in South Korea by incoming international students from the countries of risk of 2019-Novel Coronavirus: a simulation study. medRxiv. February 2020:2020.02.15.20023234.](https://doi.org/10.1101/2020.02.15.20023234)
+
+19 February 2020 - [Wu K, Zheng J, Chen J. Utilize State Transition Matrix Model to Predict the Novel Corona Virus Infection Peak and Patient Distribution. medRxiv. February 2020:2020.02.16.20023614.](https://doi.org/10.1101/2020.02.16.20023614)
 
 ## <a id="impact"></a> Impact of Interventions
 18 January 2020 - [Cheng VCC, Wong S-C, To KKW, Ho PL, Yuen K-Y. Preparedness and proactive infection control measures against the emerging Wuhan coronavirus pneumonia in China. J Hosp Infect. 2020:S0195-6701(20)30034-7.](https://doi.org/10.1016/j.jhin.2020.01.010)
