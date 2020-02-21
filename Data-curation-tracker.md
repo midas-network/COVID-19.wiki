@@ -27,7 +27,7 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 |China|linelist_shaanxi_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1fefflHro7ZKu7P9JWETq20WPgLDjH-D8J8zk7J4J9Tg/edit?ts=5e323f8b#gid=2105141221)|CSV|data processing|NA||
 |China|linelist_beijin_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1fefflHro7ZKu7P9JWETq20WPgLDjH-D8J8zk7J4J9Tg/edit?ts=5e323f8b#gid=2105141221)|CSV|data processing|NA||
 |China|linelist_tianjin_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1fefflHro7ZKu7P9JWETq20WPgLDjH-D8J8zk7J4J9Tg/edit?ts=5e323f8b#gid=2105141221)|CSV|data processing|NA||
-|China|dataset_luo-et-al_202002|[The role of absolute humidity on transmission rates of the COVID-19 outbreak](https://doi.org/10.1101/2020.02.12.20022467)|CSV|metadata entry|NA||
+|China|dataset_luo-et-al_202002|[The role of absolute humidity on transmission rates of the COVID-19 outbreak](https://doi.org/10.1101/2020.02.12.20022467)|CSV|published|NA||
 |Europeean Union|ecdc_situation_update|[European CDC](https://www.ecdc.europa.eu/en/cases-2019-ncov-eueea)|PDF and CSV|data processing|in process||
 |Egypt|NA|NA|NA|not started|NA||
 |Finland|healthinstitute_situation_updates|[Finland Institute of Health and Welfare](https://thl.fi/en/web/infectious-diseases/what-s-new/coronavirus-covid-19-latest-updates)|NA|not started|NA||
@@ -53,7 +53,7 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 |Singapore|moh_situation_update|[Singapore Ministry of Health](https://www.moh.gov.sg/2019-ncov-wuhan)|PDF|data processing|not started||
 |South Korea|confirmed_cases_movement|[South Korea CDC](http://ncov.mohw.go.kr/bdBoardList.do?brdId=1&brdGubun=12)|PDF|daily update|not started||
 |South Korea|kcdc_press_releases_en|[South Korea CDC](https://www.cdc.go.kr/board/board.es?mid=a30402000000&bid=0030)|PDF|not updated|not started||
-|South Korea|line_listings_park_github|[GitHub repository](https://github.com/parksw3/COVID19-Korea)|link to GitHub|data review|not started||
+|South Korea|line_listings_park_github|[GitHub repository](https://github.com/parksw3/COVID19-Korea)|link to GitHub|published|not started||
 |Spain|NA|NA|NA|not started|NA||
 |Sri Lanka|NA|NA|NA|not started|NA||
 |Sweden|NA|NA|NA|not started|NA||
