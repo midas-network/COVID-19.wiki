@@ -12,8 +12,28 @@ This repository serves as a central platform to share resources relevant for mod
 ### MIDAS 2019 Novel Coronavirus Mailing List
 The MIDAS Coordination Center maintains a dedicated mailing list for updates and news about COVID-19 modeling research. To join the mailing list, please email questions@midasnetwork.us. 
 
-## <ins>[Data](https://github.com/midas-network/COVID-19/wiki/Data-catalog)</ins>
-All data sources relevant for COVID-19 modeling can be uploaded/found here, including case count data and line listings. Data are uploaded by the MCC and by community members. Data can be in many different formats and levels of curation. Sets of related data files are presented as "collections". For example, a collection can be a set of related outbreak situation updates from a country, a set of time-stamped backup files, or another set of related files. Each collection has its own metadata, data guide, and location dictionary that maps geographic locations listed in the collection to international standards. See [Information for Contributors](https://github.com/midas-network/COVID-19/wiki/Information-for-Contributors) for the most recent metadata and data guide templates. 
+### Community contributions
+We highly encourage community member to contribute to COVID-19 repository and we would like to acknowledged those that send us data, papers, links or pointed us to resources. Please find below a short presentation of each of them and a summary of their contributions to the repository:
+
+|Name|Affiliation|Link|Contribution| 
+|---|---|---|---| 
+|Matt Biggerstaff|Centers for Disease Control|https://midasnetwork.us/people/matthew-biggerstaff/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|Cécile Viboud|Fogarty International Center|https://midasnetwork.us/people/cecile-viboud/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|John Drake|University of Georgia|https://midasnetwork.us/people/john-drake/|Data ressources used by the CEID Coronavirus Working Group|
+|Sang Woo Park|Princeton University|https://twitter.com/sang_woo_park|[Line listing on South Korean data sets](https://github.com/midas-network/COVID-19/tree/master/data/cases/south%20korea/line_list_park_github)| 
+|Caitlin Rivers|Johns Hopkins University|https://midasnetwork.us/people/caitlin-rivers/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|Matthew Malishev|Emory University|https://darwinanddavis.github.io/DataPortfolio/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|Srini Venkatramanan|University of Virginia Biocomplexity Institute & Initiative|https://srinivv.com/|[Surveillance and imported cases dashboards](https://github.com/midas-network/COVID-19/tree/master/software_tools)| 
+|Matteo Chinazzi|MOBS Lab|https://midasnetwork.us/people/matteo-chinazzi/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|Shi Chen|University of North Carolina|https://publichealth.uncc.edu/directory/shi-chen|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|Mauricio Santillana|Harvard University|https://midasnetwork.us/people/mauricio-santillana-guzman/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus) and [data associated](https://github.com/midas-network/COVID-19/tree/master/data/data_from_papers/dataset_luo-et-al_202002/)| 
+ 
+## Data
+### <ins>[Data Curation Tracker](https://github.com/midas-network/COVID-19/wiki/Data-curation-tracker)</ins>
+All data sources relevant for COVID-19 modeling can be uploaded/found here, including case count data and line listings. Data can be in many different formats and levels of curation. The sources by country are listed in a curation tracking table indicating the data available or in the process of being published in the repository. We encourage everybody who wants to contribute to the repository to send resources not yet listed in this table or not yet extracted so we can add it to our workflow to avoid duplication. See [Information for Contributors](https://github.com/midas-network/COVID-19/wiki/Information-for-Contributors) for more information. 
+
+### <ins>[Data Catalog](https://github.com/midas-network/COVID-19/wiki/Data-catalog)</ins>
+All data published in the repository are uploaded/found here. Data are uploaded by the MCC and by community members. Sets of related data files are presented as "collections". For example, a collection can be a set of related outbreak situation updates from a country, a set of time-stamped backup files, or another set of related files. Each collection has its own metadata, data guide, and location dictionary that maps geographic locations listed in the collection to international standards. 
 
 ## <ins>[Parameter Estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)</ins>
 Parameter estimates are stored in one CSV file with estimates for epidemiological parameters relevant for nCoV modeling. Estimates are extracted from a variety of sources including preliminary model reports, pre-prints, and peer-reviewed publications. For each parameter, metadata are also extracted. Parameter estimates are extracted by a team of curators from the MIDAS Coordination Center and community members. A subset of the CSV file is displayed in a README file. New parameter estimates can be added by appending to the CSV file (see [Information for Contributors](https://github.com/midas-network/COVID-19/wiki/Information-for-Contributors)).
