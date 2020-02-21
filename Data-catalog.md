@@ -2,6 +2,7 @@
 | ----- |
 | [Cases](#cases) |
 | [Genomic data](#Genomic) |
+| [Data from Papers](#papers) |
 | [Timeline of interventions](#interventions) |
 | [Demographic data](#ili) |
 | [Mobility data](#mobility) |
@@ -129,6 +130,14 @@
 * Format: Download formats: Tree (NEWICK), Time tree (NEWICK), Strain metadata (TSV), Author metadata (TSV), Screenshot (SVG)
 * Original source [here](https://nextstrain.org/ncov)
 * Date range: 2019-12 to 2020-02
+
+# <a id="cases"></a> Data from Papers
+
+### [Luo W, Majumder MS, Liu D, et al. The role of absolute humidity on transmission rates of the COVID-19 outbreak](https://github.com/midas-network/COVID-19/tree/master/data/data_from_papers/dataset_luo-et-al_202002)
+* Created by Luo W, Majumder MS, Liu D, Poirier C, Mandl K, Lipsitch M, Santillana M (msantill@g.havard.edu)
+* Format: CSV
+* Original source [here](https://doi.org/10.1101/2020.02.12.20022467)
+* Date range: 2020-01-23 to 2020-02-10
 
 # <a id="interventions"></a> Timeline of interventions
 
