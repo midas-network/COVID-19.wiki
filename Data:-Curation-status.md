@@ -10,8 +10,8 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 
 |Country|Collection|Source_url|Format|Curation_status|Extraction_status|Notes|
 |--|--|---------|--|---|---|---|
-|Australia|NA|NA|NA|not started|NA||
-|Belgium|NA|NA|NA|not started|NA||
+|Australia|moh_situation_updates|[Australia Ministry of Health](https://www.health.gov.au/news/health-alerts/novel-coronavirus-2019-ncov-health-alert)|PDF|not started|not started||
+|Belgium|moh_situation_updates|[Belgium Ministry of Health](https://www.info-coronavirus.be/)|NA|not started|NA||
 |Cambodia|moh_situation_updates|[Cambodia Ministry of Heath CDC department](http://www.cdcmoh.gov.kh/448-1-2019-ncov)|PDF and TXT|not updated|not started||
 |Canada|ontario_situation_updates|[Ontario Minitry of Heath](https://www.ontario.ca/page/2019-novel-coronavirus-2019-ncov#section-0)|PDF and CSV|daily update|in process||
 |China|cumulative_cases_DXY|[DXY.cn](https://ncov.dxy.cn/ncovh5/view/pneumonia)|CSV|daily update|NA||
