@@ -27,7 +27,7 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 |China|linelist_shaanxi_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1fefflHro7ZKu7P9JWETq20WPgLDjH-D8J8zk7J4J9Tg/edit?ts=5e323f8b#gid=2105141221)|CSV|data processing|NA||
 |China|linelist_beijin_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1fefflHro7ZKu7P9JWETq20WPgLDjH-D8J8zk7J4J9Tg/edit?ts=5e323f8b#gid=2105141221)|CSV|data processing|NA||
 |China|linelist_tianjin_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1fefflHro7ZKu7P9JWETq20WPgLDjH-D8J8zk7J4J9Tg/edit?ts=5e323f8b#gid=2105141221)|CSV|data processing|NA||
-|China|case_count_climate_luo-et-al||CSV|metadata entry|NA||
+|China|dataset_luo-et-al_202002|[The role of absolute humidity on transmission rates of the COVID-19 outbreak](https://doi.org/10.1101/2020.02.12.20022467)|CSV|metadata entry|NA||
 |Europeean Union|ecdc_situation_update|[European CDC](https://www.ecdc.europa.eu/en/cases-2019-ncov-eueea)|PDF and CSV|data processing|in process||
 |Egypt|NA|NA|NA|not started|NA||
 |Finland|NA|NA|NA|not started|NA||
