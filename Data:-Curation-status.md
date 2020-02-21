@@ -30,10 +30,10 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 |China|dataset_luo-et-al_202002|[The role of absolute humidity on transmission rates of the COVID-19 outbreak](https://doi.org/10.1101/2020.02.12.20022467)|CSV|metadata entry|NA||
 |Europeean Union|ecdc_situation_update|[European CDC](https://www.ecdc.europa.eu/en/cases-2019-ncov-eueea)|PDF and CSV|data processing|in process||
 |Egypt|NA|NA|NA|not started|NA||
-|Finland|NA|NA|NA|not started|NA||
+|Finland|healthinstitute_situation_updates|[Finland Institute of Health and Welfare](https://thl.fi/en/web/infectious-diseases/what-s-new/coronavirus-covid-19-latest-updates)|NA|not started|NA||
 |France|moh_pressrelease|[France Ministry of Heath](https://solidarites-sante.gouv.fr/actualites/presse/communiques-de-presse/?annee=2020&max_articles=20)|PDF|data processing|not started||
 |France|moh_situation_update|[France National Public Health Agency](https://www.santepubliquefrance.fr/maladies-et-traumatismes/maladies-et-infections-respiratoires/infection-a-coronavirus/articles/covid-19-situation-epidemiologique-en-france)|PDF|data processing|not started||
-|Germany|NA|NA|NA|not started|NA||
+|Germany|moh_press_release|[Bayern Ministry of Health Press Release ](https://www.stmgp.bayern.de/ministerium/presse/pressemitteilungen/)|NA|not started|NA||
 |Global|line_listings_imperial_college|NA|CSV|integrated|NA||
 |Global|line_listings_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1jS24DjSPVWa4iuxuD4OAXrE3QeI8c9BC1hSlqr-NMiU/edit#gid=0)|CSV|daily update|NA|Published only if the data are updated|
 |Global|line_listings_oxford|[Oxford line list](https://docs.google.com/spreadsheets/d/1itaohdPiAeniCXNlntNztZ_oRvjh0HsGuJXUJWET008/edit#gid=0)|CSV|published|NA||
