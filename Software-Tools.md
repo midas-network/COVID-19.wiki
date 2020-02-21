@@ -31,6 +31,16 @@
 * Description: Dashboard showing case counts by province/city in China and globally, as total confirmed cases and deaths, and total recovered cases. A related Github repository lists daily snapshots of the case data and a time series compilation of new cases per day for provinces in China and locations outside of China. All data are derived from publicly available data from WHO, CDC, ECDC, NHC, and DXY. 
 * Last updated: 2020-02-11
 
+### [COVID-19 Surveillance Dashboard](http://ncov.bii.virginia.edu/dashboard/)
+* Created by: Network Systems Science and Advanced Computing (NSSAC) division of Biocomplexity Institute and Initiative at the University of Virignia.
+* Description: Visualization tool that provides an alternate way of examining data curated by JHU and NSSAC: A visualization of all reported Coronavirus incidence data, filtered by date; A heatmap of selected attributes on an interactive map; A Query tool that allows users to focus on regions of interest; The ability to select regions by clicking on the map; Users can export subsets of the data for analysis on external tools.
+* Last updated: 2020-02-19
+
+### [COVID-19 Cases and Clusters Outside of China](https://datastudio.google.com/u/0/reporting/f6ad0988-f203-45f8-8d18-5d726c1d2d8b/page/MGzDB)
+* Created by: Network Systems Science and Advanced Computing (NSSAC) division of Biocomplexity Institute and Initiative at the University of Virignia.
+* Description: Visualization tool that takes NSSAC-curated data from the Harvard public line list in order to display a dashboard view of imported COVID-19 cases (cases in countries outside of China). Users can click on countries on the dashboard’s interactive map to see more information. the COVID-19 Imported Cases Dashboard includes Imported Case Cluster Figures (where applicable) generated from the BeOutbreakPrepared nCoV 2019 public line list. 
+* Last updated: 2020-02-19
+
 ## <a id="dataprocess">Data processing
 
 
