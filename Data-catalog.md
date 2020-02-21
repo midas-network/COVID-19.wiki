@@ -103,6 +103,12 @@
 * Original source [here](https://www.cdc.go.kr/board/board.es?mid=a30402000000&bid=0030)
 * Date range: 2020-01-20 to 2020-02-08
 
+
+### [Github repository with line list and summaries of the COVID-19 outbreak in South Korea. Translated and transcribed by Sang Woo Park](https://github.com/midas-network/COVID-19/tree/master/data/cases/south%20korea/line_list_park_github) 
+* Created by Sang Woo Park via parksw3 Github repository
+* Format: Github repository
+* Original source [here](https://github.com/parksw3/COVID19-Korea)
+
 ## Thailand
 ### [Novel Coronavirus 2019 Pneumonia Situation in English](https://github.com/midas-network/COVID-19/tree/master/data/cases/thailand/moh_situation_updates)
 * Created by Emergency Operation Center, Department of Disease Control
