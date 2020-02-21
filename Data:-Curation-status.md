@@ -53,7 +53,7 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 |Singapore|moh_situation_update|[Singapore Ministry of Health](https://www.moh.gov.sg/2019-ncov-wuhan)|PDF|data processing|not started||
 |South Korea|confirmed_cases_movement|[South Korea CDC](http://ncov.mohw.go.kr/bdBoardList.do?brdId=1&brdGubun=12)|PDF|daily update|not started||
 |South Korea|kcdc_press_releases_en|[South Korea CDC](https://www.cdc.go.kr/board/board.es?mid=a30402000000&bid=0030)|PDF|not updated|not started||
-|South Korea|line_listings_park_github|[](https://github.com/parksw3/COVID19-Korea)|link to GitHub|data review|not started||
+|South Korea|line_listings_park_github|[GitHub repository](https://github.com/parksw3/COVID19-Korea)|link to GitHub|data review|not started||
 |Spain|NA|NA|NA|not started|NA||
 |Sri Lanka|NA|NA|NA|not started|NA||
 |Sweden|NA|NA|NA|not started|NA||
