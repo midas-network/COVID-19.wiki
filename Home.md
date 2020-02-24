@@ -15,18 +15,18 @@ The MIDAS Coordination Center maintains a dedicated mailing list for updates and
 ### Community contributions
 We highly encourage community member to contribute to COVID-19 repository and we would like to acknowledged those that send us data, papers, links or pointed us to resources. Please find below a short presentation of each of them and a summary of their contributions to the repository:
 
-|Name|Affiliation|Link|Contribution| 
-|---|---|---|---| 
-|Matt Biggerstaff|Centers for Disease Control|https://midasnetwork.us/people/matthew-biggerstaff/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
-|Cécile Viboud|Fogarty International Center|https://midasnetwork.us/people/cecile-viboud/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
-|John Drake|University of Georgia|https://midasnetwork.us/people/john-drake/|Data ressources used by the CEID Coronavirus Working Group|
-|Sang Woo Park|Princeton University|https://twitter.com/sang_woo_park|[Line listing on South Korean data sets](https://github.com/midas-network/COVID-19/tree/master/data/cases/south%20korea/line_list_park_github)| 
-|Caitlin Rivers|Johns Hopkins University|https://midasnetwork.us/people/caitlin-rivers/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
-|Matthew Malishev|Emory University|https://darwinanddavis.github.io/DataPortfolio/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
-|Srini Venkatramanan|University of Virginia Biocomplexity Institute & Initiative|https://srinivv.com/|[Surveillance and imported cases dashboards](https://github.com/midas-network/COVID-19/tree/master/software_tools)| 
-|Matteo Chinazzi|MOBS Lab|https://midasnetwork.us/people/matteo-chinazzi/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
-|Shi Chen|University of North Carolina|https://publichealth.uncc.edu/directory/shi-chen|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
-|Mauricio Santillana|Harvard University|https://midasnetwork.us/people/mauricio-santillana-guzman/|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus) and [data associated](https://github.com/midas-network/COVID-19/tree/master/data/data_from_papers/dataset_luo-et-al_202002/)| 
+|Name|Affiliation|Contribution| 
+|-------|------|---|
+|[Matt Biggerstaff](https://midasnetwork.us/people/matthew-biggerstaff/)|Centers for Disease Control|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|[Cécile Viboud](https://midasnetwork.us/people/cecile-viboud/)|Fogarty International Center|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|[John Drake](https://midasnetwork.us/people/john-drake/)|University of Georgia|Data ressources used by the CEID Coronavirus Working Group|
+|[Sang Woo Park](https://twitter.com/sang_woo_park)|Princeton University|[Line listing on South Korean data sets](https://github.com/midas-network/COVID-19/tree/master/data/cases/south%20korea/line_list_park_github)| 
+|[Caitlin Rivers](https://midasnetwork.us/people/caitlin-rivers/)|Johns Hopkins University|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|[Matthew Malishev](https://darwinanddavis.github.io/DataPortfolio/)|Emory University|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|[Srini Venkatramanan](https://srinivv.com/)|University of Virginia Biocomplexity Institute & Initiative|[Surveillance and imported cases dashboards](https://github.com/midas-network/COVID-19/tree/master/software_tools)| 
+|[Matteo Chinazzi](https://midasnetwork.us/people/matteo-chinazzi/)|MOBS Lab|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|[Shi Chen](https://publichealth.uncc.edu/directory/shi-chen)|University of North Carolina|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus)| 
+|[Mauricio Santillana](https://midasnetwork.us/people/mauricio-santillana-guzman/)|Harvard University|[Parameter estimates](https://github.com/midas-network/COVID-19/tree/master/parameter_estimates/2019_novel_coronavirus) and [data associated](https://github.com/midas-network/COVID-19/tree/master/data/data_from_papers/dataset_luo-et-al_202002/)| 
  
 ## Data
 ### <ins>[Data Curation Tracker](https://github.com/midas-network/COVID-19/wiki/Data-curation-tracker)</ins>
