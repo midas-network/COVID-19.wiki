@@ -493,6 +493,14 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="impact"></a> Impact of Interventions
+23 February 2020 - [Lu H, Ai J, Shen Y, Li Y, Li T, Zhou X, Zhang H, Zhang Q, Ling Y, Wang S, Qu H, Gao Y, Li Y, Yu K, Zhu D, Zhu H, Tian R, Zeng M, Li Q, et al. A descriptive study of the impact of diseases control and prevention on the epidemics dynamics and clinical features of SARS-CoV-2 outbreak in Shanghai, lessons learned for metropolis epidemics prevention. medRxiv. February 2020:2020.02.19.20025031.](https://doi.org/10.1101/2020.02.19.20025031)
+
+23 February 2020 - [Pan J, Yao Y, Liu Z, Li M, Wang Y, Dong W, Kan H, Wang W. Effectiveness of intervention strategies for Coronavirus Disease 2019 and an estimation of its peak time. medRxiv. February 2020:2020.02.19.20025387.](https://doi.org/10.1101/2020.02.19.20025387)
+
+23 February 2020 - [Wang H, Wang Z, Dong Y, Chang R, Xu C, Yu X, Zhang S, Tsamlag L, Shang M, Huang J, Wang Y, Xu G, Shen T, Zhang X, Cai Y. Phase adjusted estimation of the number of 2019 novel coronavirus cases in Wuhan, China. medRxiv. February 2020:2020.02.18.20024281.](https://doi.org/10.1101/2020.02.18.20024281)
+
+23 February 2020 - [Zhang J, Litvinova M, Wang W, Wang Y, Deng X, Chen X, Li M, Zheng W, Yi L, Chen X, Wu Q, Liang Y, Wang X, Yang J, Sun K, Longini IM, Halloran ME, Wu P, Cowling BJ, et al. Evolving epidemiology of novel coronavirus diseases 2019 and possible interruption of local transmission outside Hubei Province in China: a descriptive and modeling study. medRxiv. February 2020:2020.02.21.20026328.](https://doi.org/10.1101/2020.02.21.20026328)
+
 20 February 2020 - [Maier BF, Brockmann D. Effective containment explains sub-exponential growth in confirmed cases of recent COVID-19 outbreak in Mainland China. medRxiv. February 2020:2020.02.18.20024414.](https://doi.org/10.1101/2020.02.18.20024414)
 
 20 February 2020 - [Sun H, Qiu Y, Yan H, Huang Y, Zhu Y, Chen SX. Tracking and Predicting COVID-19 Epidemic in China Mainland. medRxiv. February 2020:2020.02.17.20024257.](https://doi.org/10.1101/2020.02.17.20024257)
