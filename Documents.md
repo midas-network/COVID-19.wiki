@@ -452,6 +452,7 @@ All documents listed below have been added to a Mendeley reference library. An X
 17 February 2020 - [Keeling MJ, Hollingsworth TD, Read JM. The Efficacy of Contact Tracing for the Containment of the 2019 Novel Coronavirus (COVID-19). medRxiv. February 2020:2020.02.14.20023036.](https://doi.org/10.1101/2020.02.14.20023036)
 
 17 February 2020 - [Luo W, Majumder MS, Liu D, et al. The role of absolute humidity on transmission rates of the COVID-19 outbreak. medRxiv. January 2020:2020.02.12.20022467.](https://doi.org/10.1101/2020.02.12.20022467)
+* [Data](https://github.com/midas-network/COVID-19/tree/master/data/data_from_papers/dataset_luo-et-al_202002) 
 
 17 February 2020 - [Neher RA, Dyrdak R, Druelle V, Hodcroft EB, Albert J. Impact of seasonal forcing on a potential SARS-CoV-2 pandemic. medRxiv. February 2020:2020.02.13.20022806.](https://doi.org/10.1101/2020.02.13.20022806)
 
