@@ -123,6 +123,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 25 February 2020 - [Han C, Liu Y, Yang S. Intrinsic growth rules of patients infected, dead and cured with 2019 novel coronavirus in mainland China. medRxiv. February 2020:2020.02.23.20024802.](https://doi.org/10.1101/2020.02.23.20024802)
 
+25 February 2020 - [Hu Z, Song C, Xu C, Jin G, Chen Y, Xu X, Ma H, Chen W, Lin Y, Zheng Y, Wang J, Hu Z, Yi Y, Shen H. Clinical Characteristics of 24 Asymptomatic Infections with COVID-19 Screened among Close Contacts in Nanjing, China. medRxiv. February 2020:2020.02.20.20025619.](https://doi.org/10.1101/2020.02.20.20025619)
+
 25 February 2020 - [Lai A, Bergna A, Acciarri C, Galli M, Zehender G. Early Phylogenetic Estimate of the Effective Reproduction Number Of Sars-CoV-2. J Med Virol. February 2020.]
 - [Journal of Medical Virology](https://doi.org/10.1002/jmv.25723)
 - [medRxiv](https://doi.org/10.1101/2020.02.19.20024851)
@@ -150,8 +152,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 23 February 2020 - [Bao L, Deng W, Huang B, Gao H, Ren L, Wei Q, Yu P, Xu Y, Liu J, Qi F, Qu Y, Wang W, Li F, Lv Q, Xue J, Gong S, Liu M, Wang G, Wang S, et al. The Pathogenicity of 2019 Novel Coronavirus in hACE2 Transgenic Mice. bioRxiv. February 2020:2020.02.07.939389.](https://doi.org/10.1101/2020.02.07.939389)
 
 23 February 2020 - [Du Z, Wang L, Xu X, Wu Y, Cowling BJ, Meyers LA. The serial interval of COVID-19 from publicly reported confirmed cases. medRxiv. February 2020:2020.02.19.20025452.](https://doi.org/10.1101/2020.02.19.20025452)
-
-23 February 2020 - [Hu Z, Song C, Xu C, Jin G, Chen Y, Xu X, Ma H, Chen W, Lin Y, Zheng Y, Wang J, hu zhibin, Yi Y, Shen H. Clinical Characteristics of 24 Asymptomatic Infections with COVID-19 Screened among Close Contacts in Nanjing, China. medRxiv. February 2020:2020.02.20.20025619.](https://doi.org/10.1101/2020.02.20.20025619)
 
 23 February 2020 - [Lu H, Ai J, Shen Y, Li Y, Li T, Zhou X, Zhang H, Zhang Q, Ling Y, Wang S, Qu H, Gao Y, Li Y, Yu K, Zhu D, Zhu H, Tian R, Zeng M, Li Q, et al. A descriptive study of the impact of diseases control and prevention on the epidemics dynamics and clinical features of SARS-CoV-2 outbreak in Shanghai, lessons learned for metropolis epidemics prevention. medRxiv. February 2020:2020.02.19.20025031.](https://doi.org/10.1101/2020.02.19.20025031)
 
@@ -740,11 +740,47 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="observational"></a> Observational Studies
+25 February 2020 - [Cao W. Clinical features and laboratory inspection of novel coronavirus pneumonia (COVID-19) in Xiangyang, Hubei. medRxiv. February 2020:2020.02.23.20026963.](https://doi.org/10.1101/2020.02.23.20026963)
+
+25 February 2020 - [Caramelo F, Ferreira N, Oliveiros B. Estimation of risk factors for COVID-19 mortality - preliminary results. medRxiv. February 2020:2020.02.24.20027268.](https://doi.org/10.1101/2020.02.24.20027268)
+
+25 February 2020 - [Gao QY, Chen YX, Fang JY. 2019 novel coronavirus infection and gastrointestinal tract. J Dig Dis. February 2020.](https://doi.org/10.1111/1751-2980.12851)
+
+25 February 2020 - [Hu Z, Song C, Xu C, Jin G, Chen Y, Xu X, Ma H, Chen W, Lin Y, Zheng Y, Wang J, Hu Z, Yi Y, Shen H. Clinical Characteristics of 24 Asymptomatic Infections with COVID-19 Screened among Close Contacts in Nanjing, China. medRxiv. February 2020:2020.02.20.20025619.](https://doi.org/10.1101/2020.02.20.20025619)
+
+25 February 2020 - [Jin J-M, Bai P, He W, Liu S, Wu F, Liu X-F, Han D-M, Yang J-K. Higher severity and mortality in male patients with COVID-19 independent of age and susceptibility. medRxiv. February 2020:2020.02.23.20026864.](https://doi.org/10.1101/2020.02.23.20026864)
+
+25 February 2020 - [Li X, Wang L, Yan S, Yang F, Xiang L, Zhu J, Shen B, Gong Z. Clinical characteristics of 25 death cases infected with COVID-19 pneumonia: a retrospective review of medical records in a single medical center, Wuhan, China. medRxiv. February 2020:2020.02.19.20025239.](https://doi.org/10.1101/2020.02.19.20025239)
+
+25 February 2020 - [Ma Y, Diao B, Lv X, Zhu J, Liang W, Liu L, Bu W, Cheng H, Zhang S, Shi M, Ding G, Shen B, Wang H. 2019 novel coronavirus disease in hemodialysis (HD) patients: Report from one HD center in Wuhan, China. medRxiv. February 2020:2020.02.24.20027201.](https://doi.org/10.1101/2020.02.24.20027201)
+
+25 February 2020 - [Mao L, Wang M, Chen S, He Q, Chang J, Hong C, Zhou Y, Wang D, Li Y, Jin H, Hu B. Neurological Manifestations of Hospitalized Patients with COVID-19 in Wuhan, China: a retrospective case series study. medRxiv. February 2020:2020.02.22.20026500.](https://doi.org/10.1101/2020.02.22.20026500)
+
+25 February 2020 - [Pan Y, Ye G, Zeng X, Liu G, Zeng X, Jiang X, Zhao J, Chen L, Guo S, Deng Q, Hong X, Yang Y, Li Y, Wang X. Can routine laboratory tests discriminate 2019 novel coronavirus infected pneumonia from other community-acquired pneumonia? medRxiv. February 2020:2020.02.25.20024711.](https://doi.org/10.1101/2020.02.25.20024711)
+
+25 February 2020 - [Peng L, Liu J, Xu W, Luo Q, Deng K, Lin B, Gao Z. 2019 Novel Coronavirus can be detected in urine, blood, anal swabs and oropharyngeal swabs samples. medRxiv. February 2020:2020.02.21.20026179.](https://doi.org/10.1101/2020.02.21.20026179)
+
 25 February 2020 - [Pinotti F, Domenico L Di, Ortega E, Mancastroppa M, Pullano G, Valdano E, Boelle P-Y, Poletto C, Colizza V. Lessons learnt from 288 COVID-19 international cases: importations over time, effect of interventions, underdetection of imported cases. medRxiv. February 2020:2020.02.24.20027326.](https://doi.org/10.1101/2020.02.24.20027326)
+
+25 February 2020 - [Qian G-Q, Yang N-B, Ding F, Ma AHY, Wang Z-Y, Shen Y-F, Shi C-W, Lian X, Chu J-G, Chen L, Wang Z-Y, Ren D-W, Li G-X, Chen X-Q, Shen H-J, Chen X-M. Epidemiologic and Clinical Characteristics of 91 Hospitalized Patients with COVID-19 in Zhejiang, China: A retrospective, multi-centre case series. medRxiv. February 2020:2020.02.23.20026856.](https://doi.org/10.1101/2020.02.23.20026856)
+
+25 February 2020 - [Siyu C, Xia M, Wen W, Cui L, Yang W, Liu S, Fan JF, Yue H, Tang S, Tang B, Li X, Chen L, Qin Z, Lv K, Guo X, Lin Y, Wen Y, Gao W, Zheng Y, et al. Mental health status and coping strategy of medical workers in China during The COVID-19 outbreak. medRxiv. February 2020:2020.02.23.20026872.](https://doi.org/10.1101/2020.02.23.20026872)
+
+25 February 2020 - [Song Y, Zheng S, Li L, Zhang X, Zhang X, Huang Z, Chen J, Zhao H, Jie Y, Wang R, Chong Y, Shen J, Zha Y, Yang Y. Deep learning Enables Accurate Diagnosis of Novel Coronavirus (COVID-19) with CT images. medRxiv. February 2020:2020.02.23.20026930.](https://doi.org/10.1101/2020.02.23.20026930)
 
 25 February 2020 - [Sun P, Lu X, Xu C, Sun W, Pan B. Understanding of COVID-19 based on current evidence. J Med Virol. February 2020.](https://doi.org/10.1002/jmv.25722)
 
+25 February 2020 - [Sun P, Qie S, Liu Z, Ren J, Xi JJ. Clinical characteristics of 50466 patients with 2019-nCoV infection. medRxiv. February 2020:2020.02.18.20024539.](https://doi.org/10.1101/2020.02.18.20024539)
+
 25 February 2020 - [Tong Z-D, Tang A, Li K-F, Li P, Wang H-L, Yi J-P, Zhang Y-L, Yan J-B. Potential Presymptomatic Transmission of SARS-CoV-2, Zhejiang Province, China, 2020. Emerg Infect Dis. 2020;26(5).](https://doi.org/10.3201/eid2605.200198)
+
+25 February 2020 - [Wang Y, Kang H, Liu X, Tong Z. Combination of RT-qPCR Testing and Clinical Features For Diagnosis of COVID-19 facilitates management of SARS-CoV-2 Outbreak. J Med Virol. February 2020.](https://doi.org/10.1002/jmv.25721)
+
+25 February 2020 - [Xu L, Zhang X, Song W, Sun B, Mu J, Dong X, Wang B. Conjunctival polymerase chain reaction-tests of 2019 novel coronavirus in patients in Shenyang,China. medRxiv. February 2020:2020.02.23.20024935.](https://doi.org/10.1101/2020.02.23.20024935)
+
+25 February 2020 - [Yaqian M, Lin W, Wen J, Chen G. Epidemiological and clinical characteristics of SARS-CoV-2 and SARS-CoV: a system review. medRxiv. February 2020:2020.02.20.20025601.](https://doi.org/10.1101/2020.02.20.20025601)
+
+25 February 2020 - [Yu J, Ouyang W, Chua MLK, Xie C. SARS-CoV-2 transmission in cancer patients of a tertiary hospital in Wuhan. medRxiv. February 2020:2020.02.22.20025320.](https://doi.org/10.1101/2020.02.22.20025320)
 
 24 February 2020 - [Wu Z, McGoogan JM. Characteristics of and Important Lessons From the Coronavirus Disease 2019 (COVID-19) Outbreak in China. JAMA. February 2020.](https://doi.org/10.1001/jama.2020.2648)
 
@@ -754,8 +790,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 23 February 2020 - [Hou Z, Lin L, Lu L, Du F, Qian M, Liang Y, Zhang J, Yu H. Public Exposure to Live Animals, Behavioural Change, and Support in Containment Measures in response to COVID-19 Outbreak: a population-based cross sectional survey in China. medRxiv. February 2020:2020.02.21.20026146.](https://doi.org/10.1101/2020.02.21.20026146)
 
-23 February 2020 - [Hu Z, Song C, Xu C, Jin G, Chen Y, Xu X, Ma H, Chen W, Lin Y, Zheng Y, Wang J, hu zhibin, Yi Y, Shen H. Clinical Characteristics of 24 Asymptomatic Infections with COVID-19 Screened among Close Contacts in Nanjing, China. medRxiv. February 2020:2020.02.20.20025619.](https://doi.org/10.1101/2020.02.20.20025619)
-
 23 February 2020 - [Huang Y, Zhao N. Generalized anxiety disorder, depressive symptoms and sleep quality during COVID-19 epidemic in China: a web-based cross-sectional survey. medRxiv. February 2020:2020.02.19.20025395.](https://doi.org/10.1101/2020.02.19.20025395)
 
 23 February 2020 - [Lin C, Xiang J, Yan M, Li H, Huang S, Shen C. Comparison of throat swabs and sputum specimens for viral nucleic acid detection in 52 cases of novel coronavirus (SARS-Cov-2) infected pneumonia (COVID-19). medRxiv. February 2020:2020.02.21.20026187.](https://doi.org/10.1101/2020.02.21.20026187)
@@ -763,8 +797,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 23 February 2020 - [Liu L, Gao J. Clinical characteristics of 51 patients discharged from hospital with COVID-19 in Chongqing，China. medRxiv. February 2020:2020.02.2)
 
 23 February 2020 - [Lu J, Hu S, Fan R, Liu Z, Yin X, Wang Q, Lv Q, Cai Z, Li H, Hu Y, Han Y, Hu H, Gao W, Feng S, Liu Q, Li H, Sun J, Peng J, Yi X, et al. ACP risk grade: a simple mortality index for patients with confirmed or suspected severe acute respiratory syndrome coronavirus 2 disease (COVID-19) during the early stage of outbreak in Wuhan, China. medRxiv. February 2020:2020.02.20.20025510.](https://doi.org/10.1101/2020.02.20.20025510)
-
-23 February 2020 - [Sun P, Qie S, Liu Z, Ren J, Xi JJ. Clinical characteristics of 50404 patients with 2019-nCoV infection. medRxiv. February 2020:2020.02.18.20024539.](https://doi.org/10.1101/2020.02.18.20024539)
 
 23 February 2020 - [Wang L, Li X, Chen H, Yan S, Li Y, Li D, Gong Z. SARS-CoV-2 infection does not significantly cause acute renal injury: an analysis of 116 hospitalized patients with COVID-19 in a single hospital, Wuhan, China. medRxiv. February 2020:2020.02.19.20025288.](https://doi.org/10.1101/2020.02.19.20025288)
 
@@ -775,6 +807,10 @@ All documents listed below have been added to a Mendeley reference library. An X
 23 February 2020 - [Zhu Z, Xu S, Wang H, Liu Z, Wu J, Li G, Miao J, Zhang C, Yang Y, Sun W, Zhu S, Fan Y, Hu J, Liu J, Wang W. COVID-19 in Wuhan: Immediate Psychological Impact on 5062 Health Workers. medRxiv. February 2020:2020.02.20.20025338.](https://doi.org/10.1101/2020.02.20.20025338)
 
 22 February 2020 - [Kwok KO, Wong V, Wei VWI, Wong SYS, Tang JW-T. Novel coronavirus (2019-nCoV) cases in Hong Kong and implications for further spread. J Infect. February 2020.](https://doi.org/10.1016/j.jinf.2020.02.002)
+
+22 February 2020 - [Xu J, Zhao S, Teng T, Abdalla AE, Zhu W, Xie L, Wang Y, Guo X. Systematic Comparison of Two Animal-to-Human Transmitted Human Coronaviruses: SARS-CoV-2 and SARS-CoV. Viruses. 2020;12(2):244.](https://doi.org/10.3390/v12020244)
+
+21 February 2020 - [Kobayashi T, Jung S, Linton NM, Kinoshita R, Hayashi K, Miyama T, Anzai A, Yang Y, Yuan B, Akhmetzhanov AR, Suzuki A, Nishiura H. Communicating the Risk of Death from Novel Coronavirus Disease (COVID-19). J Clin Med. 2020;9(2):580.](https://doi.org/10.3390/jcm9020580)
 
 21 February 2020 - [Liu Y, Sun W, Li J, Chen L, Wang Y, Zhang L, Yu L. Clinical features and progression of acute respiratory distress syndrome in coronavirus disease 2019. medRxiv. February 2020:2020.02.17.20024166.](https://doi.org/10.1101/2020.02.17.20024166)
 
