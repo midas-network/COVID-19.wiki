@@ -84,6 +84,13 @@
 * Original source [here](https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/news--wuhan-coronavirus/)
 * Date range: 2020-01-09 to 2020-01-24
 
+## Europe
+### [Situation update for the EU/EEA, the UK and Switzerland](https://github.com/midas-network/COVID-19/tree/master/data/cases/europe/europe_situation_updates)
+* Created by European Centre for Disease Prevention and Control
+* Format: csv
+* Original source [here](https://www.ecdc.europa.eu/en/cases-2019-ncov-eueea)
+* Date range: 2020-02-12 to 2020-02-26
+
 ## Hong Kong
 ### [Latest local situation of Severe Respiratory Disease associated with a Novel Infectious Agent](https://github.com/midas-network/COVID-19/tree/master/data/cases/hong%20kong/doh_situation_updates)
 * Created by Hong Kong Center for Health Protection
