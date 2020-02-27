@@ -53,7 +53,7 @@ To contribute to the COVID-19 repository with GitHub:
 * For papers or reports, a MIDAS staff member will add the document ciration to the [Mendeley reference library](https://github.com/midas-network/COVID-19/tree/master/Documents/mendeley_library_files). The XML file for the reference library will be updated weekly. 
 
 ### <a id="software"></a>Contributing software tools
-1. Read the [Data Guide for Software tools](https://github.com/midas-network/COVID-19/blob/master/information_for_contributors/software_template_v1.0.1_19Feb2020.csv) to ensure your data contains most of the necessary information to contribute to the repository.
+1. Read the [Data Guide for Software tools](https://github.com/midas-network/COVID-19/blob/master/information_for_contributors/software_template_v1.1_27Feb2020.csv) to ensure your data contains most of the necessary information to contribute to the repository.
 2. Create an [issue](https://github.com/midas-network/COVID-19/issues) to have a MIDAS staff member add a software tool, or create a pull request to the [software_catalog.csv file](https://github.com/midas-network/COVID-19/blob/master/software_tools/software_catalog.csv) to directly append your listing to the main repository. MIDAS staff will then list the tool on the software tools [readme file](https://github.com/midas-network/COVID-19/wiki/Software-Tools). 
 
 ## <a id="platform"></a>Collaboration platforms
