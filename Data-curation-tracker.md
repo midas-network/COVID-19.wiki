@@ -8,6 +8,32 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 
 ## Curation tracking table
 
+### Dictionary:
+
+#### Curation status
+
+|Status Name|Definition|
+|---|--------------|
+|not started|No data collected yet |
+|data review|Data reviewed to check information|
+|data processing|Data extracted and transformed into another format if necessary|
+|metadata entry|Create metadata and request missing information if necessary|
+|published|Integrated into the repository|
+|daily update|Integrated into the repository, data, and metadata are updated everyday|
+|not updated|Integrated into the repository but has not been updated|
+|notes|details on the extraction progress or curation status|
+
+#### Extraction status
+
+Extraction of the information in another format (preferential format will be CSV)
+
+|Status Name|Definition|
+|---|--------------|
+|not started|Information is available and published in another format but has not been yet extracted in CSV format|
+|in process|Information is available and published in another format and are in the process of being extracted in a CSV format|
+
+### Tracking table
+
 |Country|Collection|Source_url|Format|Curation_status|Extraction_status|Notes|
 |--|--|---------|--|---|---|---|
 |Australia|moh_situation_updates|[Australia Ministry of Health](https://www.health.gov.au/news/health-alerts/novel-coronavirus-2019-ncov-health-alert)|PDF|not started|not started||
@@ -67,27 +93,3 @@ Contributions can be made by submitting an Issue, a Pull-request or by sending a
 |WHO|disease_outbreak_new|[WHO outbreaks news](https://www.who.int/csr/don/archive/disease/novel_coronavirus/en/)|PDF|not updated|not started||
 |WHO|novel_coronavirus_situation_reports|[WHO situation reports](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/situation-reports)|PDF|daily update|in process|Done until 1st of February|
 |WHO|case_count|[WHO dashboard](http://who.maps.arcgis.com/apps/opsdashboard/index.html#/c88e37cfc43b4ed3baf977d77e4a0667 )|CSV|metadata entry|NA||
-
-### Dictionary:
-
-#### Curation status
-
-|Status Name|Definition|
-|---|--------------|
-|not started|No data collected yet |
-|data review|Data reviewed to check information|
-|data processing|Data extracted and transformed into another format if necessary|
-|metadata entry|Create metadata and request missing information if necessary|
-|published|Integrated into the repository|
-|daily update|Integrated into the repository, data, and metadata are updated everyday|
-|not updated|Integrated into the repository but has not been updated|
-|notes|details on the extraction progress or curation status|
-
-#### Extraction status
-
-Extraction of the information in another format (preferential format will be CSV)
-
-|Status Name|Definition|
-|---|--------------|
-|not started|Information is available and published in another format but has not been yet extracted in CSV format|
-|in process|Information is available and published in another format and are in the process of being extracted in a CSV format|
