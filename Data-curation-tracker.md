@@ -59,6 +59,7 @@ Extraction of the information in another format (preferential format will be CSV
 |China|linelist_beijin_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1fefflHro7ZKu7P9JWETq20WPgLDjH-D8J8zk7J4J9Tg/edit?ts=5e323f8b#gid=2105141221)|CSV|data processing|NA||
 |China|linelist_tianjin_nihfogarty|[NIH Fogarty line list](https://docs.google.com/spreadsheets/d/1fefflHro7ZKu7P9JWETq20WPgLDjH-D8J8zk7J4J9Tg/edit?ts=5e323f8b#gid=2105141221)|CSV|data processing|NA||
 |China|dataset_luo-et-al_202002|[The role of absolute humidity on transmission rates of the COVID-19 outbreak](https://doi.org/10.1101/2020.02.12.20022467)|CSV|published|NA||
+|Croatia|public_health_institute|[Croatia Public Health Institute](https://www.hzjz.hr/medunarodna-istrazivanja/koronavirus-najnoviji-podatci/)|NA|not started|not started|NA||
 |Europeean Union|ecdc_situation_update|[European CDC](https://www.ecdc.europa.eu/en/cases-2019-ncov-eueea)|CSV|published|NA||
 |Egypt|NA|NA|NA|not started|NA||
 |Finland|healthinstitute_situation_updates|[Finland Institute of Health and Welfare](https://thl.fi/en/web/infectious-diseases/what-s-new/coronavirus-covid-19-latest-updates)|NA|not started|NA||
