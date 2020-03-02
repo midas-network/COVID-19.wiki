@@ -63,6 +63,7 @@ Extraction of the information in another format (preferential format will be CSV
 |Europeean Union|ecdc_situation_update|[European CDC](https://www.ecdc.europa.eu/en/cases-2019-ncov-eueea)|CSV|published|NA||
 |Egypt|NA|NA|NA|not started|NA||
 |Finland|healthinstitute_situation_updates|[Finland Institute of Health and Welfare](https://thl.fi/en/web/infectious-diseases/what-s-new/coronavirus-covid-19-latest-updates)|NA|not started|NA||
+|Finland|healthinstitute_press|[Finland Institute of Health and Welfare Press](https://thl.fi/fi/web/infektiotaudit-ja-rokotukset/ajankohtaista/infektio-ja-rokotusuutiset/uutisia-aiheesta-koronavirus-covid-19)|NA|not started|NA||
 |France|moh_press_release|[France Ministry of Heath](https://solidarites-sante.gouv.fr/actualites/presse/communiques-de-presse/?annee=2020&max_articles=20)|PDF|data processing|not started||
 |France|moh_situation_update|[France National Public Health Agency](https://www.santepubliquefrance.fr/maladies-et-traumatismes/maladies-et-infections-respiratoires/infection-a-coronavirus/articles/covid-19-situation-epidemiologique-en-france)|PDF|data processing|not started||
 |France|moh_press_release|[France National Public Health Agency Press](https://www.santepubliquefrance.fr/maladies-et-traumatismes/maladies-et-infections-respiratoires/infection-a-coronavirus/articles/infection-au-nouveau-coronavirus-sars-cov-2-covid-19-france-et-monde)|PDF|not started|NA||
