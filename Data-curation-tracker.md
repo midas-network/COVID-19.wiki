@@ -38,6 +38,7 @@ Extraction of the information in another format (preferential format will be CSV
 |--|--|---------|--|---|---|---|
 |Australia|moh_situation_updates|[Australia Ministry of Health](https://www.health.gov.au/news/health-alerts/novel-coronavirus-2019-ncov-health-alert)|PDF|data processing|not started||
 |Australia|queensland_gov_situation_updates|[Queensland Government of Health](https://www.health.qld.gov.au/news-events/health-alerts/novel-coronavirus)|PDF|not started|not started||
+|Austria|moh_situation_updates|[Austria Ministry of Health](https://www.sozialministerium.at/Themen/Gesundheit/Uebertragbare-Krankheiten/Infektionskrankheiten-A-Z/Neuartiges-Coronavirus.html)|not started|not started|NA||
 |Belgium|moh_situation_updates|[Belgium Ministry of Health](https://www.info-coronavirus.be/)|PDF|not started|NA||
 |Brazil|moh_press_release|[Brazil Ministry of Health](https://www.saude.gov.br/component/tags/tag/coronavirus)|PDF|not started|not started||
 |Cambodia|moh_situation_updates|[Cambodia Ministry of Heath CDC department](http://www.cdcmoh.gov.kh/448-1-2019-ncov)|PDF and TXT|not updated|NA||
