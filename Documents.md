@@ -1058,11 +1058,11 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 4 February 2020 - [Lauer SA, Grantz KH, Bi Q, et al. The incubation period of 2019-nCoV from publicly reported confirmed cases: estimation and application. medRxiv. 2020:2020.02.02.20020016.](https://doi.org/10.1101/2020.02.02.20020016)
 
-3 February - 2020 [Kim JY, Choe PG, Oh Y, et al. The First Case of 2019 Novel Coronavirus Pneumonia Imported into Korea from Wuhan, China: Implication for Infection Prevention and Control Measures. J Korean Med Sci. 2020;35(5):e61-e61.](https://doi.org/10.3346/jkms.2020.35.e61)
+3 February 2020 - [Kim JY, Choe PG, Oh Y, et al. The First Case of 2019 Novel Coronavirus Pneumonia Imported into Korea from Wuhan, China: Implication for Infection Prevention and Control Measures. J Korean Med Sci. 2020;35(5):e61-e61.](https://doi.org/10.3346/jkms.2020.35.e61)
 
 3 February 2020 - [Tian HY. _2019-nCoV: new challenges from coronavirus_. Zhonghua Yu Fang Yi Xue Za Zhi. 2020;54(0):E001.](https://doi.org/10.3760/cma.j.issn.0253-9624.2020.0001)
 
-4 February 2020 [Cai JH, Wang XS, Ge YL, et al. _First case of 2019 novel coronavirus infection in children in Shanghai_. Zhonghua Er Ke Za Zhi. 2020;58(0):E002.](https://doi.org/10.3760/cma.j.issn.0578-1310.2020.0002)
+4 February 2020 - [Cai JH, Wang XS, Ge YL, et al. _First case of 2019 novel coronavirus infection in children in Shanghai_. Zhonghua Er Ke Za Zhi. 2020;58(0):E002.](https://doi.org/10.3760/cma.j.issn.0578-1310.2020.0002)
 
 3 February 2020 - [Jung S, Kinoshita R, Thompson RN, et al. Epidemiological identification of a novel infectious disease in real time: Analysis of the atypical pneumonia outbreak in Wuhan, China, 2019-20. medRxiv. 2020:2020.01.26.20018887.](https://doi.org/10.1101/2020.01.26.20018887)
 
@@ -1248,7 +1248,7 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 3 February 2020 - [Lei C, Fu W, Qian K, et al. Potent neutralization of 2019 novel coronavirus by recombinant ACE2-Ig. bioRxiv. 2020:2020.02.01.929976.](https://doi.org/10.1101/2020.02.01.929976)
 
-3 February 2020 [Lin S, Shen R, Guo X. Molecular Modeling Evaluation of the Binding Abilities of Ritonavir and Lopinavir to Wuhan Pneumonia Coronavirus Proteases. bioRxiv. 2020:2020.01.31.929695.](https://doi.org/10.1101/2020.01.31.929695)
+3 February 2020 - [Lin S, Shen R, Guo X. Molecular Modeling Evaluation of the Binding Abilities of Ritonavir and Lopinavir to Wuhan Pneumonia Coronavirus Proteases. bioRxiv. 2020:2020.01.31.929695.](https://doi.org/10.1101/2020.01.31.929695)
 
 2 February 2020 - [Beal J, Mitchell T, Wyschogrod D, Manthey J, Clore A. Highly Distinguished Amino Acid Sequences of 2019-nCoV (Wuhan Coronavirus). bioRxiv. 2020:2020.01.31.929497.](https://doi.org/10.1101/2020.01.31.929497)
 
