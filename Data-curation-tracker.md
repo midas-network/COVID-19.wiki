@@ -93,7 +93,8 @@ Extraction of the information in another format (preferential format will be CSV
 |South Korea|line_listings_park_github|[GitHub repository](https://github.com/parksw3/COVID19-Korea)|link to GitHub|published|not started||
 |Spain|moh_situation_update|[Spain Minsitry of Health](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov-China/situacionActual.htm)|PDF|not started|not started|only available in Spanish|
 |Sri Lanka|moh_press-release|[Sri Lanka Ministry of Health](http://www.health.gov.lk/moh_final/sinhala/news_read_more.php?id=812)|not started|not started|NA||
-|Sweden|NA|NA|NA|not started|NA||
+|Sweden|moh_situation_update|[Sweden Ministry of Health](https://www.folkhalsomyndigheten.se/smittskydd-beredskap/utbrott/aktuella-utbrott/covid-19/aktuellt-epidemiologiskt-lage/)|not started|not started|NA||
+|Sweden|moh_press_release|[Sweden Ministry of Health Press](https://www.folkhalsomyndigheten.se/nyheter-och-press/nyhetsarkiv/2020/)|not started|not started|NA||
 |Taiwan|tcdc_situation_updates|[Taiwan CDC](https://www.cdc.gov.tw/En/Bulletin/List/)|PDF|not started|NA||
 |Thailand|moh_situation_updates|[Thailand Ministry of Health](https://ddc.moph.go.th/viralpneumonia/eng/situation.php)|PDF|daily update|not started||
 |Thailand|moh_situation_updates_TH|[Thailand Ministry of Health](https://ddc.moph.go.th/viralpneumonia/situation.php)|PDF|daily update|not started||
