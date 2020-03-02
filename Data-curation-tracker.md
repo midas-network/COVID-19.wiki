@@ -38,7 +38,7 @@ Extraction of the information in another format (preferential format will be CSV
 |--|--|---------|--|---|---|---|
 |Australia|moh_situation_updates|[Australia Ministry of Health](https://www.health.gov.au/news/health-alerts/novel-coronavirus-2019-ncov-health-alert)|PDF|data processing|not started||
 |Australia|queensland_gov_situation_updates|[Queensland Government of Health](https://www.health.qld.gov.au/news-events/health-alerts/novel-coronavirus)|PDF|not started|not started||
-|Austria|moh_situation_updates|[Austria Ministry of Health](https://www.sozialministerium.at/Themen/Gesundheit/Uebertragbare-Krankheiten/Infektionskrankheiten-A-Z/Neuartiges-Coronavirus.html)|not started|not started|NA||
+|Austria|moh_situation_updates|[Austria Ministry of Health](https://www.sozialministerium.at/Themen/Gesundheit/Uebertragbare-Krankheiten/Infektionskrankheiten-A-Z/Neuartiges-Coronavirus.html)|NA|not started|not started|NA||
 |Belgium|moh_situation_updates|[Belgium Ministry of Health](https://www.info-coronavirus.be/)|PDF|not started|NA||
 |Brazil|moh_press_release|[Brazil Ministry of Health](https://www.saude.gov.br/component/tags/tag/coronavirus)|PDF|not started|not started||
 |Cambodia|moh_situation_updates|[Cambodia Ministry of Heath CDC department](http://www.cdcmoh.gov.kh/448-1-2019-ncov)|PDF and TXT|not updated|NA||
@@ -74,6 +74,7 @@ Extraction of the information in another format (preferential format will be CSV
 |Global|case_count_timeline_jhucsse_github|[JHU Center for Systems Science and Engineering](https://github.com/CSSEGISandData/2019-nCoV)|link to GitHub|metadata entry|NA||
 |Global|timeline_ceid|[UGA Center for the Ecology of Infectious Diseases](https://2019-coronavirus-tracker.com/data.html)|CSV|data review|NA||
 |Global|line_listings_hopkins|[Hopking line list](https://docs.google.com/spreadsheets/d/1lA1Q73U6PhWMmnuZlTfooYjKKQsYUn7x5NrL1Oxi8vw/edit#gid=0)|CSV|metadata entry|NA||
+|Greece|moh_press-release|[Greece Ministry of Health Press](https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases?page=1)|NA|not started|not started|NA||
 |Hong Kong|doh_situation_updated|[Hong Kong Department of Health](https://www.chp.gov.hk/files/pdf/enhanced_sur_pneumonia_wuhan_eng.pdf)|PDF|daily update|in process||
 |India|moh_press_release|[India Ministry of Heath](https://pib.gov.in/newsite/pmreleases.aspx?mincode=31)|PDF|not started|NA||
 |Italy|moh_situation_update|[Italy Ministry of Health](http://www.salute.gov.it/portale/nuovocoronavirus/dettaglioContenutiNuovoCoronavirus.jsp?lingua=italiano&id=5351&area=nuovoCoronavirus&menu=vuoto)|PDF|data processing|not started||
@@ -85,7 +86,7 @@ Extraction of the information in another format (preferential format will be CSV
 |Malaysia|moh_situation_update|[Malaysia Ministry of Health](http://www.moh.gov.my/index.php/pages/view/2019-ncov-wuhan)|PDF or CSV|not started|not started||
 |Malaysia|moh_press_release|[Malaysia Ministry of Health Press](http://www.moh.gov.my/index.php/pages/view/2019-ncov-wuhan-kenyataan-akhbar)|PDF|not started|not started||
 |Nepal|moh_situation_reports|[Nepal Ministry of Health](https://heoc.mohp.gov.np/update-on-novel-corona-virus-2019_ncov/)|PDF|not started|not started||
-|Norway|public_health_institute|[Norway Public Health Institute](https://www.fhi.no/en/id/infectious-diseases/coronavirus/)|not started|not started|NA||
+|Norway|public_health_institute|[Norway Public Health Institute](https://www.fhi.no/en/id/infectious-diseases/coronavirus/)|NA|not started|not started|NA||
 |Philippines|moh_situation_updates|[Philippines Ministry of Health](https://www.doh.gov.ph/2019-nCov/situational-report)|JPG|not started|not started||
 |Russian Federation|NA|NA|NA|not started|NA||
 |Singapore|moh_situation_update|[Singapore Ministry of Health](https://www.moh.gov.sg/2019-ncov-wuhan)|PDF|data processing|not started||
@@ -94,10 +95,10 @@ Extraction of the information in another format (preferential format will be CSV
 |South Korea|kcdc_press_releases_en|[South Korea CDC](https://www.cdc.go.kr/board/board.es?mid=a30402000000&bid=0030)|PDF|not updated|not started||
 |South Korea|line_listings_park_github|[GitHub repository](https://github.com/parksw3/COVID19-Korea)|link to GitHub|published|not started||
 |Spain|moh_situation_update|[Spain Minsitry of Health](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov-China/situacionActual.htm)|PDF|not started|not started|only available in Spanish|
-|Sri Lanka|moh_press-release|[Sri Lanka Ministry of Health](http://www.health.gov.lk/moh_final/sinhala/news_read_more.php?id=812)|not started|not started|NA||
-|Sweden|moh_situation_update|[Sweden Ministry of Health](https://www.folkhalsomyndigheten.se/smittskydd-beredskap/utbrott/aktuella-utbrott/covid-19/aktuellt-epidemiologiskt-lage/)|not started|not started|NA||
-|Sweden|moh_press_release|[Sweden Ministry of Health Press](https://www.folkhalsomyndigheten.se/nyheter-och-press/nyhetsarkiv/2020/)|not started|not started|NA||
-|Switzerland|moh_situation_update|[Switzerland Ministry of health](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/novel-cov.html#1001132033)|not started|not started|NA||
+|Sri Lanka|moh_press-release|[Sri Lanka Ministry of Health](http://www.health.gov.lk/moh_final/sinhala/news_read_more.php?id=812)|NA|not started|not started|NA||
+|Sweden|moh_situation_update|[Sweden Ministry of Health](https://www.folkhalsomyndigheten.se/smittskydd-beredskap/utbrott/aktuella-utbrott/covid-19/aktuellt-epidemiologiskt-lage/)|NA|not started|not started|NA||
+|Sweden|moh_press_release|[Sweden Ministry of Health Press](https://www.folkhalsomyndigheten.se/nyheter-och-press/nyhetsarkiv/2020/)|NA|not started|not started|NA||
+|Switzerland|moh_situation_update|[Switzerland Ministry of health](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/novel-cov.html#1001132033)|NA|not started|not started|NA||
 |Taiwan|tcdc_situation_updates|[Taiwan CDC](https://www.cdc.gov.tw/En/Bulletin/List/)|PDF|not started|NA||
 |Thailand|moh_situation_updates|[Thailand Ministry of Health](https://ddc.moph.go.th/viralpneumonia/eng/situation.php)|PDF|daily update|not started||
 |Thailand|moh_situation_updates_TH|[Thailand Ministry of Health](https://ddc.moph.go.th/viralpneumonia/situation.php)|PDF|daily update|not started||
