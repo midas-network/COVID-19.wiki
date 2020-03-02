@@ -95,6 +95,7 @@ Extraction of the information in another format (preferential format will be CSV
 |Sri Lanka|moh_press-release|[Sri Lanka Ministry of Health](http://www.health.gov.lk/moh_final/sinhala/news_read_more.php?id=812)|not started|not started|NA||
 |Sweden|moh_situation_update|[Sweden Ministry of Health](https://www.folkhalsomyndigheten.se/smittskydd-beredskap/utbrott/aktuella-utbrott/covid-19/aktuellt-epidemiologiskt-lage/)|not started|not started|NA||
 |Sweden|moh_press_release|[Sweden Ministry of Health Press](https://www.folkhalsomyndigheten.se/nyheter-och-press/nyhetsarkiv/2020/)|not started|not started|NA||
+|Switzerland|moh_situation_update|[Switzerland Ministry of health](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/novel-cov.html#1001132033)|not started|not started|NA||
 |Taiwan|tcdc_situation_updates|[Taiwan CDC](https://www.cdc.gov.tw/En/Bulletin/List/)|PDF|not started|NA||
 |Thailand|moh_situation_updates|[Thailand Ministry of Health](https://ddc.moph.go.th/viralpneumonia/eng/situation.php)|PDF|daily update|not started||
 |Thailand|moh_situation_updates_TH|[Thailand Ministry of Health](https://ddc.moph.go.th/viralpneumonia/situation.php)|PDF|daily update|not started||
