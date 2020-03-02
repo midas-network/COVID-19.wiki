@@ -82,6 +82,7 @@ Extraction of the information in another format (preferential format will be CSV
 |Italy|piemonte_situation_update|[Italy Piemonte Region](https://www.regione.piemonte.it/web/pinforma/notizie/coronavirus-gli-aggiornamenti-dalla-regione-piemonte)|PDF|data processing|not started||
 |Italy|lombardia_situation_update|[Italy Lombardia Region](https://www.lombardianotizie.online/coronavirus-casi-lombardia/)|PDF|data processing|not started||
 |Iran|NA|NA|NA|not started|NA||
+|Israel|moh_press_release|[Israel Ministry of Health Press](https://www.health.gov.il/NewsAndEvents/SpokemanMesseges/Pages/Messeges.aspx)|NA|not started|not started|NA||
 |Japan|moh_situation_update|[Japan Ministry of Health](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/newpage_00032.html)|PDF or CSV|data processing|not started|NA||
 |Malaysia|moh_situation_update|[Malaysia Ministry of Health](http://www.moh.gov.my/index.php/pages/view/2019-ncov-wuhan)|PDF or CSV|not started|not started||
 |Malaysia|moh_press_release|[Malaysia Ministry of Health Press](http://www.moh.gov.my/index.php/pages/view/2019-ncov-wuhan-kenyataan-akhbar)|PDF|not started|not started||
