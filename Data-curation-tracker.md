@@ -89,6 +89,7 @@ Extraction of the information in another format (preferential format will be CSV
 |Malaysia|moh_situation_update|[Malaysia Ministry of Health](http://www.moh.gov.my/index.php/pages/view/2019-ncov-wuhan)|PDF or CSV|not started|not started||
 |Malaysia|moh_press_release|[Malaysia Ministry of Health Press](http://www.moh.gov.my/index.php/pages/view/2019-ncov-wuhan-kenyataan-akhbar)|PDF|not started|not started||
 |Nepal|moh_situation_reports|[Nepal Ministry of Health](https://heoc.mohp.gov.np/update-on-novel-corona-virus-2019_ncov/)|PDF|not started|not started||
+|Netherland|moh_press_release|[Netherland Ministry of Health Press](https://www.government.nl/topics/coronavirus-covid-19/news)|PDF|not started|NA|NA||
 |Norway|public_health_institute|[Norway Public Health Institute](https://www.fhi.no/en/id/infectious-diseases/coronavirus/)|NA|not started|not started|NA||
 |Philippines|moh_situation_updates|[Philippines Ministry of Health](https://www.doh.gov.ph/2019-nCov/situational-report)|JPG|not started|not started||
 |Russian Federation|NA|NA|NA|not started|NA||
