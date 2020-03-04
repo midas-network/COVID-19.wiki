@@ -19,7 +19,7 @@
 * Created by World Health Organization
 * Format: PDF narrative and tables
 * Original source [here](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/situation-reports)
-* Date range: 2020-01-21 to 2020-03-02
+* Date range: 2020-01-21 to 2020-03-04
 
 ## Global
 ### [nCoV line listings from DXY.cn maintained by NIH Fogarty](https://github.com/midas-network/COVID-19/tree/master/data/cases/global/line_listings_nihfogarty)
@@ -57,26 +57,26 @@
 * Created by Ontario Ministry of Health
 * Format: PDF for viewing
 * Original source [here](https://www.ontario.ca/page/2019-novel-coronavirus-2019-ncov#section-0)
-* Date range: 2020-02-07 to 2020-03-03
+* Date range: 2020-02-07 to 2020-03-04
 
 ## China
 ### [Number of cumulative cases by Chinese prefecture from DXY.cn](https://github.com/midas-network/COVID-19/tree/master/data/cases/china/cumulative_cases_DXY)
 * Created by DXY.cn
 * Format: csv
 * Original source [here](https://ncov.dxy.cn/ncovh5/view/pneumonia)
-* Date range: 2020-02-07 to 2020-03-03
+* Date range: 2020-02-07 to 2020-03-04
 
 ### [Distribution of new coronavirus pneumonia in English](https://github.com/midas-network/COVID-19/tree/master/data/cases/china/daily_cases_chinacdc_EN)
 * Created by China Centers for Disease Control
 * Format: csv
 * Original source [here](http://2019ncov.chinacdc.cn/2019-nCoV/)
-* Date range: 2020-01-10 to 2020-03-02
+* Date range: 2020-01-10 to 2020-03-03
 
 ### [Distribution of new coronavirus pneumonia in Chinese](https://github.com/midas-network/COVID-19/tree/master/data/cases/china/daily_cases_chinacdc_ZH)
 * Created by China Centers for Disease Control
 * Format: csv
 * Original source [here](http://2019ncov.chinacdc.cn/2019-nCoV/)
-* Date range: 2020-01-10 to 2020-03-02
+* Date range: 2020-01-10 to 2020-03-03
 
 ### [Hubei early death](https://github.com/midas-network/COVID-19/tree/master/data/cases/china/death_count_imperial_college)
 * Created by Neil Ferguson, Imperial College London
@@ -89,14 +89,14 @@
 * Created by European Centre for Disease Prevention and Control
 * Format: csv
 * Original source [here](https://www.ecdc.europa.eu/en/cases-2019-ncov-eueea)
-* Date range: 2020-02-12 to 2020-03-03
+* Date range: 2020-02-12 to 2020-03-04
 
 ## Hong Kong
 ### [Latest local situation of Severe Respiratory Disease associated with a Novel Infectious Agent](https://github.com/midas-network/COVID-19/tree/master/data/cases/hong%20kong/doh_situation_updates)
 * Created by Hong Kong Center for Health Protection
 * Format: PDF
 * Original source [here](https://www.chp.gov.hk/files/pdf/enhanced_sur_pneumonia_wuhan_eng.pdf)
-* Date range: 2020-01-23 to 2020-03-03
+* Date range: 2020-01-23 to 2020-03-04
 
 ## South Korea
 ### [Confirmed patient movement route](https://github.com/midas-network/COVID-19/tree/master/data/cases/south%20korea/confirmed_cases_movement)
@@ -109,7 +109,7 @@
 * Created by Korean Centers for Disease Control
 * Format: PDF
 * Original source [here](https://www.cdc.go.kr/board/board.es?mid=a30402000000&bid=0030)
-* Date range: 2020-01-20 to 2020-03-03
+* Date range: 2020-01-20 to 2020-03-04
 
 
 ### [Github repository with line list and summaries of the COVID-19 outbreak in South Korea. Translated and transcribed by Sang Woo Park](https://github.com/midas-network/COVID-19/tree/master/data/cases/south%20korea/line_list_park_github) 
@@ -122,13 +122,13 @@
 * Created by Emergency Operation Center, Department of Disease Control
 * Format: PDF narrative and tables
 * Original source [here](https://ddc.moph.go.th/viralpneumonia/eng/situation.php)
-* Date range: 2020-01-14 to 2020-03-02
+* Date range: 2020-01-14 to 2020-03-03
 
 ### [Novel Coronavirus 2019 Pneumonia Situation in Thai](https://github.com/midas-network/COVID-19/tree/master/data/cases/thailand/moh_situation_updates_TH)
 * Created by Emergency Operation Center, Department of Disease Control
 * Format: PDF narrative and tables
 * Original source [here](https://ddc.moph.go.th/viralpneumonia/situation.php)
-* Date range: 2020-01-10 to 2020-03-02
+* Date range: 2020-01-10 to 2020-03-03
 
 # <a id="Genomic"></a> Genomic data
 ## Nextstrain
