@@ -119,19 +119,29 @@ All documents listed below have been added to a Mendeley reference library. An X
 # <a id="preprint"></a> Pre-prints & Peer-Reviewed Papers
 
 ## <a id="estimate"></a> Estimating Epidemiological Parameters
+3 March 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. March 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
+
+3 March 2020 - [Qi R, Ye C, Qin X, Yu X-J. Case fatality rate of novel coronavirus disease 2019 in China. medRxiv. March 2020:2020.02.26.20028076.](https://doi.org/10.1101/2020.02.26.20028076)
+
+3 March 2020 - [Tang K, Huang Y, Chen M. Novel Coronavirus 2019 (Covid-19) epidemic scale estimation: topological network-based infection dynamic model. medRxiv. March 2020:2020.02.20.20023572.](https://doi.org/10.1101/2020.02.20.20023572)
+
+3 March 2020 - [Tariq A, Lee Y, Roosa K, Blumberg S, Yan P, MA S, Chowell G. Real-time monitoring the transmission potential of COVID-19 in Singapore, February 2020. medRxiv. March 2020:2020.02.21.20026435.](https://doi.org/10.1101/2020.02.21.20026435)
+
+3 March 2020 - [Wang X, Ma Z, Ning Y, Chen C, Chen R, Chen Q, Zhang H, Li C, He Y, Wang T, Tong C, Wu J, Li Y, Ma H, Zhang S, Zhao H. Estimating the case fatality ratio of the COVID-19 epidemic in China. medRxiv. March 2020:2020.02.17.20023630.](https://doi.org/10.1101/2020.02.17.20023630)
+
 2 March 2020 - [Hao T. Infection Dynamics of Coronavirus Disease 2019 (Covid-19) Modeled with the Integration of the Eyring Rate Process Theory and Free Volume Concept. medRxiv. March 2020:2020.02.26.20028571.](https://doi.org/10.1101/2020.02.26.20028571)
 
 2 March 2020 - [Li C, Jinhu X, Liu J, Zhou Y. The within-host viral kinetics of SARS-CoV-2. bioRxiv. March 2020:2020.02.29.965418.](https://doi.org/10.1101/2020.02.29.965418)
 
 2 March 2020 - [Shim E, Tariq A, Choi W, Lee Y, Chowell G. Transmission potential of COVID-19 in South Korea. medRxiv. March 2020:2020.02.27.20028829.](https://doi.org/10.1101/2020.02.27.20028829)
 
-2 March 2020 - [Tariq A, Lee Y, Roosa K, Blumberg S, Yan P, MA S, Chowell G. Real-time monitoring the transmission potential of COVID-19 in Singapore, February 2020. medRxiv. March 2020:2020.02.21.20026435.](https://doi.org/10.1101/2020.02.21.20026435)
-
 2 March 2020 - [Zhao S, Cao P, Gao D, Zhuang Z, Chong M, Cai Y, Ran J, Wang K, Lou Y, Wang W, Yang L, He D, Wang MH. Modelling the coronavirus disease (COVID-19) outbreak on the Diamond Princess ship using the public surveillance data from January 20 to February 20, 2020. medRxiv. March 2020:2020.02.26.20028449.](https://doi.org/10.1101/2020.02.26.20028449)
 
 1 March 2020 - [Li M, Chen P, Yuan Q, Song B, Ma J. Transmission characteristics of the COVID-19 outbreak in China: a study driven by data. medRxiv. March 2020:2020.02.26.20028431.](https://doi.org/10.1101/2020.02.26.20028431)
 
 29 February 2020 - [Han H. Estimate the incubation period of coronavirus 2019 (COVID-19). medRxiv. February 2020:2020.02.24.20027474.](https://doi.org/10.1101/2020.02.24.20027474)
+
+29 February 2020 - [Nishiura H. Backcalculating the Incidence of Infection with COVID-19 on the Diamond Princess. J Clin Med. 2020;9(3):657.](https://doi.org/10.3390/jcm9030657)
 
 29 February 2020 - [Zhao S, Cao P, Gao D, Zhuang Z, Chong M, Cai Y, Ran J, Wang K, Lou Y, Wang W, Yang L, He D, Wang MH. Modelling the coronavirus disease (COVID-19) outbreak on the Diamond Princess ship using the public surveillance data from January 20 to February 20, 2020. medRxiv. February 2020:2020.02.26.20028449.](https://doi.org/10.1101/2020.02.26.20028449)
 
@@ -153,8 +163,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 27 February 2020 - [Ying S, Li F, Geng X, Li Z, Du X, Chen H, Chen S, Zhang M, Shao Z, Wu Y, Syeda MZ, Yan F, Che L, Zhang B, Lou J, Wang S, Chen Z, Li W, Shen Y, et al. Spread and control of COVID-19 in China and their associations with population movement, public health emergency measures, and medical resources. medRxiv. February 2020:2020.02.24.20027623.](https://doi.org/10.1101/2020.02.24.20027623)
 
-26 February - [Qi R, Ye C, Qin X, Yu X-J. Case fatality rate of novel coronavirus disease 2019 in China. medRxiv. February 2020:2020.02.26.20028076.](https://doi.org/10.1101/2020.02.26.20028076)
-
 26 February - [Wu SS, Sun PP, Li RL, Zhao L, Wang YL, Jiang LF, Deng JB. Epidemiological Development of Novel Coronavirus Pneumonia in China and Its Forecast. medRxiv. February 2020:2020.02.21.20026229.](https://doi.org/10.1101/2020.02.21.20026229)
 
 25 February 2020 - [Chong YC. A Novel Method for the Estimation of a Dynamic Effective Reproduction Number (Dynamic-R) in the CoViD-19 Outbreak. medRxiv. February 2020:2020.02.22.20023267.](https://doi.org/10.1101/2020.02.22.20023267)
@@ -175,8 +183,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 25 February 2020 - [Wang P, Lu J, Jin Y, Zhu M, Wang L, Chen S. Epidemiological characteristics of 1212 COVID-19 patients in Henan, China. medRxiv. February 2020:2020.02.21.20026112.](https://doi.org/10.1101/2020.02.21.20026112)
 
-25 February 2020 - [Wang X, Ma Z, Ning Y, Chen C, Chen R, Chen Q, Zhang H, Li C, He Y, Wang T, Tong C, Wu J, Li Y, Ma H, Zhang S, Zhao H. Estimating the case fatality ratio of the COVID-19 epidemic in China. medRxiv. February 2020:2020.02.17.20023630.](https://doi.org/10.1101/2020.02.17.20023630)
-
 25 February 2020 - [Zhang KK, Xie L, Lawless L, Zhou H, Gao G, Xue C. Characterizing the transmission and identifying the control strategy for COVID-19 through epidemiological modeling. medRxiv. February 2020:2020.02.24.20026773.](https://doi.org/10.1101/2020.02.24.20026773)
 
 25 February 2020 - [Zhao S, Gao D, Zhuang Z, Chong M, Cai Y, Ran J, Cao P, Wang K, Lou Y, Wang W, Yang L, He D, Wang M. Estimating the serial interval of the novel coronavirus disease (COVID-19): A statistical analysis using the public data in Hong Kong from January 16 to February 15, 2020. medRxiv. February 2020:2020.02.21.20026559.](https://doi.org/10.1101/2020.02.21.20026559)
@@ -194,8 +200,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 23 February 2020 - [Mizumoto K, Chowell G. Estimating the risk of 2019 Novel Coronavirus death during the course of the outbreak in China, 2020. medRxiv. February 2020:2020.02.19.20025163.](https://doi.org/10.1101/2020.02.19.20025163)
 
 23 February 2020 - [Mizumoto K, Kagaya K, Zarebski A, Chowell G. Estimating the Asymptomatic Ratio of 2019 Novel Coronavirus onboard the Princess Cruises Ship, 2020. medRxiv. February 2020:2020.02.20.20025866.](https://doi.org/10.1101/2020.02.20.20025866)
-
-23 February 2020 - [Tang K, Huang Y, Chen M. Novel Coronavirus 2019 (Covid-19) epidemic scale estimation: topological network-based infection dynamic model. medRxiv. February 2020:2020.02.20.20023572.](https://doi.org/10.1101/2020.02.20.20023572)
 
 23 February 2020 - [Wang H, Wang Z, Dong Y, Chang R, Xu C, Yu X, Zhang S, Tsamlag L, Shang M, Huang J, Wang Y, Xu G, Shen T, Zhang X, Cai Y. Phase adjusted estimation of the number of 2019 novel coronavirus cases in Wuhan, China. medRxiv. February 2020:2020.02.18.20024281.](https://doi.org/10.1101/2020.02.18.20024281)
 
@@ -352,6 +356,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 ## <a id="spread"></a> Spread and Possibility of Containment
 3 March 2020 - [Lin Y-C, Chi W-J, Lin Y-T, Lai C-Y. The spatiotemporal estimation of the dynamic risk and the international transmission of 2019 Novel Coronavirus (COVID-19) outbreak: A global perspective. medRxiv. March 2020:2020.02.29.20029413.](https://doi.org/10.1101/2020.02.29.20029413)
 
+3 March 2020 - [Yang K, Wang L, Li F, Chen D, Li X, Qiu C, Chen R. Analysis of epidemiological characteristics of coronavirus 2019 infection and preventive measures in Shenzhen China: a heavy population city. medRxiv. March 2020:2020.02.28.20028555.](https://doi.org/10.1101/2020.02.28.20028555)
+
 2 March 2020 - [Adiga A, Venkatramanan S, Peddireddy A, Telionis A, Dickerman A, Wilson A, Bura A, Warren A, Vullikanti A, Klahn BD, Mao C, Xie D, Machi D, Raymond E, Meng F, Barrow G, Baek H, Mortveit H, Schlitt J, et al. Evaluating the impact of international airline suspensions on COVID-19 direct importation risk. medRxiv. March 2020:2020.02.20.20025882.](https://doi.org/10.1101/2020.02.20.20025882)
 
 1 March 2020 - [Castorina P, Iorio A, Lanteri D. Data analysis on Coronavirus spreading by macroscopic growth laws. March 2020. http://arxiv.org/abs/2003.00507.](http://arxiv.org/abs/2003.00507)
@@ -476,11 +482,21 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="scenario"></a> Scenario Projections & Forecasting
+3 March 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. March 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
+
+3 March 2020 - [Li Y, Liang M, Yin X, Liu X, Hao M, Hu Z, Wang Y, Jin L. COVID-19 Epidemic Outside China: 34 Founders and Exponential Growth. medRxiv. March 2020:2020.03.01.20029819.](https://doi.org/10.1101/2020.03.01.20029819)
+
 3 March 2020 - [Lin Y-C, Chi W-J, Lin Y-T, Lai C-Y. The spatiotemporal estimation of the dynamic risk and the international transmission of 2019 Novel Coronavirus (COVID-19) outbreak: A global perspective. medRxiv. March 2020:2020.02.29.20029413.](https://doi.org/10.1101/2020.02.29.20029413)
+
+3 March 2020 - [Neher RA, Dyrdak R, Druelle V, Hodcroft EB, Albert J. Impact of seasonal forcing on a potential SARS-CoV-2 pandemic. medRxiv. March 2020:2020.02.13.20022806.](https://doi.org/10.1101/2020.02.13.20022806)
 
 3 March 2020 - [Song PX, Wang L, Zhou Y, He J, Zhu B, Wang F, Tang L, Eisenberg M. An epidemiological forecast model and software assessing interventions on COVID-19 epidemic in China. medRxiv. March 2020:2020.02.29.20029421.](https://doi.org/10.1101/2020.02.29.20029421)
 
+3 March 2020 - [Tang K, Huang Y, Chen M. Novel Coronavirus 2019 (Covid-19) epidemic scale estimation: topological network-based infection dynamic model. medRxiv. March 2020:2020.02.20.20023572.](https://doi.org/10.1101/2020.02.20.20023572)
+
 3 March 2020 - [Zhang Z, Long C, Yao W, Ying Q, Fu X. Forecasting the Cumulative Number of COVID-19 Deaths in China: Can More Lives Be Saved? medRxiv. March 2020:2020.03.02.20030064.](https://doi.org/10.1101/2020.03.02.20030064)
+
+3 March 2020 - [Ziff RM, Ziff AL. Fractal kinetics of COVID-19 pandemic. medRxiv. March 2020:2020.02.16.20023820.](https://doi.org/10.1101/2020.02.16.20023820)
 
 2 March 2020 - [Hao T. Infection Dynamics of Coronavirus Disease 2019 (Covid-19) Modeled with the Integration of the Eyring Rate Process Theory and Free Volume Concept. medRxiv. March 2020:2020.02.26.20028571.](https://doi.org/10.1101/2020.02.26.20028571)
 
@@ -495,6 +511,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 29 February 2020 - [Zhang F, Zhang J, Cao M, Hui C. A simple ecological model captures the transmission pattern of the coronavirus COVID-19 outbreak in China. medRxiv. February 2020:2020.02.27.20028928.](https://doi.org/10.1101/2020.02.27.20028928)
 
 29 February  2020 - [Zhao S, Chen H. Modeling the Epidemic Dynamics and Control of COVID-19 Outbreak in China. medRxiv. February 2020:2020.02.27.20028639.](https://doi.org/10.1101/2020.02.27.20028639)
+
+28 February 2020 - [Hellewell J, Abbott S, Gimma A, Bosse NI, Jarvis CI, Russell TW, Munday JD, Kucharski AJ, Edmunds WJ, Funk S, Eggo RM, Sun F, Flasche S, Quilty BJ, Davies N, Liu Y, Clifford S, Klepac P, Jit M, et al. Feasibility of controlling COVID-19 outbreaks by isolation of cases and contacts. Lancet Glob Heal. February 2020.](https://doi.org/10.1016/S2214-109X(20)30074-7)
 
 28 February 2020 - [Liu Z, Magal P, Seydi O, Webb G. Predicting the cumulative number of cases for the COVID-19 epidemic in China from early data. February 2020. http://arxiv.org/abs/2002.12298.](http://arxiv.org/abs/2002.12298)
 
@@ -511,8 +529,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 26 February 2020 - [Wang W, Wang Y, Zhang X, Li Y, Jia X, Dang S. WeChat, a Chinese social media, may early detect the SARS-CoV-2 outbreak in 2019. medRxiv. February 2020:2020.02.24.20026682.](https://doi.org/10.1101/2020.02.24.20026682)
 
 26 February - [Wu SS, Sun PP, Li RL, Zhao L, Wang YL, Jiang LF, Deng JB. Epidemiological Development of Novel Coronavirus Pneumonia in China and Its Forecast. medRxiv. February 2020:2020.02.21.20026229.](https://doi.org/10.1101/2020.02.21.20026229)
-
-25 February 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. February 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
 
 25 February 2020 - [Galaxy and HyPhy Development Teams, Nekrutenko A, Pond SLK. No more business as usual: agile and effective responses to emerging pathogen threats require open data and open analytics. bioRxiv. February 2020:2020.02.21.959973.](https://doi.org/10.1101/2020.02.21.959973)
 
@@ -546,8 +562,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 20 February 2020 - [Wu H, Huang J, Zhang CJ, He Z, Ming W. Facemask shortage and the coronavirus disease (COVID-19) outbreak: Reflection on public health measures. medRxiv. February 2020:2020.02.11.20020735.](https://doi.org/10.1101/2020.02.11.20020735)
 
-20 February 2020 - [Ziff RM, Ziff AL. Fractal kinetics of COVID-19 pandemic. medRxiv. February 2020:2020.02.16.20023820.](https://doi.org/10.1101/2020.02.16.20023820)
-
 19 February 2020 - [Wu K, Zheng J, Chen J. Utilize State Transition Matrix Model to Predict the Novel Corona Virus Infection Peak and Patient Distribution. medRxiv. February 2020:2020.02.16.20023614.](https://doi.org/10.1101/2020.02.16.20023614)
 
 18 February 2020 - [Bu J, Peng D-D, Xiao H, et al. Analysis of meteorological conditions and prediction of epidemic trend of 2019-nCoV infection in 2020. medRxiv. February 2020:2020.02.13.20022715.](https://doi.org/10.1101/2020.02.13.20022715)
@@ -573,8 +587,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 17 February 2020 - [Keeling MJ, Hollingsworth TD, Read JM. The Efficacy of Contact Tracing for the Containment of the 2019 Novel Coronavirus (COVID-19). medRxiv. February 2020:2020.02.14.20023036.](https://doi.org/10.1101/2020.02.14.20023036)
 
 17 February 2020 - [Luo W, Majumder MS, Liu D, et al. The role of absolute humidity on transmission rates of the COVID-19 outbreak. medRxiv. January 2020:2020.02.12.20022467.](https://doi.org/10.1101/2020.02.12.20022467)
-
-17 February 2020 - [Neher RA, Dyrdak R, Druelle V, Hodcroft EB, Albert J. Impact of seasonal forcing on a potential SARS-CoV-2 pandemic. medRxiv. February 2020:2020.02.13.20022806.](https://doi.org/10.1101/2020.02.13.20022806)
 
 16 February 2020 - [Zhu X, Zhang A, Xu S, et al. Spatially Explicit Modeling of 2019-nCoV Epidemic Trend based on Mobile Phone Data in Mainland China. medRxiv. February 2020:2020.02.09.20021360.](https://doi.org/10.1101/2020.02.09.20021360)
 
@@ -834,6 +846,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="clinical"></a> Clinical and Community Trials
+3 March 2020 - [Zhu R, Gao R, Robert S-H, Gao J, Yang S, Zhu C. Systematic Review of the Registered Clinical Trials of Coronavirus Diseases 2019 (COVID-19). medRxiv. March 2020:2020.03.01.20029611. ](https://doi.org/10.1101/2020.03.01.20029611)
+
 19 February 2020 - [Gao J, Tian Z, Yang X. Breakthrough: Chloroquine phosphate has shown apparent efficacy in treatment of COVID-19 associated pneumonia in clinical studies. Biosci Trends. 2020:2020.01047.](https://doi.org/10.5582/bst.2020.01047)
 
 30 January 2020 - [Pillaiyar T, Meenakshisundaram S, Manickam M. Recent discovery and development of inhibitors targeting coronaviruses. Drug Discov Today. January 2020:S1359-6446(20)30041-6.](https://doi.org/10.1016/j.drudis.2020.01.015)
