@@ -1676,6 +1676,10 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="other"></a> Other studies
+2  March 2020 - [﻿Coronaviridae Study Group of the International Committee on Taxonomy of Viruses. The species Severe acute respiratory syndrome-related coronavirus: classifying 2019-nCoV and naming it SARS-CoV-2. Nat Microbiol. March 2020.](https://doi.org/10.1038/s41564-020-0695-z)
+
+27 February 2020 - [Wu T, Ge X, Yu G. An R package and a website with real-time data on the COVID-19 coronavirus outbreak. medRxiv. February 2020:2020.02.25.20027433.](https://doi.org/10.1101/2020.02.25.20027433)
+
 13 February 2020 - [Cowling BJ, Leung GM. Epidemiological research priorities for public health control of the ongoing global novel coronavirus (2019-nCoV) outbreak. Eurosurveillance. February 2020:2000110.](https://doi.org/10.2807/1560-7917.ES.2020.25.6.2000110)
 
 11 February 2020 - [Swerdlow DL, Finelli L. Preparation for Possible Sustained Transmission of 2019 Novel Coronavirus. JAMA. February 2020.](https://doi.org/10.1001/jama.2020.1960)
