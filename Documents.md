@@ -768,6 +768,18 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="virus"></a> Virus Evolution
+4 March 2020 - [Wu Y. Strong evolutionary convergence of receptor-binding protein spike between COVID-19 and SARS-related coronaviruses. bioRxiv. March 2020:2020.03.04.975995.](https://doi.org/10.1101/2020.03.04.975995)
+
+2 March 2020 - [Lv L, Li G, Chen J, Liang X, Li Y. Comparative genomic analysis revealed specific mutation pattern between human coronavirus SARS-CoV-2 and Bat-SARSr-CoV RaTG13. bioRxiv. March 2020:2020.02.27.969006.](https://doi.org/10.1101/2020.02.27.969006)
+
+2 March 2020 - [Wu A, Niu P, Wang L, Zhou H, Zhao X, Wang W, Wang J, Ji C, Ding X, Wang X, Lu R, Gold S, Aliyari S, Zhang S, Vikram E, Zou A, Lenh E, Chen J, Ye F, et al. Mutations, Recombination and Insertion in the Evolution of 2019-nCoV. bioRxiv. March 2020:2020.02.29.971101.](https://doi.org/10.1101/2020.02.29.971101)
+
+27 February 2020 - [Li X, Zai J, Zhao Q, Nie Q, Li Y, Foley BT, Chaillon A. Evolutionary history, potential intermediate animal host, and cross-species analyses of SARS-CoV-2. J Med Virol. February 2020.](https://doi.org/10.1002/jmv.25731)
+
+26 February 2020 - [Zhang L, Yang J-R, Zhang Z, Lin Z. Genomic variations of COVID-19 suggest multiple outbreak sources of transmission. medRxiv. February 2020:2020.02.25.20027953.](https://doi.org/10.1101/2020.02.25.20027953)
+
+25 February 2020 - [Cui H, Gao Z, Liu M, Lu S, Mkandawire W, Narykov O, Srinivasan S, Sun M, Korkin D. Structural Genomics and Interactomics of 2019 Wuhan Novel Coronavirus, SARS-CoV-2, Indicate Evolutionary Conserved Functional Regions of Viral Proteins. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0372.V1)
+
 25 February 2020 - [Galaxy and HyPhy Development Teams, Nekrutenko A, Pond SLK. No more business as usual: agile and effective responses to emerging pathogen threats require open data and open analytics. bioRxiv. February 2020:2020.02.21.959973.](https://doi.org/10.1101/2020.02.21.959973)
 
 25 February 2020 - [Gu H, Chu DKW, Peiris JSM, Poon LLM. Multivariate Analyses of Codon Usage in 2019 Novel Coronavirus on the Genomic Landscape of Betacoronavirus. bioRxiv. February 2020:2020.02.15.950568.](https://doi.org/10.1101/2020.02.15.950568)
@@ -872,7 +884,153 @@ All documents listed below have been added to a Mendeley reference library. An X
 ## <a id="observational"></a> Observational Studies
 4 March 2020 - [Bi Q, Wu Y, Mei S, Ye C, Zou X, Zhang Z, Liu X, Wei L, Truelove SA, Zhang T, Gao W, Cheng C, Tang X, Wu X, Wu Y, Sun B, Huang S, Sun Y, Zhang J, et al. Epidemiology and Transmission of COVID-19 in Shenzhen China: Analysis of 391 cases and 1,286 of their close contacts. medRxiv. March 2020:2020.03.03.20028423.](https://doi.org/10.1101/2020.03.03.20028423)
 
+4  March 2020 - [Williams O. COVID-19, Australia: Epidemiology Report 5: Reporting week ending 19:00 AEDT 29 February 2020. Commun Dis Intell. 2020;44.](https://doi.org/10.33321/cdi.2020.44.20)
+
+3  March 2020 - [Arashiro T, Furukawa K, Nakamura A. COVID-19 in 2 Persons with Mild Upper Respiratory Symptoms on a Cruise Ship, Japan. Emerg Infect Dis. 2020;26(6).](https://doi.org/10.3201/eid2606.200452)
+
+3  March 2020 - [Chen X, Zhao B, Qu Y, Chen Y, Xiong J, Feng Y, Men D, Huang Q, Liu Y, Yang B, Ding J, Li F. Detectable serum SARS-CoV-2 viral load (RNAaemia) is closely associated with drastically elevated interleukin 6 (IL-6) level in critically ill COVID-19 patients. medRxiv. March 2020:2020.02.29.20029520.](https://doi.org/10.1101/2020.02.29.20029520)
+
+3  March 2020 - [Cui P, Chen Z, Wang T, Dai J, Zhang J, Ding T, Jiang J, Liu J, Zhang C, Shan W, Wang S, Rong Y, Chang J, Miao X, Ma X, Wang S. Clinical features and sexual transmission potential of SARS-CoV-2 infected female patients: a descriptive study in Wuhan, China. medRxiv. March 2020:2020.02.26.20028225.](https://doi.org/10.1101/2020.02.26.20028225)
+
+3  March 2020 - [Dey SK, Rahman MM, Siddiqi UR, Howlader A. Analyzing the Epidemiological Outbreak of COVID‐19: A Visual Exploratory Data Analysis (EDA) Approach. J Med Virol. March 2020:jmv.25743.](https://doi.org/10.1002/jmv.25743)
+
+3  March 2020 - [Harcourt J, Tamin A, Lu X, Kamili S, Sakthivel SK, Wang L, Murray J, Queen K, Lynch B, Whitaker B, Tao Y, Paden C, Zhang J, Li Y, Uehara A, Wang H, Goldsmith C, Bullock H, Gautam R, et al. Isolation and characterization of SARS-CoV-2 from the first US COVID-19 patient. bioRxiv. March 2020:2020.03.02.972935.](https://doi.org/10.1101/2020.03.02.972935)
+
+3  March 2020 - [Jia X, Zhang P, Tian Y, Wang J, Zeng H, Wang J, Jiao L, Chen Z, Zhang L, He H, He K, Liu Y. Clinical significance of IgM and IgG test for diagnosis of highly suspected COVID-19 infection. medRxiv. March 2020:2020.02.28.20029025.](https://doi.org/10.1101/2020.02.28.20029025)
+
+3  March 2020 - [Lai THT, Tang EWH, Chau SKY, Fung KSC, Li KKW. Stepping up infection control measures in ophthalmology during the novel coronavirus outbreak: an experience from Hong Kong. Graefe’s Arch Clin Exp Ophthalmol. March 2020.](https://doi.org/10.1007/s00417-020-04641-8)
+
+3  March 2020 - [Li L, Li S, Xu M, Zheng S, Duan Z, Chen Y, Li J. The level of plasma C-reactive protein is closely related to the liver injury in patients with COVID-19. medRxiv. March 2020:2020.02.28.20028514.](https://doi.org/10.1101/2020.02.28.20028514)
+
+3  March 2020 - [Liu F, Long X, Zou W, Fang M, Wu W, Li W, Zhang B, Zhang W, Chen X, Zhang Z. Highly ACE2 Expression in Pancreas May Cause Pancreas Damage After SARS-CoV-2 Infection. medRxiv. March 2020:2020.02.28.20029181.](https://doi.org/10.1101/2020.02.28.20029181)
+
+3  March 2020 - [Liu J, Liao X, Qian S, Yuan J, Wang F, Liu Y, Wang Z, Wang F-S, Liu L, Zhang Z. Community Transmission of Severe Acute Respiratory Syndrome Coronavirus 2, Shenzhen, China, 2020. Emerg Infect Dis. 2020;26(6).](https://doi.org/10.3201/eid2606.200239)
+
+3  March 2020 - [Liu R, Ming X, Zhu H, Song L, Gao Z, Gao L, Jia S, Zhang C, Xu O, Zhou J, Yuan J, Zhang J. Association of Cardiovascular Manifestations with In-hospital Outcomes in Patients with COVID-19: A Hospital Staff Data. medRxiv. March 2020:2020.02.29.20029348.](https://doi.org/10.1101/2020.02.29.20029348)
+
+3  March 2020 - [Nishiura H, Oshitani H, Kobayashi T, Saito T, Sunagawa T, Matsui T, Wakita T, Team MC-19 R, Suzuki M. Closed environments facilitate secondary transmission of coronavirus disease 2019 (COVID-19). medRxiv. March 2020:2020.02.28.20029272.](https://doi.org/10.1101/2020.02.28.20029272)
+
+3  March 2020 - [Peng X, Xu X, Li Y, Cheng L, Zhou X, Ren B. Transmission routes of 2019-nCoV and controls in dental practice. Int J Oral Sci. 2020;12(1):9.](https://doi.org/10.1038/s41368-020-0075-9)
+
+3  March 2020 - [Qi D, Yan X, Tang X, Peng J, Yu Q, Feng L, Yuan G, Zhang A, Chen Y, Yuan J, Huang X, Zhang X, Hu P, Song Y, Qian C, Sun Q, Wang D, Tong J, Xiang J. Epidemiological and clinical features of 2019-nCoV acute respiratory disease cases in Chongqing municipality, China: a retrospective, descriptive, multiple-center study. medRxiv. March 2020:2020.03.01.20029397.](https://doi.org/10.1101/2020.03.01.20029397)
+
+3  March 2020 - [Qi X, Jiang Z, YU Q, Shao C, Zhang H, Yue H, Ma B, Wang Y, Liu C, Meng X, Huang S, Wang J, Xu D, Lei J, Xie G, Huang H, Yang J, Ji J, Pan H, et al. Machine learning-based CT radiomics model for predicting hospital stay in patients with pneumonia associated with SARS-CoV-2 infection: A multicenter study. medRxiv. March 2020:2020.02.29.20029603.](https://doi.org/10.1101/2020.02.29.20029603)
+
+3  March 2020 - [Rao ASRS, Vazquez JA. Identification of COVID-19 Can be Quicker through Artificial Intelligence framework using a Mobile Phone-Based Survey in the Populations when Cities/Towns Are Under Quarantine. Infect Control Hosp Epidemiol. March 2020:1-18.](https://doi.org/10.1017/ice.2020.61)
+
+3  March 2020 - [Tan L, Wang Q, Zhang D, Ding J, Huang Q, Tang Y-Q, Wang Q, Miao H. Lymphopenia predicts disease severity of COVID-19: a descriptive and predictive study. medRxiv. March 2020:2020.03.01.20029074.](https://doi.org/10.1101/2020.03.01.20029074)
+
+3  March 2020 - [Wang Y, Zhou Y, Yang Z, Xia D, Geng S. Clinical Characteristics of Patients with Severe Pneumonia Caused by the 2019 Novel Coronavirus in Wuhan, China. medRxiv. March 2020:2020.03.02.20029306.](https://doi.org/10.1101/2020.03.02.20029306)
+
+3  March 2020 - [Xing Q, Li G, Xing Y, Chen T, Li W, Ni W, Deng K, Gao R, Chen C, Gao Y, Li Q, Yu G, Tong J, Li W, Hao G, Sun Y, Zhang A, Wu Q, Ma G, et al. Precautions are Needed for COVID-19 Patients with Coinfection of Common Respiratory Pathogens. medRxiv. March 2020:2020.02.29.20027698.](https://doi.org/10.1101/2020.02.29.20027698)
+
+3  March 2020 - [Yang P, Ding Y, Xu Z, Pu R, Li P, Yan J, Liu J, Meng F, Huang L, Shi L, Jiang T, Qin E, Zhao M, Zhang D, Zhao P, Yu L, Wang Z, Hong Z, Xiao Z, et al. Epidemiological and clinical features of COVID-19 patients with and without pneumonia in Beijing, China. medRxiv. March 2020:2020.02.28.20028068.](https://doi.org/10.1101/2020.02.28.20028068)
+
+3  March 2020 - [Young BE, Ong SWX, Kalimuddin S, Low JG, Tan SY, Loh J, Ng O-T, Marimuthu K, Ang LW, Mak TM, Lau SK, Anderson DE, Chan KS, Tan TY, Ng TY, Cui L, Said Z, Kurupatham L, Chen MI-C, et al. Epidemiologic Features and Clinical Course of Patients Infected With SARS-CoV-2 in Singapore. JAMA. March 2020.](https://doi.org/10.1001/jama.2020.3204)
+
+3  March 2020 - [Zhan S, Yang YY, Fu C. Public’s early response to the novel coronavirus–infected pneumonia. Emerg Microbes Infect. 2020;9(1):534-534.](https://doi.org/10.1080/22221751.2020.1732232)
+
+3  March 2020 - [Zhang G, Yang H, Zhang A, Shen Q, Wang L, Li Z, Li Y, Zhao L, Du Y, Sun L, Zhao B, Zhu H, Fu H, Li X, Gao X, Hao S, Ding J, Chen Z, Xu Z, et al. The Impact of the COVID-19 Outbreak on the Medical Treatment of Chinese Children with Chronic Kidney Disease (CKD)：A Multicenter Cross-section Study in the Context of a Public Health Emergency of International Concern. medRxiv. March 2020:2020.02.28.20029199.](https://doi.org/10.1101/2020.02.28.20029199)
+
+3  March 2020 - [Zhang J, Wang S, Xue Y. Fecal specimen diagnosis 2019 Novel Coronavirus–Infected Pneumonia. J Med Virol. March 2020:jmv.25742.](https://doi.org/10.1002/jmv.25742)
+
+3  March 2020 - [Zhao W, Zhong Z, Xie X, Yu Q, Liu J. Relation Between Chest CT Findings and Clinical Conditions of Coronavirus Disease (COVID-19) Pneumonia: A Multicenter Study. AJR Am J Roentgenol. March 2020:1-6.](https://doi.org/10.2214/AJR.20.22976)
+
+2  March 2020 - [Bae J-M. A Chinese Case of COVID-19 Did Not Show Infectivity During the Incubation Period: Based on an Epidemiological Survey. J Prev Med Public Heal. March 2020.](https://doi.org/10.3961/jpmph.20.048)
+
+2  March 2020 - [Jiang Y, Wang H, Chen Y, He J, Chen L, Liu Y, Hu X, Li A, Liu S, Zhang P, Zou H, Hua S. Clinical Data on Hospital Environmental Hygiene Monitoring and Medical Staffs Protection during the Coronavirus Disease 2019 Outbreak. medRxiv. March 2020:2020.02.25.20028043.](https://doi.org/10.1101/2020.02.25.20028043)
+
+2  March 2020 - [Mejova Y, Kalimeri K. Advertisers Jump on Coronavirus Bandwagon: Politics, News, and Business. March 2020. http://arxiv.org/abs/2003.00923.](http://arxiv.org/abs/2003.00923)
+
+2  March 2020 - [Sookaromdee P, Wiwaniveitkit V. Imported Novel Coronavirus Infections: Observation on Active and Passive Case Detection in Thailand. Popul Health Manag. March 2020:pop.2020.0014.](https://doi.org/10.1089/pop.2020.0014)
+
+1  March 2020 - [Chen J, Wu L, Zhang J, Zhang L, Gong D, Zhao Y, Hu S, Wang Y, Hu X, Zheng B, Zhang K, Wu H, Dong Z, Xu Y, Zhu Y, Chen X, Yu L, Yu H. Deep learning-based model for detecting 2019 novel coronavirus pneumonia on high-resolution computed tomography: a prospective study. medRxiv. March 2020:2020.02.25.20021568.](https://doi.org/10.1101/2020.02.25.20021568)
+
+1  March 2020 - [Fu H, Li H, Tang X, Li X, Shen J, Zhou Y, Xu B, Luo Y. Analysis on the Clinical Characteristics of 36 Cases of Novel Coronavirus Pneumonia in Kunming. medRxiv. March 2020:2020.02.28.20029173.](https://doi.org/10.1101/2020.02.28.20029173)
+
 1 March 2020 - [Li M, Chen P, Yuan Q, Song B, Ma J. Transmission characteristics of the COVID-19 outbreak in China: a study driven by data. medRxiv. March 2020:2020.02.26.20028431.](https://doi.org/10.1101/2020.02.26.20028431)
+
+1  March 2020 - [Yan L, Zhang H-T, Xiao Y, Wang M, Sun C, Liang J, Li S, Zhang M, Guo Y, Xiao Y, Tang X, Cao H, Tan X, Huang N, Jiao B, Luo A, Cao Z, Xu H, Yuan Y. Prediction of survival for severe Covid-19 patients with three clinical features: development of a machine learning-based prognostic model with clinical data in Wuhan. medRxiv. March 2020:2020.02.27.20028027.](https://doi.org/10.1101/2020.02.27.20028027)
+
+29 February 2020 - [Chen D, Li X, Song Q, Hu C, Su F, Dai J. Hypokalemia and Clinical Implications in Patients with Coronavirus Disease 2019 (COVID-19). medRxiv. February 2020:2020.02.27.20028530.](https://doi.org/10.1101/2020.02.27.20028530)
+
+29 February 2020 - [Huang Y, Zhou H, Yang R, Xu Y, Feng X, Gong P. Clinical characteristics of 36 non-survivors with COVID-19 in Wuhan, China. medRxiv. February 2020:2020.02.27.20029009.](https://doi.org/10.1101/2020.02.27.20029009)
+
+29 February 2020 - [Li J, Zhang Y, Wang F, Liu B, Li H, Tang G, Chang Z, Liu A, Fu C, Gao J, Li J. Sex differences in clinical findings among patients with coronavirus disease 2019 (COVID-19) and severe condition. medRxiv. February 2020:2020.02.27.20027524.](https://doi.org/10.1101/2020.02.27.20027524)
+
+29 February 2020 - [Rodriguez-Morales AJ, Gallego V, Escalera-Antezana JP, Mendez CA, Zambrano LI, Franco-Paredes C, Suárez JA, Rodriguez-Enciso HD, Balbin-Ramon GJ, Savio-Larriera E, Risquez A, Cimerman S. COVID-19 in Latin America: The implications of the first confirmed case in Brazil. Travel Med Infect Dis. February 2020:101613.](https://doi.org/10.1016/j.tmaid.2020.101613)
+
+29 February 2020 - [Wu C, Hu X, Song J, Du C, Xu J, Yang D, Chen D, Zhong M, Jiang J, Xiong W, Lang K, Zhang Y, Shi G, Xu L, Song Y, Zhou X, Wei M, Zheng J. Heart injury signs are associated with higher and earlier mortality in coronavirus disease 2019 (COVID-19). medRxiv. February 2020:2020.02.26.20028589.](https://doi.org/10.1101/2020.02.26.20028589)
+
+29 February 2020 - [Xu H, Huang S, Liu S, Deng J, Jiao B, Ai L, Xiao Y, Yan L, Li S. Evaluation of the clinical characteristics of suspected or confirmed cases of COVID-19 during home care with isolation: A new retrospective analysis based on O2O. medRxiv. February 2020:2020.02.26.20028084.](https://doi.org/10.1101/2020.02.26.20028084)
+
+29 February 2020 - [Zhang T, He Y, Xu W, Ma A, Yang Y, Xu K-F. Clinical trials for the treatment of Coronavirus disease 2019 (COVID-19): A rapid response to urgent need. Sci China Life Sci. February 2020:1-3.](https://doi.org/10.1007/s11427-020-1660-2)
+
+28 February 2020 - [Jernigan DB. Update: Public Health Response to the Coronavirus Disease 2019 Outbreak — United States, February 24, 2020. MMWR Morb Mortal Wkly Rep. 2020;69(8):216-219.](https://doi.org/10.15585/mmwr.mm6908e1)
+
+28 February 2020 - [Ling Y, Xu S-B, Lin Y-X, Tian D, Zhu Z-Q, Dai F-H, Wu F, Song Z-G, Huang W, Chen J, Hu B-J, Wang S, Mao E-Q, Zhu L, Zhang W-H, Lu H-Z. Persistence and clearance of viral RNA in 2019 novel coronavirus disease rehabilitation patients. Chin Med J (Engl). February 2020:1.](https://doi.org/10.1097/CM9.0000000000000774)
+
+28 February 2020 - [Liu W, Tao Z-W, Lei W, Ming-Li Y, Kui L, Ling Z, Shuang W, Yan D, Jing L, Liu H-G, Ming Y, Yi H. Analysis of factors associated with disease outcomes in hospitalized patients with 2019 novel coronavirus disease. Chin Med J (Engl). February 2020:1.](https://doi.org/10.1097/CM9.0000000000000775)
+
+28 February 2020 - [Tian S, Hu W, Niu L, Liu H, Xu H, Xiao S-Y. Pulmonary pathology of early phase 2019 novel coronavirus (COVID-19) pneumonia in two patients with lung cancer. J Thorac Oncol. February 2020.](https://doi.org/10.1016/j.jtho.2020.02.010)
+
+27 February 2020 - [Al-Tawfiq JA. Asymptomatic coronavirus infection: MERS-CoV and SARS-CoV-2 (COVID-19). Travel Med Infect Dis. February 2020:101608.](https://doi.org/10.1016/j.tmaid.2020.101608)
+
+27 February 2020 - [Allam Z, Jones DS. On the Coronavirus (COVID-19) Outbreak and the Smart City Network: Universal Data Sharing Standards Coupled with Artificial Intelligence (AI) to Benefit Urban Health Monitoring and Management. Healthcare. 2020;8(1):46.](https://doi.org/10.3390/healthcare8010046)
+
+27 February 2020 - [Amodio E, Vitale F, Cimino L, Casuccio A, Tramuto F. Outbreak of Novel Coronavirus (SARS-Cov-2): First Evidences From International Scientific Literature and Pending Questions. Healthcare. 2020;8(1):51.](https://doi.org/10.3390/healthcare8010051)
+
+27 February 2020 - [Bordi L, Nicastri E, Scorzolini L, Di Caro A, Capobianchi MR, Castilletti C, Lalle E. Differential diagnosis of illness in patients under investigation for the novel coronavirus (SARS-CoV-2), Italy, February 2020. Eurosurveillance. 2020;25(8):2-5.](https://doi.org/10.2807/1560-7917.ES.2020.25.8.2000170)
+
+27 February 2020 - [Fan Z, Chen L, Li J, Tian C, Zhang Y, Huang S, Liu Z, Cheng J. Clinical Features of COVID-19 Related Liver Damage. medRxiv. February 2020:2020.02.26.20026971.](https://doi.org/10.1101/2020.02.26.20026971)
+
+27 February 2020 - [Gong J, Dong H, Xia SQ, Huang YZ, Wang D, Zhao Y, Liu W, Tu S, Zhang M, Wang Q, Lu F. Correlation Analysis Between Disease Severity and Inflammation-related Parameters in Patients with COVID-19 Pneumonia. medRxiv. February 2020:2020.02.25.20025643.](https://doi.org/10.1101/2020.02.25.20025643)
+
+27 February 2020 - [Guan W, Liang W, Zhao Y, Liang H, Chen Z, Li Y, Liu X, Chen R, Tang C, Wang T, Ou C, Li L, Chen P, Sang L, Wang W, Li J, Li C, Ou L, Cheng B, et al. Comorbidity and its impact on 1,590 patients with COVID-19 in China: A Nationwide Analysis. medRxiv. February 2020:2020.02.25.20027664.](https://doi.org/10.1101/2020.02.25.20027664)
+
+27 February 2020 - [He Y. Illness and Fatality Risks of COVID-19 of General Public in Hubei Provinces and Other Parts of China. medRxiv. February 2020:2020.02.25.20027672.](https://doi.org/10.1101/2020.02.25.20027672)
+
+27 February 2020 - [Hodcroft EB. Preliminary Case Report on the SARS-CoV-2 Cluster in the UK, France, and Spain. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0399.V1)
+
+27 February 2020 - [Huang Y, Tu M, Wang S, Chen S, Zhou W, Chen D, Zhou L, Wang M, Zhao Y, Zeng W, Huang Q, Xu H, Liu Z, Guo L. Clinical characteristics of laboratory confirmed positive cases of SARS-CoV-2 infection in Wuhan, China: A retrospective single center analysis. Travel Med Infect Dis. February 2020:101606.](https://doi.org/10.1016/j.tmaid.2020.101606)
+
+27 February 2020 - [Hui H, Zhang Y, Yang X, Wang X, He B, Li L, Li H, Tian J, Chen Y. Clinical and radiographic features of cardiac injury in patients with 2019 novel coronavirus pneumonia. medRxiv. February 2020:2020.02.24.20027052.](https://doi.org/10.1101/2020.02.24.20027052)
+
+27 February 2020 - [Jung S, Kinoshita R, Thompson RN, Linton NM, Yang Y, Akhmetzhanov AR, Nishiura H. Epidemiological Identification of A Novel Pathogen in Real Time: Analysis of the Atypical Pneumonia Outbreak in Wuhan, China, 2019—2020. J Clin Med. 2020;9(3):637.](https://doi.org/10.3390/jcm9030637)
+
+27 February 2020 - [Kwok KO, Li KK, Chan HH, Yi YY, Tang A, Wei WI, Wong YS. Community responses during the early phase of the COVID-19 epidemic in Hong Kong: risk perception, information exposure and preventive measures. medRxiv. February 2020:2020.02.26.20028217.](https://doi.org/10.1101/2020.02.26.20028217)
+
+27 February 2020 - [Li M, Chen L, Xiong C, Li X. The ACE2 expression of maternal-fetal interface and fetal organs indicates potential risk of vertical transmission of SARS-COV-2. bioRxiv. February 2020:2020.02.27.967760.](https://doi.org/10.1101/2020.02.27.967760)
+
+27 February 2020 - [Li Y, Bai W, Hashikawa T. The neuroinvasive potential of SARS‐CoV2 may be at least partially responsible for the respiratory failure of COVID‐19 patients. J Med Virol. February 2020:jmv.25728.](https://doi.org/10.1002/jmv.25728)
+
+27 February 2020 - [Liang Y, Liang J, Zhou Q, Li X, Lin F, Deng Z, Zhang B, Li L, Wang X, Zhu H, Ma Q, Xu J, Sun Y, Tong X. Prevalence and clinical features of 2019 novel coronavirus disease (COVID-19) in the Fever Clinic of a teaching hospital in Beijing: a single-center, retrospective study. medRxiv. February 2020:2020.02.25.20027763.](https://doi.org/10.1101/2020.02.25.20027763)
+
+27 February 2020 - [Liu Y, Sun W, Chen L, Wang Y, Zhang L, Yu L. Clinical Characteristics and Progression of 2019 Novel Coronavirus-Infected Patients Concurrent Acute Respiratory Distress Syndrome. medRxiv. February 2020:2020.02.17.20024166.](https://doi.org/10.1101/2020.02.17.20024166)
+
+27 February 2020 - [Luo W, Yu H, Gou J, Li X, Sun Y, Li J, Liu L. Clinical Pathology of Critical Patient with Novel Coronavirus Pneumonia (COVID-19). February 2020.](https://www.preprints.org/manuscript/202002.0407/v2)
+
+27 February 2020 - [Ma Y, Diao B, Lv X, Zhu J, Liang W, Liu L, Bu W, Cheng H, Zhang S, Yang L, Shi M, Ding G, Shen B, Wang H. 2019 novel coronavirus disease in hemodialysis (HD) patients: Report from one HD center in Wuhan, China. medRxiv. February 2020:2020.02.24.20027201.](https://doi.org/10.1101/2020.02.24.20027201)
+
+27 February 2020 - [McFadden SM, Malik AA, Aguolu OG, Willebrand KS, Omer SB. Perceptions of the Adult US Population regarding the Novel Coronavirus Outbreak. medRxiv. February 2020:2020.02.26.20028308.](https://doi.org/10.1101/2020.02.26.20028308)
+
+27 February 2020 - [Zhang B, Zhou X, Qiu Y, Feng F, Feng J, Jia Y, Zhu H, Hu K, Liu J, Liu Z, Wang S, Gong Y, Zhou C, Zhu T, Cheng Y, Liu Z, Deng H, Tao F, Ren Y, et al. Clinical characteristics of 82 death cases with COVID-19. medRxiv. February 2020:2020.02.26.20028191.](https://doi.org/10.1101/2020.02.26.20028191)
+
+26 February 2020 - [Ai T, Yang Z, Hou H, Zhan C, Chen C, Lv W, Tao Q, Sun Z, Xia L. Correlation of Chest CT and RT-PCR Testing in Coronavirus Disease 2019 (COVID-19) in China: A Report of 1014 Cases. Radiology. February 2020:200642.](https://doi.org/10.1148/radiol.2020200642)
+
+26 February 2020 - [Brooks SK, Webster RK, Smith LE, Woodland L, Wessely S, Greenberg N, Rubin GJ. The psychological impact of quarantine and how to reduce it: rapid review of the evidence. Lancet. February 2020.](https://doi.org/10.1016/S0140-6736(20)30460-8)
+
+26 February 2020 - [Chen W, Lan Y, Yuan X, Deng X, Li Y, Cai X, Li L, He R, Tan Y, Deng X, Gao M, Tang G, Zhao L, Wang J, Fan Q, Wen C, Tong Y, Tang Y, Hu F, et al. Detectable 2019-nCoV viral RNA in blood is a strong indicator for the further clinical severity. Emerg Microbes Infect. 2020;9(1):469-473.](https://doi.org/10.1080/22221751.2020.1732837)
+
+26 February 2020 - [Rothan HA, Byrareddy SN. The epidemiology and pathogenesis of coronavirus disease (COVID-19) outbreak. J Autoimmun. February 2020:102433.](https://doi.org/10.1016/j.jaut.2020.102433)
+
+26 February 2020 - [Sun X, Zhang X, Chen X, Chen L, Deng C, Zou X, Liu W, Yu H. The infection evidence of SARS-COV-2 in ocular surface： a single-center cross-sectional study. medRxiv. February 2020:2020.02.26.20027938.](https://doi.org/10.1101/2020.02.26.20027938)
+
+26 February 2020 - [Xia J, Tong J, Liu M, Shen Y, Guo D. Evaluation of coronavirus in tears and conjunctival secretions of patients with SARS-CoV-2 infection. J Med Virol. February 2020.](https://doi.org/10.1002/jmv.25725)
+
+26 February 2020 - [Yoon SH, Lee KH, Kim JY, Lee YK, Ko H, Kim KH, Park CM, Kim Y-H. Chest Radiographic and CT Findings of the 2019 Novel Coronavirus Disease (COVID-19): Analysis of Nine Patients Treated in Korea. Korean J Radiol. 2020;21.](https://doi.org/10.3348/kjr.2020.0132)
+
+25 February 2020 - [Ahmed T, Noman M, Almatroudi A, Shahid M, Khurshid M, Tariq F, Qamar MT ul, Yu R, Li B. A Novel Coronavirus 2019 Linked with Pneumonia in China: Current Status and Future Prospects. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0358.V1)
 
 25 February 2020 - [Cao W. Clinical features and laboratory inspection of novel coronavirus pneumonia (COVID-19) in Xiangyang, Hubei. medRxiv. February 2020:2020.02.23.20026963.](https://doi.org/10.1101/2020.02.23.20026963)
 
@@ -886,9 +1044,13 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 25 February 2020 - [Li X, Wang L, Yan S, Yang F, Xiang L, Zhu J, Shen B, Gong Z. Clinical characteristics of 25 death cases infected with COVID-19 pneumonia: a retrospective review of medical records in a single medical center, Wuhan, China. medRxiv. February 2020:2020.02.19.20025239.](https://doi.org/10.1101/2020.02.19.20025239)
 
+25 February 2020 - [Liu W, Wang Q, Zhang Q, Chen L, Chen J, Zhang B, Lu Y, Wang S, Xia L, Huang L, Wang K, Liang L, Zhang Y, Turtle L, Lissauer D, Lan K, Feng L, Yu H, Liu Y, et al. Coronavirus Disease 2019 (COVID-19) During Pregnancy: A Case Series. February 2020.](https://www.preprints.org/manuscript/202002.0373/v1)
+
 25 February 2020 - [Ma Y, Diao B, Lv X, Zhu J, Liang W, Liu L, Bu W, Cheng H, Zhang S, Shi M, Ding G, Shen B, Wang H. 2019 novel coronavirus disease in hemodialysis (HD) patients: Report from one HD center in Wuhan, China. medRxiv. February 2020:2020.02.24.20027201.](https://doi.org/10.1101/2020.02.24.20027201)
 
 25 February 2020 - [Mao L, Wang M, Chen S, He Q, Chang J, Hong C, Zhou Y, Wang D, Li Y, Jin H, Hu B. Neurological Manifestations of Hospitalized Patients with COVID-19 in Wuhan, China: a retrospective case series study. medRxiv. February 2020:2020.02.22.20026500.](https://doi.org/10.1101/2020.02.22.20026500)
+
+25 February 2020 - [Rodriguez-Morales AJ, Cardona-Ospina JA, Gutiérrez-Ocampo E, Villamizar-Peña R, Holguin-Rivera Y, Escalera-Antezana JP, Alvarado-Arnez LE, Bonilla-Aldana DK, Franco-Paredes C, Henao-Martinez AF, Paniz-Mondolfi A, Lagos-Grisales GJ, Ramírez-Vallejo E, Suárez JA, Zambrano LI, Villamil-Gómez WE, Rabaan AA, Harapan H, Dhama K, et al. Clinical, Laboratory and Imaging Features of COVID-19: A Systematic Review and Meta-analysis. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0378.V1)
 
 25 February 2020 - [Pan Y, Ye G, Zeng X, Liu G, Zeng X, Jiang X, Zhao J, Chen L, Guo S, Deng Q, Hong X, Yang Y, Li Y, Wang X. Can routine laboratory tests discriminate 2019 novel coronavirus infected pneumonia from other community-acquired pneumonia? medRxiv. February 2020:2020.02.25.20024711.](https://doi.org/10.1101/2020.02.25.20024711)
 
@@ -916,7 +1078,11 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 25 February 2020 - [Yu J, Ouyang W, Chua MLK, Xie C. SARS-CoV-2 transmission in cancer patients of a tertiary hospital in Wuhan. medRxiv. February 2020:2020.02.22.20025320.](https://doi.org/10.1101/2020.02.22.20025320)
 
+24 February 2020 - [Shi H, Han X, Jiang N, Cao Y, Alwalid O, Gu J, Fan Y, Zheng C. Radiological findings from 81 patients with COVID-19 pneumonia in Wuhan, China: a descriptive study. Lancet Infect Dis. February 2020.](https://doi.org/10.1016/S1473-3099(20)30086-4)
+
 24 February 2020 - [Wu Z, McGoogan JM. Characteristics of and Important Lessons From the Coronavirus Disease 2019 (COVID-19) Outbreak in China. JAMA. February 2020.](https://doi.org/10.1001/jama.2020.2648)
+
+24 February 2020 - [Yang X, Yu Y, Xu J, Shu H, Xia J, Liu H, Wu Y, Zhang L, Yu Z, Fang M, Yu T, Wang Y, Pan S, Zou X, Yuan S, Shang Y. Clinical course and outcomes of critically ill patients with SARS-CoV-2 pneumonia in Wuhan, China: a single-centered, retrospective, observational study. Lancet Respir Med. February 2020.](https://doi.org/10.1016/S2213-2600(20)30079-5)
 
 23 February 2020 - [Ai J, Chen J, Wang Y, Liu X, Fan W, Qu G, Zhang M, Pei SP, Tang B, Yuan S, Li Y, Wang L, Huang G, Pei B. The cross-sectional study of hospitalized coronavirus disease 2019 patients in Xiangyang, Hubei province. medRxiv. February 2020:2020.02.19.20025023.](https://doi.org/10.1101/2020.02.19.20025023)
 
@@ -941,6 +1107,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 23 February 2020 - [Zhu Z, Xu S, Wang H, Liu Z, Wu J, Li G, Miao J, Zhang C, Yang Y, Sun W, Zhu S, Fan Y, Hu J, Liu J, Wang W. COVID-19 in Wuhan: Immediate Psychological Impact on 5062 Health Workers. medRxiv. February 2020:2020.02.20.20025338.](https://doi.org/10.1101/2020.02.20.20025338)
 
 22 February 2020 - [Kwok KO, Wong V, Wei VWI, Wong SYS, Tang JW-T. Novel coronavirus (2019-nCoV) cases in Hong Kong and implications for further spread. J Infect. February 2020.](https://doi.org/10.1016/j.jinf.2020.02.002)
+
+22 February 2020 - [Shanmugaraj B, Malla A, Phoolcharoen W. Emergence of Novel Coronavirus 2019-nCoV: Need for Rapid Vaccine and Biologics Development. Pathogens. 2020;9(2):148.](https://doi.org/10.3390/pathogens9020148)
 
 22 February 2020 - [Xu J, Zhao S, Teng T, Abdalla AE, Zhu W, Xie L, Wang Y, Guo X. Systematic Comparison of Two Animal-to-Human Transmitted Human Coronaviruses: SARS-CoV-2 and SARS-CoV. Viruses. 2020;12(2):244.](https://doi.org/10.3390/v12020244)
 
@@ -978,6 +1146,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 19 February 2020 - [Zhang J, Dong X, Cao Y, Yuan Y, Yang Y, Yan Y, Akdis CA, Gao Y. Clinical characteristics of 140 patients infected by SARS‐CoV‐2 in Wuhan, China. Allergy. February 2020:all.14238.](https://doi.org/10.1111/all.14238)
 
+19 February 2020 - [Zhou D, Zhang P, Bao C, Zhang Y, Zhu N. Emerging Understanding of Etiology and Epidemiology of the Novel Coronavirus (COVID-19) infection in Wuhan, China. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0283.V1)
+
 18 February 2020 - [Danchin A, Ng TWP, Turinici G. A new transmission route for the propagation of the SARS-CoV-2 coronavirus. medRxiv. February 2020:2020.02.14.20022939.](https://doi.org/10.1101/2020.02.14.20022939)
 
 18 February 2020 - Linton NM, Kobayashi T, Yang Y, Hayashi K, Akhmetzhanov AR, Jung S, Yuan B, Kinoshita R, Nishiura H. Epidemiological characteristics of novel coronavirus infection: A statistical analysis of publicly available case data. medRxiv. 2020:2020.01.26.20018754.
@@ -1002,9 +1172,13 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 17 February 2020 - [Qian K, Deng Y, Tai Y, Peng J, Peng H, Jiang L. Clinical Characteristics of 2019 Novel Infected Coronavirus Pneumonia：A Systemic Review and Meta-analysis. medRxiv. February 2020:2020.02.14.20021535.](https://doi.org/10.1101/2020.02.14.20021535)
 
+17 February 2020 - [Wei J, Xu H, Xiong J, Shen Q, Fan B, Ye C, Dong W, Hu F. 2019 Novel Coronavirus (COVID-19) Pneumonia: Serial Computer Tomography Findings. Korean J Radiol. 2020;21.](https://doi.org/10.3348/kjr.2020.0112)
+
 17 February 2020 - [Zhang W, Du R-H, Li B, et al. Molecular and serological investigation of 2019-nCoV infected patients: implication of multiple shedding routes. Emerg Microbes Infect. 2020;9(1):386-389.](https://doi.org/10.1080/22221751.2020.1729071)
 
 16 February 2020 - [Oh S-H, Lee SY, Han C. The Effects of Social Media Use on Preventive Behaviors during Infectious Disease Outbreaks: The Mediating Role of Self-relevant Emotions and Public Risk Perception. Health Commun. February 2020:1-10.](https://doi.org/10.1080/10410236.2020.1724639)
+
+16 February 2020 - [Sufang Tian, Weidong Hu, Li Niu, Huan Liu, Haibo Xu S-YX. Pulmonary pathology of early phase SARS-COV-2 pneumonia Sufang. Prepr. 2020;(February).](https://doi.org/10.20944/preprints202002.0220.v1)
 
 15 February 2020 - [Incident Room Surveillance Team N. Communicable Diseases Intelligence 2020 - COVID-19, Australia: Epidemiology Report 3: Reporting week ending 19:00 AEDT 15 February 2020. 2019.](https://doi.org/10.33321/cdi.2020.44.15)
 
@@ -1054,6 +1228,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 12 February 2020 - [Zhou Y, Dong J. Statistical Inference for Coronavirus Infected Patients in Wuhan. medRxiv. February 2020:2020.02.10.20021774.](https://doi.org/10.1101/2020.02.10.20021774)
 
+12 February 2020 - [Zhou Y, Yang L, Han M, Huang M, Sun X, Zhen W, Xu J, Wang J, Han W. Clinical Reports on Early Diagnosis of Novel Coronavirus (2019-nCoV) Pneumonia in Stealth Infected Patients. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0156.V1)
+
 12 February 2020 - [Zhou Y, Zeng Y, Tong Y, Chen C. Ophthalmologic evidence against the interpersonal transmission of 2019 novel coronavirus through conjunctiva. medRxiv. February 2020:2020.02.11.20021956.](https://doi.org/10.1101/2020.02.11.20021956)
 
 11 February 2020 - [Cai G. Tobacco-use disparity in gene expression of ACE2, the receptor of 2019-nCov. medRxiv. February 2020:2020.02.05.20020107.](https://doi.org/10.1101/2020.02.05.20020107)
@@ -1087,6 +1263,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 7 February 2020 - [Shi H, Han X, Zheng C. Evolution of CT Manifestations in a Patient Recovered from 2019 Novel Coronavirus (2019-nCoV) Pneumonia in Wuhan, China. Radiology. February 2020:200269.](https://doi.org/10.1148/radiol.2020200269)
 
 7 February 2020 - [Wang D, Hu B, Hu C, et al. Clinical Characteristics of 138 Hospitalized Patients With 2019 Novel Coronavirus-Infected Pneumonia in Wuhan, China. JAMA. February 2020:10.1001/jama.2020.1585.](https://doi.org/10.1001/jama.2020.1585)
+
+6 February 2020 - [Adhikari SP, Meng S, Wu Y, Mao Y, Ye R, Wang Q, Sun C, Sylvia S, Rozelle S, Raat H, Zhou H. A Literature Review of 2019 Novel Coronavirus during the Early Outbreak Period: Epidemiology, Causes, Clinical Manifestation and Diagnosis, Prevention and Control. February 2020.](https://doi.org/10.20944/preprints202002.0060.v1)
 
 6 February 2020 - [Bonilla-Aldana DK, Holguin-Rivera Y, Cortes-Bonilla I, et al. Coronavirus infections reported by ProMED, February 2000–January 2020. Travel Med Infec.](https://doi.org/10.1016/j.tmaid.2020.101575)
 
@@ -1160,13 +1338,73 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="microbiological"></a> Microbiological and Immunological studies
+3 March 2020 - [Giorgio S Di, Martignano F, Torcia MG, Mattiuz G, Conticello SG. Evidence for RNA editing in the transcriptome of 2019 Novel Coronavirus. bioRxiv. March 2020.03.02.973255](https://doi.org/10.1101/2020.03.02.973255)
+
+3 March 2020 - [Kim Y, Jedrzejczak R, Maltseva NI, Endres M, Godzik A, Michalska K, Joachimiak A. Crystal structure of Nsp15 endoribonuclease NendoU from SARS-CoV-2. bioRxiv. March 2020:2020.03.02.968388.](https://doi.org/10.1101/2020.03.02.968388)
+
+3 March 2020 - [Yang W, Dang X, Wang Q, Xu M, Zhao Q, Zhou Y, Zhao H, Wang L, Xu Y, Wang J, Han S, Wang M, Pei F, Wang Y. Rapid Detection of SARS-CoV-2 Using Reverse transcription RT-LAMP method. medRxiv. March 2020:2020.03.02.20030130.](https://doi.org/10.1101/2020.03.02.20030130)
+
+3 March 2020 - [Zhao J, Yuan Q, Wang H, Liu W, Liao X, Su Y, Wang X, Yuan J, Li T, Li J, Qian S, Hong C, Wang F, Liu Y, Wang Z, He Q, Li Z, He B, Zhang T, et al. Antibody responses to SARS-CoV-2 in patients of novel coronavirus disease 2019. medRxiv. March 2020:2020.03.02.20030189.](https://doi.org/10.1101/2020.03.02.20030189)
+
+2 March 2020 - [Abdelmageed MI, Abdelmoneim AH, Mustafa MI, Elfadol NM, Murshed NS, Shantier SW, Makhawi AM. Design of multi epitope-based peptide vaccine against E protein of human 2019-nCoV: An immunoinformatics approach. bioRxiv. March 2020:2020.02.04.934232.](https://doi.org/10.1101/2020.02.04.934232)
+
+2 March 2020 - [Basu A, Sarkar A, Maulik U. Strategies for vaccine design for corona virus using Immunoinformatics techniques. bioRxiv. March 2020:2020.02.27.967422.](https://doi.org/10.1101/2020.02.27.967422)
+
+2 March 2020 - [Bzowka M, Mitusinska K, Raczynska A, Samol A, Tuszynski JA, Gora A. Molecular Dynamics Simulations Indicate the COVID-19 Mpro Is Not a Viable Target for Small-Molecule Inhibitors Design. bioRxiv. March 2020:2020.02.27.968008.](https://doi.org/10.1101/2020.02.27.968008)
+
+2 March 2020 - [Curti L, Pereyra-Bonnet F, Gimenez C. An ultrasensitive, rapid, and portable coronavirus SARS-CoV-2 sequence detection method based on CRISPR-Cas12. bioRxiv. March 2020:2020.02.29.971127.](https://doi.org/10.1101/2020.02.29.971127)
+
+2 March 2020 - [Ji X, Zhang C, Zhai Y, Zhang Z, Zhang C, Xue Y, Tan G, Niu G. TWIRLS, an automated topic-wise inference method based on massive literature, suggests a possible mechanism via ACE2 for the pathological changes in the human host after coronavirus infection. bioRxiv. March 2020:2020.02.27.967588.](https://doi.org/10.1101/2020.02.27.967588)
+
 2 March 2020 - [Li C, Jinhu X, Liu J, Zhou Y. The within-host viral kinetics of SARS-CoV-2. bioRxiv. March 2020:2020.02.29.965418.](https://doi.org/10.1101/2020.02.29.965418)
+
+2 March 2020 - [Metsky HC, Freije CA, Kosoko-Thoroddsen T-SF, Sabeti PC, Myhrvold C. CRISPR-based COVID-19 surveillance using a genomically-comprehensive machine learning approach. bioRxiv. March 2020:2020.02.26.967026.](https://doi.org/10.1101/2020.02.26.967026)
+
+2 March 2020 - [Mycroft-West CJ, Su D, Elli S, Guimond SE, Miller GJ, Turnbull JE, Yates EA, Guerrini M, Fernig DG, Lima MA de, Skidmore MA. The 2019 coronavirus (SARS-CoV-2) surface protein (Spike) S1 Receptor Binding Domain undergoes conformational change upon heparin binding. bioRxiv. March 2020:2020.02.29.971093.](https://doi.org/10.1101/2020.02.29.971093)
+
+2 March 2020 - [Qamar MT ul, Rehman A, Ashfaq UA, Awan MQ, Fatima I, Shahid F, Chen L-L. Designing of a next generation multiepitope based vaccine (MEV) against SARS-COV-2: Immunoinformatics and in silico approaches. bioRxiv. March 2020:2020.02.28.970343.](https://doi.org/10.1101/2020.02.28.970343)
+
+2 March 2020 - [Zeng Z, Zhi L, Du H. Predictions for the binding domain and potential new drug targets of 2019-nCoV. bioRxiv. March 2020:2020.02.26.961938.](https://doi.org/10.1101/2020.02.26.961938)
+
+1 March 2020 - [Xiang J, Yan M, Li H, Liu T, Lin C, Huang S, Shen C. Evaluation of Enzyme-Linked Immunoassay and Colloidal Gold- Immunochromatographic Assay Kit for Detection of Novel Coronavirus (SARS-Cov-2) Causing an Outbreak of Pneumonia (COVID-19). medRxiv. March 2020:2020.02.27.20028787.](https://doi.org/10.1101/2020.02.27.20028787)
+
+29 February 2020 - [Zhang Y, Odiwuor N, Xiong J, Sun L, Nyaruaba RO, Wei H, Tanner NA. Rapid Molecular Detection of SARS-CoV-2 (COVID-19) Virus RNA Using Colorimetric LAMP. medRxiv. February 2020:2020.02.26.20028373.](https://doi.org/10.1101/2020.02.26.20028373)
+
+28 February 2020 - [Kong R, Yang G, Xue R, Liu M, Wang F, Hu J, Guo X, Chang S. COVID-19 Docking Server: An interactive server for docking small molecules, peptides and antibodies against potential targets of COVID-19. February 2020. http://arxiv.org/abs/2003.00163.](http://arxiv.org/abs/2003.00163)
+
+27 February 2020 - [Jiang G, Renc X, Liu Y, Chen H, Liu W, Guo Z, Zhang Y, Chen C, Zhou J, Xiao Q, Shan H. Application and optimization of RT-PCR in diagnosis of SARS-CoV-2 infection. medRxiv. February 2020:2020.02.25.20027755.](https://doi.org/10.1101/2020.02.25.20027755)
+
+27 February 2020 - [Jin Z, Du X, Xu Y, Deng Y, Liu M, Zhao Y, Zhang B, Li X, Zhang L, Duan Y, Yu J, Wang L, Yang K, Liu F, You T, Liu X, Yang X, Bai F, Liu H, et al. Structure-based drug design, virtual screening and high-throughput screening rapidly identify antiviral leads targeting COVID-19. bioRxiv. February 2020:2020.02.26.964882.](https://doi.org/10.1101/2020.02.26.964882)
+
+27 February 2020 - [Jung YJ, Park G-S, Moon JH, Ku K, Beak S-H, Kim S, Park EC, Park D, Lee J-H, Byeon CW, Lee JJ, Maeng J, Kim SJ, Kim S Il, Kim B-T, Lee MJ, Kim HG. Comparative analysis of primer-probe sets for the laboratory confirmation of SARS-CoV-2. bioRxiv. February 2020:2020.02.25.964775.](https://doi.org/10.1101/2020.02.25.964775)
+
+27 February 2020 - [Li L, Sun T, He Y, Li W, Fan Y, Zhang J. Epitope-based peptide vaccines predicted against novel coronavirus disease caused by SARS-CoV-2. bioRxiv. February 2020:2020.02.25.965434.](https://doi.org/10.1101/2020.02.25.965434)
+
+27 February 2020 - [Li Z, Yi Y, Luo X, Xiong N, Liu Y, Li S, Sun R, Wang Y, Hu B, Chen W, Zhang Y, Wang J, Huang B, Lin Y, Yang J, Cai W, Wang X, Cheng J, Chen Z, et al. Development and Clinical Application of A Rapid IgM-IgG Combined Antibody Test for SARS-CoV-2 Infection Diagnosis. J Med Virol. February 2020.](https://doi.org/10.1002/jmv.25727)
+
+27 February 2020 - [Park T, Lee S-Y, Kim S, Kim MJ, Kim HG, Jun S, Kim S Il, Kim BT, Park EC, Park D. Spike protein binding prediction with neutralizing antibodies of SARS-CoV-2. bioRxiv. February 2020:2020.02.22.951178.](https://doi.org/10.1101/2020.02.22.951178)
+
+27 February 2020 - [Prompetchara E, Ketloy C, Palaga T. Immune responses in COVID-19 and potential vaccines: Lessons learned from SARS and MERS epidemic. Asian Pacific J Allergy Immunol. 2020.](https://doi.org/10.12932/AP-200220-0772)
+
+27 February 2020 - [Wang P-H. Increasing Host Cellular Receptor—Angiotensin-Converting Enzyme 2 (ACE2) Expression by Coronavirus may Facilitate 2019-nCoV Infection. bioRxiv. February 2020:2020.02.24.963348.](https://doi.org/10.1101/2020.02.24.963348)
+
+27 February 2020 - [Xie C, Jiang L, Huang G, Pu H, Gong B, Lin H, Ma S, Chen X, Long B, Si G, Yu H, Jiang L, Yang X, Shi Y, Yang Z. Comparison of different samples for 2019 novel coronavirus detection by nucleic acid amplification tests. Int J Infect Dis. February 2020.](https://doi.org/10.1016/j.ijid.2020.02.050)
+
+27 February 2020 - [Zhao Z, Cui H, Song W, Ru X, Zhou W, Yu X. A simple magnetic nanoparticles-based viral RNA extraction method for efficient detection of SARS-CoV-2. bioRxiv. February 2020:2020.02.22.961268.](https://doi.org/10.1101/2020.02.22.961268)
+
+26 February 2020 - [Li M, Jin R, Peng Y, Wang C, Ren W, Lv F, Gong S, Fang F, Wang Q, Li J, Shen T, Sun H, Zhou L, Cui Y, Song H, Sun L. Generation of antibodies against COVID-19 virus for development of diagnostic tools. medRxiv. February 2020:2020.02.20.20025999.](https://doi.org/10.1101/2020.02.20.20025999)
+
+26 February 2020 - [Liao M, Liu Y, Yuan J, Wen Y, Xu G, Zhao J, Chen L, Li J, Wang X, Wang F, Liu L, Zhang S, Zhang Z. The landscape of lung bronchoalveolar immune cells in COVID-19 revealed by single-cell RNA sequencing. medRxiv. February 2020:2020.02.23.20026690.](https://doi.org/10.1101/2020.02.23.20026690)
+
+26 February 2020 - [Liu Z, Xiao X, Wei X, Li J, Yang J, Tan H, Zhu J, Zhang Q, Wu J, Liu L. Composition and divergence of coronavirus spike proteins and host ACE2 receptors predict potential intermediate hosts of SARS-CoV-2. J Med Virol. February 2020.](https://doi.org/10.1002/jmv.25726)
+
+25 February 2020 - Ahmed SF, Quadeer AA, McKay MR. Preliminary Identification of Potential Vaccine Targets for the COVID-19 Coronavirus (SARS-CoV-2) Based on SARS-CoV Immunological Studies. Viruses. 2020;12(3):254.
+- [Viruses](https://doi.org/10.3390/v12030254)
+- [bioRxiv](https://doi.org/10.1101/2020.02.03.933226)
 
 25 February 2020 - [Cai X, Chen J, Hu J, Long Q, Deng H, Fan K, Liao P, Liu B, Wu G, Chen Y, Li Z, Wang K, Zhang X, Tian W, Xiang J, Du H, Wang J, Hu Y, Tang N, et al. A Peptide-based Magnetic Chemiluminescence Enzyme Immunoassay for Serological Diagnosis of Corona Virus Disease 2019 (COVID-19). medRxiv. February 2020:2020.02.22.20026617.](https://doi.org/10.1101/2020.02.22.20026617)
 
 25 February 2020 - [Hou T, Zeng W, Yang M, Chen W, Ren L, Ai J, Wu J, Liao Y, Gou X, Li Y, Wang X, Su H, Gu B, Wang J, Xu T. Development and Evaluation of A CRISPR-based Diagnostic For 2019-novel Coronavirus. medRxiv. February 2020:2020.02.22.20025460.](https://doi.org/10.1101/2020.02.22.20025460)
-
-25 February 2020 - [Li M, Jin R, Peng Y, Wang C, Ren W, Lv F, Gong S, Fang F, Wang Q, Li J, Shen T, Sun H, Zhou L, Cui Y, Song H, Sun L. Generation of antibodies against COVID-19 virus for development of diagnostic tools. medRxiv. February 2020:2020.02.20.20025999.](https://doi.org/10.1101/2020.02.20.20025999)
 
 24 February 2020 - [Lamb LE, Bartolone SN, Ward E, Chancellor MB. Rapid Detection of Novel Coronavirus (COVID-19) by Reverse Transcription-Loop-Mediated Isothermal Amplification. medRxiv. February 2020:2020.02.19.20025155.](https://doi.org/10.1101/2020.02.19.20025155)
 
@@ -1248,7 +1486,7 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 13 February 2020 - [Zhang J, Ma X, Yu F, et al. Teicoplanin potently blocks the cell entry of 2019-nCoV. bioRxiv. February 2020:2020.02.05.935387.](https://doi.org/10.1101/2020.02.05.935387)
 
-12 February 2020 - [Ahmed SF, Quadeer AA, McKay MR. Preliminary identification of potential vaccine targets for the COVID-19 coronavirus (SARS-CoV-2) based on SARS-CoV immunological studies. bioRxiv. January 2020:2020.02.03.933226.](https://doi.org/10.1101/2020.02.03.933226)
+13 February 2020 - [Zhu J, Kim J, Xiao X, Wang Y, Luo D, Chen R, Xu L, Zhang H, Xiao G, Zhan X, Wang T, Xie Y. Profiling the Immune Vulnerability Landscape of the 2019 Novel Coronavirus. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0167.V1)
 
 12 February 2020 - [Liu J, Liu Y, Xiang P, et al. Neutrophil-to-Lymphocyte Ratio Predicts Severe Illness Patients with 2019 Novel Coronavirus in the Early Stage. medRxiv. February 2020:2020.02.10.20021584.](https://doi.org/10.1101/2020.02.10.20021584)
 
@@ -1262,9 +1500,9 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 12 February 2020 - [Zhu J, Kim J, Xiao X, et al. Profiling the immune vulnerability landscape of the 2019 Novel Coronavirus. bioRxiv. February 2020:2020.02.08.939553.](https://doi.org/10.1101/2020.02.08.939553)
 
-11 February 2020 - [Abdelmageed MI, Abdelmoneim AH, Mustafa MI, et al. Design of multi epitope-based peptide vaccine against E protein of human 2019-nCoV: An immunoinformatics approach. bioRxiv. February 2020:2020.02.04.934232.](https://doi.org/10.1101/2020.02.04.934232)
-
 11 February 2020 - [Cai G. Tobacco-use disparity in gene expression of ACE2, the receptor of 2019-nCov. medRxiv. February 2020:2020.02.05.20020107.](https://doi.org/10.1101/2020.02.05.20020107)
+
+11 February 2020 - [Kovesdi I, Ranst M Van, Bakacs T. The Clinically Validated Viral Superinfection Therapy (SIT) Platform Technology May Mitigate Severe Cases of 2019-nCoV Infections. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0147.V1)
 
 11 February 2020 - [Qing E, Hantak M, Perlman S, Gallagher T. Distinct Roles for Sialoside and Protein Receptors in Coronavirus Infection. Denison MR, ed. MBio. 2020;11(1).](https://doi.org/10.1128/mBio.02764-19)
 
@@ -1350,7 +1588,39 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="therapeutics"></a> Potential Therapeutics
+4 March 2020 - [Gurwitz D. Angiotensin receptor blockers as tentative SARS‐CoV‐2 therapeutics. Drug Dev Res. March 2020:ddr.21656.](https://doi.org/10.1002/ddr.21656)
+
+3 March 2020 - [Feng Y, Qiu M, Zou S, Li Y, Luo K, Chen R, Sun Y, Wang K, Zhuang X, Zhang S, Chen S, Mo F. Multi-epitope vaccine design using an immunoinformatics approach for 2019 novel coronavirus in China (SARS-CoV-2). bioRxiv. March 2020:2020.03.03.962332.](https://doi.org/10.1101/2020.03.03.962332)
+
+3 March 2020 - [Xu J, Shi P-Y, Li H, Zhou J. Broad Spectrum Antiviral Agent Niclosamide and Its Therapeutic Potential. ACS Infect Dis. March 2020.](https://doi.org/10.1021/acsinfecdis.0c00052)
+
+2 March 2020 - [Abdelmageed MI, Abdelmoneim AH, Mustafa MI, Elfadol NM, Murshed NS, Shantier SW, Makhawi AM. Design of multi epitope-based peptide vaccine against E protein of human 2019-nCoV: An immunoinformatics approach. bioRxiv. March 2020:2020.02.04.934232.](https://doi.org/10.1101/2020.02.04.934232)
+
+2 March 2020 - [Hu F, Jiang J, Yin P. Prediction of potential commercially inhibitors against SARS-CoV-2 by multi-task deep model. March 2020. http://arxiv.org/abs/2003.00728.](http://arxiv.org/abs/2003.00728)
+
+2 March 2020 - [Ko M, Chang SY, Byun SY, Choi I, d’Orengiani ALPH d’Alexandry, Shum D, Min J-Y, Windisch MP. Screening of FDA-approved drugs using a MERS-CoV clinical isolate from South Korea identifies potential therapeutic options for COVID-19. bioRxiv. March 2020:2020.02.25.965582.](https://doi.org/10.1101/2020.02.25.965582)
+
+29 February 2020 - [Liu X, Li Z, Liu S, Chen Z, Zhao Z, Huang Y, Zhang Q, Wang J, Shi Y, Xu Y, Sun J, Xian H, Fang R, Bai F, Ou C, Xiong B, Lew AM, Cui J, Huang H, et al. Therapeutic effects of dipyridamole on COVID-19 patients with coagulation dysfunction. medRxiv. February 2020:2020.02.27.20027557.](https://doi.org/10.1101/2020.02.27.20027557)
+
+27 February 2020 - [Jin Z, Du X, Xu Y, Deng Y, Liu M, Zhao Y, Zhang B, Li X, Zhang L, Duan Y, Yu J, Wang L, Yang K, Liu F, You T, Liu X, Yang X, Bai F, Liu H, et al. Structure-based drug design, virtual screening and high-throughput screening rapidly identify antiviral leads targeting COVID-19. bioRxiv. February 2020:2020.02.26.964882.](https://doi.org/10.1101/2020.02.26.964882)
+
+27 February 2020 - [Yao T, Qian J, Zhu W, Wang Y, Wang G. A Systematic Review of Lopinavir Therapy for SARS Coronavirus and MERS Coronavirus–A Possible Reference for Coronavirus Disease‐19 Treatment Option. J Med Virol. February 2020:jmv.25729.](https://doi.org/10.1002/jmv.25729)
+
+26 February 2020 - [Chen C, Qi F, Shi K, Li Y, Li J, Chen Y, Pan J, Zhou T, Lin X, Zhang J, Luo Y, Li X, Xia J. Thalidomide Combined with Low-dose Glucocorticoid in the Treatment of COVID-19 Pneumonia. February 2020.](https://www.preprints.org/manuscript/202002.0395/v1)
+
+26 February 2020 - [Pang J, Wang MX, Ang IYH, Tan SHX, Lewis RF, Chen JI-P, Gutierrez RA, Gwee SXW, Chua PEY, Yang Q, Ng XY, Yap RK, Tan HY, Teo YY, Tan CC, Cook AR, Yap JC-H, Hsu LY. Potential Rapid Diagnostics, Vaccine and Therapeutics for 2019 Novel Coronavirus (2019-nCoV): A Systematic Review. J Clin Med. 2020;9(3).](https://doi.org/10.3390/jcm9030623)
+
+25 February 2020 - [Rasheed MA, Raza S, Zohaib A, Yaqub T, Rabbani M, Riaz MI, Awais M, Afzal A. In Silico Identification of Novel B Cell and T Cell Epitopes of Wuhan Coronavirus (2019-nCoV) for Effective Multi Epitope-Based Peptide Vaccine Production. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0359.V1)
+
+23 February 2020 - [Yan Y-M, Shen X, Cao Y-K, Zhang J-J, Wang Y, Cheng Y-X. Discovery of Anti-2019-nCoV Agents from 38 Chinese Patent Drugs toward Respiratory Diseases via Docking Screening. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0254.V2)
+
 21 February 2020 - [Chen Y, Qin C, Wei Q, Li R, Gao H, Zhu H, Deng W, Bao L, Wei T. Protection of Rhesus Macaque from SARS-Coronavirus challenge by recombinant adenovirus vaccine. bioRxiv. February 2020:2020.02.17.951939.](https://doi.org/10.1101/2020.02.17.951939)
+
+20 February 2020 - [Zhang D, Wu K, Zhang X, Deng S, Peng B. In silico screening of Chinese herbal medicines with the potential to directly inhibit 2019 novel coronavirus. J Integr Med. February 2020.](https://doi.org/10.1016/j.joim.2020.02.005)
+
+19 February 2020 - [Ling C. Traditional Chinese medicine is a resource for drug discovery against 2019 novel coronavirus (SARS-CoV-2). J Integr Med. February 2020.](https://doi.org/10.1016/j.joim.2020.02.004)
+
+17 February 2020 - [Wang Z, Li L, Yan J, Yao Y. Evaluating the Traditional Chinese Medicine (TCM) Officially Recommended in China for COVID-19 Using Ontology-Based Side-Effect Prediction Framework (OSPF) and Deep Learning. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0230.V1)
 
 14 February 2020 - [Lim J, Jeon S, Shin H-Y, et al. Case of the Index Patient Who Caused Tertiary Transmission of COVID-19 Infection in Korea: the Application of Lopinavir/Ritonavir for the Treatment of COVID-19 Infected Pneumonia Monitored by Quantitative RT-PCR. J Korean Med Sci. 2020;35(6).](https://doi.org/10.3346/jkms.2020.35.e79)
 
@@ -1366,13 +1636,19 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 11 February 2020 - [Sarkar B, Ullah MA, Johora FT, Taniya MA, Araf Y. The Essential Facts of Wuhan Novel Coronavirus Outbreak in China and Epitope-based Vaccine Designing against 2019-nCoV. bioRxiv. February 2020:2020.02.05.935072.](https://doi.org/10.1101/2020.02.05.935072)
 
+10 February 2020 - [Li G, De Clercq E. Therapeutic options for the 2019 novel coronavirus (2019-nCoV). Nat Rev Drug Discov. February 2020.](https://doi.org/10.1038/d41573-020-00016-0)
+
 10 February - [Zhang L, Lin D, Kusov Y, et al. Alpha-ketoamides as broad-spectrum inhibitors of coronavirus and enterovirus replication. bioRxiv. January 2020:2020.02.10.936898.](https://doi.org/10.1101/2020.02.10.936898)
 
 9 February 2020 - [Wang Z, Chen X, Lu Y, Chen F, Zhang W. Clinical characteristics and therapeutic procedure for four cases with 2019 novel coronavirus pneumonia receiving combined Chinese and Western medicine treatment. Biosci Trends. 2020.](https://doi.org/10.5582/bst.2020.01030)
 
 7 February 2020 - [Russell CD, Millar JE, Baillie JK. Clinical evidence does not support corticosteroid treatment for 2019-nCoV lung injury. Lancet. February 2020.](https://doi.org/10.1016/S0140-6736(20)30317-2)
 
+5 February 2020 - [Kumar S. Drug and Vaccine Design against Novel Coronavirus (2019-nCoV) Spike Protein through Computational Approach. February 2020.](https://doi.org/10.20944/PREPRINTS202002.0071.V1)
+
 5 February 2020 - [Li H, Wang YM, Xu JY, Cao B. _Potential antiviral therapeutics for 2019 Novel Coronavirus_. Zhonghua Jie He He Hu Xi Za Zhi. 2020;43(0):E002.](https://doi.org/10.3760/cma.j.issn.1001-0939.2020.0002)
+
+5 February 2020 - [Zhang H, Saravanan KM, Yang Y, Hossain T. Deep learning based drug screening for novel coronavirus 2019-nCov. 2020;19(8):1-17.](https://doi.org/10.20944/preprints202002.0061.v1)
 
 5 February 2020 - [Zhou Y, Hou Y, Shen J, Huang Y, Martin W, Cheng F. Network-based Drug Repurposing for Human Coronavirus. medRxiv. 2020:2020.02.03.20020263.](https://doi.org/10.1101/2020.02.03.20020263)
 
@@ -1385,6 +1661,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 2 February 2020 - [Beck BR, Shin B, Choi Y, Park S, Kang K. Predicting commercially available antiviral drugs that may act on the novel coronavirus (2019-nCoV), Wuhan, China through a drug-target interaction deep learning model. bioRxiv. 2020:2020.01.31.929547.](https://doi.org/10.1101/2020.01.31.929547)
 
 1 February 2020 - [Yu F, Du L, Ojcius DM, Pan C, Jiang S. Measures for diagnosing and treating infections by a novel coronavirus responsible for a pneumonia outbreak originating in Wuhan, China. Microbes Infect. 2020:S1286-4579(20)30025-3.](https://doi.org/10.1016/j.micinf.2020.01.003)
+
+31 January 2020 - [Kruse RL. Therapeutic strategies in an outbreak scenario to treat the novel coronavirus originating in Wuhan, China. F1000Research. 2020;9:72.](https://doi.org/10.12688/f1000research.22211.1)
 
 30 January 2020 - [Li Y, Zhang J, Wang N, et al. Therapeutic Drugs Targeting 2019-nCoV Main Protease by High-Throughput Screening. bioRxiv. 2020:2020.01.28.922922.](https://doi.org/10.1101/2020.01.28.922922)
 
