@@ -34,6 +34,14 @@ All documents listed below have been added to a Mendeley reference library. An X
 * 14 January, 2020 - [World Health Organization (WHO). (2020). Novel Coronavirus – Thailand (ex-China). Geneva.](https://github.com/midas-network/COVID-19/blob/master/data/cases/who/disease_outbreak_news/WHO%20_%20Novel%20Coronavirus%20%E2%80%93%20Thailand%20(ex-China)_20200114.pdf)
 
 #### [nCoV-2019 Situation Reports from Johns Hopkins University Center for Health Security](https://github.com/midas-network/COVID-19/tree/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs) ([metadata](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/collection_metadata.csv))
+* 28 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-28_2019-nCoV.pdf)
+* 27 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-27_2019-nCoV.pdf)
+* 26 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-26_2019-nCoV.pdf)
+* 25 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-25_2019-nCoV.pdf)
+* 24 February 2020 CORRECTION - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-24_correction_2019-nCoV.pdf)
+* 24 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-24_2019-nCoV.pdf)
+* 23 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-23_2019-nCoV.pdf)
+* 21 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-21_2019-nCoV.pdf)
 * 20 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-20 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-20_2019-nCoV.pdf)
 * 19 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-19 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-19_2019-nCoV.pdf)
 * 18 February 2020 - [Center for Health Security. 2020. 2019 nCoV 2020-02-18 report](https://github.com/midas-network/COVID-19/blob/master/documents/reports/outbreak_reports/global/sitreps_jhu_chs/2020-02-18_2019-nCoV.pdf)
@@ -119,6 +127,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 # <a id="preprint"></a> Pre-prints & Peer-Reviewed Papers
 
 ## <a id="estimate"></a> Estimating Epidemiological Parameters
+4 March 2020 - [Bi Q, Wu Y, Mei S, Ye C, Zou X, Zhang Z, Liu X, Wei L, Truelove SA, Zhang T, Gao W, Cheng C, Tang X, Wu X, Wu Y, Sun B, Huang S, Sun Y, Zhang J, et al. Epidemiology and Transmission of COVID-19 in Shenzhen China: Analysis of 391 cases and 1,286 of their close contacts. medRxiv. March 2020:2020.03.03.20028423.](https://doi.org/10.1101/2020.03.03.20028423)
+
 3 March 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. March 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
 
 3 March 2020 - [Qi R, Ye C, Qin X, Yu X-J. Case fatality rate of novel coronavirus disease 2019 in China. medRxiv. March 2020:2020.02.26.20028076.](https://doi.org/10.1101/2020.02.26.20028076)
@@ -354,6 +364,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="spread"></a> Spread and Possibility of Containment
+4 March 2020 - [Pham KH, Luengo-Oroz M. From plague to coronavirus: On the value of ship traffic data for epidemic modeling. March 2020. http://arxiv.org/abs/2003.02253.](http://arxiv.org/abs/2003.02253)
+
 3 March 2020 - [Lin Y-C, Chi W-J, Lin Y-T, Lai C-Y. The spatiotemporal estimation of the dynamic risk and the international transmission of 2019 Novel Coronavirus (COVID-19) outbreak: A global perspective. medRxiv. March 2020:2020.02.29.20029413.](https://doi.org/10.1101/2020.02.29.20029413)
 
 3 March 2020 - [Yang K, Wang L, Li F, Chen D, Li X, Qiu C, Chen R. Analysis of epidemiological characteristics of coronavirus 2019 infection and preventive measures in Shenzhen China: a heavy population city. medRxiv. March 2020:2020.02.28.20028555.](https://doi.org/10.1101/2020.02.28.20028555)
@@ -369,6 +381,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 - [Journal of Clinical Medicine](https://doi.org/10.3390/JCM9020571)
 
 27 February 2020 - [Li T. Simulating the Spread of Epidemics in China on the Multi-layer Transportation Network: Beyond the Coronavirus in Wuhan. February 2020. http://arxiv.org/abs/2002.12280.](http://arxiv.org/abs/2002.12280)
+
+27 February 2020 - [Okada P, Buathong R, Phuygun S, Thanadachakul T, Parnmen S, Wongboot W, Waicharoen S, Wacharapluesadee S, Uttayamakul S, Vachiraphan A, Chittaganpitch M, Mekha N, Janejai N, Iamsirithaworn S, Lee RT, Maurer-Stroh S. Early transmission patterns of coronavirus disease 2019 (COVID-19) in travellers from Wuhan to Thailand, January 2020. Eurosurveillance. 2020;25(8).](https://doi.org/10.2807/1560-7917.ES.2020.25.8.2000097)
 
 27 February 2020 - [Ryu S, Ali ST, Lim J, Chun BC. The estimate of infected individuals of the 2019-Novel Coronavirus in South Korea by incoming international students from the countries of risk of 2019-Novel Coronavirus: a simulation study. medRxiv. February 2020:2020.02.15.20023234.](https://doi.org/10.1101/2020.02.15.20023234)
 
@@ -682,6 +696,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="impact"></a> Impact of Interventions
+4 March 2020 - [Bi Q, Wu Y, Mei S, Ye C, Zou X, Zhang Z, Liu X, Wei L, Truelove SA, Zhang T, Gao W, Cheng C, Tang X, Wu X, Wu Y, Sun B, Huang S, Sun Y, Zhang J, et al. Epidemiology and Transmission of COVID-19 in Shenzhen China: Analysis of 391 cases and 1,286 of their close contacts. medRxiv. March 2020:2020.03.03.20028423.](https://doi.org/10.1101/2020.03.03.20028423)
+
 3 March 2020 - [Jackson ML, Hart GR, McCulloch DJ, Adler A, Brandstetter E, Fay K, Han P, Lacombe K, Lee J, Sibley T, Nickerson DA, Rieder M, Starita L, Englund JA, Bedford T, Chu H, Famulare M, Investigators the SFS. Effects of weather-related social distancing on city-scale transmission of respiratory viruses. medRxiv. March 2020:2020.03.02.20027599.](https://doi.org/10.1101/2020.03.02.20027599)
 
 3 March 2020 - [Zheming Y, Yuan C. A simple model to assess Wuhan lock-down effect and region efforts during COVID-19 epidemic in China Mainland. medRxiv. March 2020:2020.02.29.20029561.](https://doi.org/10.1101/2020.02.29.20029561)
@@ -854,6 +870,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="observational"></a> Observational Studies
+4 March 2020 - [Bi Q, Wu Y, Mei S, Ye C, Zou X, Zhang Z, Liu X, Wei L, Truelove SA, Zhang T, Gao W, Cheng C, Tang X, Wu X, Wu Y, Sun B, Huang S, Sun Y, Zhang J, et al. Epidemiology and Transmission of COVID-19 in Shenzhen China: Analysis of 391 cases and 1,286 of their close contacts. medRxiv. March 2020:2020.03.03.20028423.](https://doi.org/10.1101/2020.03.03.20028423)
+
 1 March 2020 - [Li M, Chen P, Yuan Q, Song B, Ma J. Transmission characteristics of the COVID-19 outbreak in China: a study driven by data. medRxiv. March 2020:2020.02.26.20028431.](https://doi.org/10.1101/2020.02.26.20028431)
 
 25 February 2020 - [Cao W. Clinical features and laboratory inspection of novel coronavirus pneumonia (COVID-19) in Xiangyang, Hubei. medRxiv. February 2020:2020.02.23.20026963.](https://doi.org/10.1101/2020.02.23.20026963)
