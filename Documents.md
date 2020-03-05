@@ -696,6 +696,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="impact"></a> Impact of Interventions
+5 March 2020 - [Chong KC, Cheng W, Zhao S, Ling F, Mohammad KN, Wang MH, Zee BC, Wei L, Xiong X, Liu H, Wang J, Chen E. Monitoring Disease Transmissibility of 2019 Novel Coronavirus Disease in Zhejiang, China. medRxiv. March 2020:2020.03.02.20028704.](https://doi.org/10.1101/2020.03.02.20028704)
+
 4 March 2020 - [Bi Q, Wu Y, Mei S, Ye C, Zou X, Zhang Z, Liu X, Wei L, Truelove SA, Zhang T, Gao W, Cheng C, Tang X, Wu X, Wu Y, Sun B, Huang S, Sun Y, Zhang J, et al. Epidemiology and Transmission of COVID-19 in Shenzhen China: Analysis of 391 cases and 1,286 of their close contacts. medRxiv. March 2020:2020.03.03.20028423.](https://doi.org/10.1101/2020.03.03.20028423)
 
 3 March 2020 - [Jackson ML, Hart GR, McCulloch DJ, Adler A, Brandstetter E, Fay K, Han P, Lacombe K, Lee J, Sibley T, Nickerson DA, Rieder M, Starita L, Englund JA, Bedford T, Chu H, Famulare M, Investigators the SFS. Effects of weather-related social distancing on city-scale transmission of respiratory viruses. medRxiv. March 2020:2020.03.02.20027599.](https://doi.org/10.1101/2020.03.02.20027599)
