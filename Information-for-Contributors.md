@@ -63,5 +63,5 @@ This rapid pre-review platoform enables the community to give feedback on pre-pr
 ### [2019 Novel Coronavirus section on virological.org](http://virological.org/c/novel-2019-coronavirus/33)
 Virological.org is an online discussion forum for analysis and interpretation of virus molecular evolution and epidemiology.
 
-### [Slack modeling_ncov channel](modelingncov.slack.com)
+### [Slack modeling_ncov channel](https://modelingncov.slack.com/)
 A Slack workspace maintained by Caitlin Rivers (caitlin.rivers@gmail.com) for discussion on COVID-19 research. The workspace includes various channels: general, importation, news, random, publications, forecasting, data, announcements-welcomes
