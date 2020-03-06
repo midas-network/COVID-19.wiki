@@ -58,7 +58,7 @@ To contribute to the COVID-19 repository with GitHub:
 
 ## <a id="platform"></a>Collaboration platforms
 ### [Outbreak Science Rapid PREreview Platform](https://outbreaksci.prereview.org)
-This rapid pre-review platoform enables the community to give feedback on pre-prints coming out with modeling and other analyses of the COVID-19 and other outbreaks.
+This rapid pre-review platform enables the community to give feedback on pre-prints coming out with modeling and other analyses of the COVID-19 and other outbreaks.
 
 ### [2019 Novel Coronavirus section on virological.org](http://virological.org/c/novel-2019-coronavirus/33)
 Virological.org is an online discussion forum for analysis and interpretation of virus molecular evolution and epidemiology.
