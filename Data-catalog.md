@@ -84,7 +84,7 @@
 * Original source [here](https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/news--wuhan-coronavirus/)
 * Date range: 2020-01-09 to 2020-01-24
 
-### [New Corona Virus Pneumonia Patients with Same Travel, Query tool](https://github.com/midas-network/COVID-19/tree/master/data/cases/china/cases_travel)
+### [New Coronavirus cases, travel path](https://github.com/midas-network/COVID-19/tree/master/data/cases/china/cases_travel)
 * Created by NoSugarTech
 * Format: csv
 * Original source [here](http://2019ncov.nosugartech.com/)
