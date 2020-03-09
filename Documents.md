@@ -453,6 +453,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 25 February 2020 - [Li D, Liu Z, Liu Q, Gao Z, Zhu J, Yang J, Wang Q. Estimating the Efficacy of Traffic Blockage and Quarantine for the Epidemic Caused by 2019-nCoV (COVID-19). medRxiv. February 2020:2020.02.14.20022913.](https://doi.org/10.1101/2020.02.14.20022913)
 
+25 February 2020 - [Mistry D, Litvinova M, Piontti AP y, Chinazzi M, Fumanelli L, Gomes MFC, Haque SA, Liu Q-H, Mu K, Xiong X, Halloran ME, Longini IM, Merler S, Ajelli M, Vespignani A. Inferring high-resolution human mixing patterns for disease modeling. February 2020. http://arxiv.org/abs/2003.01214.](http://arxiv.org/abs/2003.01214)
+
 25 February 2020 - [Tuite AR, Bogoch I, Sherbo R, Watts A, Fisman DN, Khan K. Estimation of COVID-2019 burden and potential for international dissemination of infection from Iran. medRxiv. February 2020:2020.02.24.20027375.](https://doi.org/10.1101/2020.02.24.20027375)
 
 24 February 2020 - Anzai A, Kobayashi T, Linton NM, Kinoshita R, Hayashi K, Suzuki A, Yang Y, Jung S, Miyama T, Akhmetzhanov AR, Nishiura H. Assessing the Impact of Reduced Travel on Exportation Dynamics of Novel Coronavirus Infection (COVID-19). J Clin Med. 2020;9(2):601.
