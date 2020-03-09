@@ -127,13 +127,47 @@ All documents listed below have been added to a Mendeley reference library. An X
 # <a id="preprint"></a> Pre-prints & Peer-Reviewed Papers
 
 ## <a id="estimate"></a> Estimating Epidemiological Parameters
+8 March 2020 - [Ganyani T, Kremer C, Chen D, Torneri A, Faes C, Wallinga J, Hens N. Estimating the generation interval for COVID-19 based on symptom onset data. medRxiv. March 2020:2020.03.05.20031815.](https://doi.org/10.1101/2020.03.05.20031815)
+
+8 March 2020 - [Hong N, He J, Ma Y, Jiang H, Han L, Su L, Zhu W, Long Y. Evaluating the secondary transmission pattern and epidemic prediction of the COVID-19 in metropolitan areas of China. medRxiv. March 2020:2020.03.06.20032177.](https://doi.org/10.1101/2020.03.06.20032177)
+
+8 March 2020 - [Oliveiros B, Caramelo L, Ferreira NC, Caramelo F. Role of temperature and humidity in the modulation of the doubling time of COVID-19 cases. medRxiv. March 2020:2020.03.05.20031872.](https://doi.org/10.1101/2020.03.05.20031872)
+
+8 March 2020 - [Russell TW, Hellewell J, Jarvis CI, van-Zandvoort K, Abbott S, Ratnayake R, group C nCov working, Flasche S, Eggo RM, Kucharski AJ. Estimating the infection and case fatality ratio for COVID-19 using age-adjusted data from the outbreak on the Diamond Princess cruise ship. medRxiv. March 2020:2020.03.05.20031773.](https://doi.org/10.1101/2020.03.05.20031773)
+
+8 March 2020 - [Xia W, Liao J, Li C, Li Y, Qian X, Sun X, Xu H, Mahai G, Zhao X, Shi L, Liu J, Yu L, Wang M, Wang Q, Namat A, Li Y, Qu J, Liu Q, Lin X, et al. Transmission of corona virus disease 2019 during the incubation period may lead to a quarantine loophole. medRxiv. March 2020:2020.03.06.20031955.](https://doi.org/10.1101/2020.03.06.20031955)
+
+8 March 2020 - [Zhao Z, Zhu Y-Z, Xu J-W, Hu Q-Q, Lei Z, Rui J, Liu X, Wang Y, Luo L, Yu S-S, Li J, Liu R-Y, Xie F, Su Y-Y, Chiang Y-C, Su Y, Zhao B, Chen T. A mathematical model for estimating the age-specific transmissibility of a novel coronavirus. medRxiv. March 2020:2020.03.05.20031849.](https://doi.org/10.1101/2020.03.05.20031849)
+
+6 March 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. March 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
+
+6 March 2020 - Chinazzi M, Davis JT, Ajelli M, Gioannini C, Litvinova M, Merler S, Pastore y Piontti A, Mu K, Rossi L, Sun K, Viboud C, Xiong X, Yu H, Halloran ME, Longini IM, Vespignani A. The effect of travel restrictions on the spread of the 2019 novel coronavirus (COVID-19) outbreak. Science (80- ). March 2020:eaba9757.
+- [Science](https://doi.org/10.1126/science.aba9757)
+- [medRxiv](https://doi.org/10.1101/2020.02.09.20021261)
+
 6  March 2020 - [Deng X, Yang J, Wang W, Wang X, Zhou J, Chen Z, Li J, Chen Y, Yan H, Zhang J, Zhang Y, Wang Y, Qiu Q, Gong H, Wei X, Wang L, Sun K, Wu P, Ajelli M, et al. Case fatality risk of novel coronavirus diseases 2019 in China. medRxiv. March 2020:2020.03.04.20031005.](https://doi.org/10.1101/2020.03.04.20031005)
+
+6 March 2020 - [Du Z, Wang L, Xu X, Wu Y, Cowling BJ, Meyers LA. The serial interval of COVID-19 from publicly reported confirmed cases. medRxiv. March 2020:2020.02.19.20025452.](https://doi.org/10.1101/2020.02.19.20025452)
+
+6 March 2020 - [Fang Y, Nie Y, Penny M. Transmission dynamics of the COVID‐19 outbreak and effectiveness of government interventions: A data‐driven analysis. J Med Virol. March 2020:jmv.25750.](https://doi.org/10.1002/jmv.25750)
+
+6 March 2020 - [Mizumoto K, Kagaya K, Zarebski A, Chowell G. Estimating the Asymptomatic Ratio of 2019 Novel Coronavirus onboard the Princess Cruises Ship, 2020. medRxiv. March 2020:2020.02.20.20025866.](https://doi.org/10.1101/2020.02.20.20025866)
+
+6 March 2020 - [Ping K. Epidemiologic Characteristics of COVID-19 in Guizhou, China. medRxiv. March 2020:2020.03.01.20028944.](https://doi.org/10.1101/2020.03.01.20028944)
 
 6  March 2020 - [Riou J, Hauser A, Counotte MJ, Althaus CL. Adjusted age-specific case fatality ratio during the COVID-19 epidemic in Hubei, China, January and February 2020. medRxiv. March 2020:2020.03.04.20031104.](https://doi.org/10.1101/2020.03.04.20031104)
 
+6 March 2020 - [Tindale L, Coombe M, Stockdale JE, Garlock E, Lau WYV, Saraswat M, Lee Y-HB, Zhang L, Chen D, Wallinga J, Colijn C. Transmission interval estimates suggest pre-symptomatic spread of COVID-19. medRxiv. March 2020:2020.03.03.20029983.](https://doi.org/10.1101/2020.03.03.20029983)
+
+6 March 2020 - [Wan H, Cui J, Yang G-J. Risk estimation and prediction by modeling the transmission of the novel coronavirus (COVID-19) in mainland China excluding Hubei province. medRxiv. March 2020:2020.03.01.20029629.](https://doi.org/10.1101/2020.03.01.20029629)
+
+6 March 2020 - [Wang C, Liu L, Hao X, Guo H, Wang Q, Huang J, He N, Yu H, Lin X, Pan A, Wei S, Wu T. Evolving Epidemiology and Impact of Non-pharmaceutical Interventions on the Outbreak of Coronavirus Disease 2019 in Wuhan, China. medRxiv. March 2020:2020.03.03.20030593.](https://doi.org/10.1101/2020.03.03.20030593)
+
+6 March 2020 - [Zhuang Z, Zhao S, Lin Q, Cao P, Lou Y, Yang L, Yang S, He D. Preliminary estimating the reproduction number of the coronavirus disease (COVID-19) outbreak in Republic of Korea from 31 January to 1 March 2020. medRxiv. March 2020:2020.03.02.20030312.](https://doi.org/10.1101/2020.03.02.20030312)
+
 4 March 2020 - [Bi Q, Wu Y, Mei S, Ye C, Zou X, Zhang Z, Liu X, Wei L, Truelove SA, Zhang T, Gao W, Cheng C, Tang X, Wu X, Wu Y, Sun B, Huang S, Sun Y, Zhang J, et al. Epidemiology and Transmission of COVID-19 in Shenzhen China: Analysis of 391 cases and 1,286 of their close contacts. medRxiv. March 2020:2020.03.03.20028423.](https://doi.org/10.1101/2020.03.03.20028423)
 
-3 March 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. March 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
+4 March 2020 - [Nishiura H, Linton NM, Akhmetzhanov AR. Serial interval of novel coronavirus (COVID-19) infections. Int J Infect Dis. March 2020.](https://doi.org/10.1016/j.ijid.2020.02.060)
 
 3 March 2020 - [Qi R, Ye C, Qin X, Yu X-J. Case fatality rate of novel coronavirus disease 2019 in China. medRxiv. March 2020:2020.02.26.20028076.](https://doi.org/10.1101/2020.02.26.20028076)
 
@@ -156,6 +190,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 29 February 2020 - [Han H. Estimate the incubation period of coronavirus 2019 (COVID-19). medRxiv. February 2020:2020.02.24.20027474.](https://doi.org/10.1101/2020.02.24.20027474)
 
 29 February 2020 - [Nishiura H. Backcalculating the Incidence of Infection with COVID-19 on the Diamond Princess. J Clin Med. 2020;9(3):657.](https://doi.org/10.3390/jcm9030657)
+
+29 February 2020 - [Porcheddu R, Serra C, Kelvin D, Kelvin N, Rubino S. Similarity in Case Fatality Rates (CFR) of COVID-19/SARS-COV-2 in Italy and China. J Infect Dev Ctries. 2020;14(02):125-128.](https://doi.org/10.3855/jidc.12600)
 
 29 February 2020 - [Zhao S, Cao P, Gao D, Zhuang Z, Chong M, Cai Y, Ran J, Wang K, Lou Y, Wang W, Yang L, He D, Wang MH. Modelling the coronavirus disease (COVID-19) outbreak on the Diamond Princess ship using the public surveillance data from January 20 to February 20, 2020. medRxiv. February 2020:2020.02.26.20028449.](https://doi.org/10.1101/2020.02.26.20028449)
 
@@ -205,15 +241,11 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 23 February 2020 - [Bao L, Deng W, Huang B, Gao H, Ren L, Wei Q, Yu P, Xu Y, Liu J, Qi F, Qu Y, Wang W, Li F, Lv Q, Xue J, Gong S, Liu M, Wang G, Wang S, et al. The Pathogenicity of 2019 Novel Coronavirus in hACE2 Transgenic Mice. bioRxiv. February 2020:2020.02.07.939389.](https://doi.org/10.1101/2020.02.07.939389)
 
-23 February 2020 - [Du Z, Wang L, Xu X, Wu Y, Cowling BJ, Meyers LA. The serial interval of COVID-19 from publicly reported confirmed cases. medRxiv. February 2020:2020.02.19.20025452.](https://doi.org/10.1101/2020.02.19.20025452)
-
 23 February 2020 - [Lu H, Ai J, Shen Y, Li Y, Li T, Zhou X, Zhang H, Zhang Q, Ling Y, Wang S, Qu H, Gao Y, Li Y, Yu K, Zhu D, Zhu H, Tian R, Zeng M, Li Q, et al. A descriptive study of the impact of diseases control and prevention on the epidemics dynamics and clinical features of SARS-CoV-2 outbreak in Shanghai, lessons learned for metropolis epidemics prevention. medRxiv. February 2020:2020.02.19.20025031.](https://doi.org/10.1101/2020.02.19.20025031)
 
 23 February 2020 - [Lu J, Hu S, Fan R, Liu Z, Yin X, Wang Q, Lv Q, Cai Z, Li H, Hu Y, Han Y, Hu H, Gao W, Feng S, Liu Q, Li H, Sun J, Peng J, Yi X, et al. ACP risk grade: a simple mortality index for patients with confirmed or suspected severe acute respiratory syndrome coronavirus 2 disease (COVID-19) during the early stage of outbreak in Wuhan, China. medRxiv. February 2020:2020.02.20.20025510.](https://doi.org/10.1101/2020.02.20.20025510)
 
 23 February 2020 - [Mizumoto K, Chowell G. Estimating the risk of 2019 Novel Coronavirus death during the course of the outbreak in China, 2020. medRxiv. February 2020:2020.02.19.20025163.](https://doi.org/10.1101/2020.02.19.20025163)
-
-23 February 2020 - [Mizumoto K, Kagaya K, Zarebski A, Chowell G. Estimating the Asymptomatic Ratio of 2019 Novel Coronavirus onboard the Princess Cruises Ship, 2020. medRxiv. February 2020:2020.02.20.20025866.](https://doi.org/10.1101/2020.02.20.20025866)
 
 23 February 2020 - [Wang H, Wang Z, Dong Y, Chang R, Xu C, Yu X, Zhang S, Tsamlag L, Shang M, Huang J, Wang Y, Xu G, Shen T, Zhang X, Cai Y. Phase adjusted estimation of the number of 2019 novel coronavirus cases in Wuhan, China. medRxiv. February 2020:2020.02.18.20024281.](https://doi.org/10.1101/2020.02.18.20024281)
 
@@ -303,8 +335,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 11 February 2020 - [Blumberg S, Lietman TM, Porco TC. Assessing the plausibility of subcritical transmission of 2019-nCoV in the United States. medRxiv. February 2020:2020.02.08.20021311.](https://doi.org/10.1101/2020.02.08.20021311)
 
-11 February 2020 - [Chinazzi M, Davis JT, Ajelli M, et al. The effect of travel restrictions on the spread of the 2019 novel coronavirus (2019-nCoV) outbreak. medRxiv. February 2020:2020.02.09.20021261.](https://doi.org/10.1101/2020.02.09.20021261)
-
 11 February 2020 - [Sanche S, Lin YT, Xu C, Romero-Severson E, Hengartner N, Ke R. The Novel Coronavirus, 2019-nCoV, is Highly Contagious and More Infectious Than Initially Estimated. medRxiv. February 2020:2020.02.07.20021154.](https://doi.org/10.1101/2020.02.07.20021154)
 
 11 February - [Tang B, Bragazzi NL, Li Q, Tang S, Xiao Y, Wu J. An updated estimation of the risk of transmission of the novel coronavirus (2019-nCov). Infect Dis Model. 2020;5:248-255.](https://doi.org/10.1016/j.idm.2020.02.001)
@@ -368,13 +398,29 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="spread"></a> Spread and Possibility of Containment
+8 March 2020 - [Li D, Lv J, Botwin G, Braun J, Cao W, Li L, McGovern DPB. Estimating the scale of COVID-19 Epidemic in the United States: Simulations Based on Air Traffic directly from Wuhan, China. medRxiv. March 2020:2020.03.06.20031880.](https://doi.org/10.1101/2020.03.06.20031880)
+
+6 March 2020 - [Aleta A, Moreno Y. Evaluation of the incidence of COVID-19 and of the efficacy of contention measures in Spain: a data-driven approach. medRxiv. March 2020:2020.03.01.20029801.](https://doi.org/10.1101/2020.03.01.20029801)
+
+6 March 2020 - Chinazzi M, Davis JT, Ajelli M, Gioannini C, Litvinova M, Merler S, Pastore y Piontti A, Mu K, Rossi L, Sun K, Viboud C, Xiong X, Yu H, Halloran ME, Longini IM, Vespignani A. The effect of travel restrictions on the spread of the 2019 novel coronavirus (COVID-19) outbreak. Science (80- ). March 2020:eaba9757.
+- [Science](https://doi.org/10.1126/science.aba9757)
+- [medRxiv](https://doi.org/10.1101/2020.02.09.20021261)
+
+6 March 2020 - [Jiang X, Chang L, Shi Y. How does the outbreak of 2019-nCoV spread in mainland China? A retrospective analysis of the dynamic transmission routes. medRxiv. March 2020:2020.03.01.20029645.](https://doi.org/10.1101/2020.03.01.20029645)
+
 6  March 2020 - [Kissler SM, Tedijanto C, Goldstein E, Grad YH, Lipsitch M. Projecting the transmission dynamics of SARS-CoV-2 through the post-pandemic period. medRxiv. March 2020:2020.03.04.20031112.](https://doi.org/10.1101/2020.03.04.20031112)
+
+6 March 2020 - [Kraemer MUG, Yang C-H, Gutierrez B, Wu C-H, Klein B, Pigott DM, group open C-19 data working, Plessis L du, Faria NR, Li R, Hanage WP, Brownstein JS, Layan M, Vespignani A, Tian H, Dye C, Cauchemez S, Pybus O, Scarpino S V. The effect of human mobility and control measures on the COVID-19 epidemic in China. medRxiv. March 2020:2020.03.02.20026708.](https://doi.org/10.1101/2020.03.02.20026708)
+
+6 March 2020 - [Wan H, Cui J, Yang G-J. Risk estimation and prediction by modeling the transmission of the novel coronavirus (COVID-19) in mainland China excluding Hubei province. medRxiv. March 2020:2020.03.01.20029629.](https://doi.org/10.1101/2020.03.01.20029629)
 
 6  March 2020 - [Zhuang Z, Zhao S, Lin Q, Cao P, Lou Y, Yang L, He D. Preliminary estimation of the novel coronavirus disease (COVID-19) cases in Iran: a modelling analysis based on overseas cases and air travel data. medRxiv. March 2020:2020.03.02.20030320.](https://doi.org/10.1101/2020.03.02.20030320)
 
 5  March 2020 - [Klepac P, Kucharski AJ, Conlan AJ, Kissler S, Tang M, Fry H, Gog JR. Contacts in context: large-scale setting-specific social mixing matrices from the BBC Pandemic project. medRxiv. March 2020:2020.02.16.20023754.](https://doi.org/10.1101/2020.02.16.20023754)
 
 5  March 2020 - [Li Y, Liang M, Yin X, Liu X, Hao M, Hu Z, Wang Y, Jin L. COVID-19 Epidemic Outside China: 34 Founders and Exponential Growth. medRxiv. March 2020:2020.03.01.20029819.](https://doi.org/10.1101/2020.03.01.20029819)
+
+4 March 2020 - [Fan C, Liu L, Guo W, Yang A, Ye C, Jilili M, Ren M, Xu P, Long H, Wang Y. Prediction of Epidemic Spread of the 2019 Novel Coronavirus Driven by Spring Festival Transportation in China: A Population-Based Study. Int J Environ Res Public Health. 2020;17(5):1679.](https://doi.org/10.3390/ijerph17051679)
 
 4 March 2020 - [Pham KH, Luengo-Oroz M. From plague to coronavirus: On the value of ship traffic data for epidemic modeling. March 2020. http://arxiv.org/abs/2003.02253.](http://arxiv.org/abs/2003.02253)
 
@@ -456,8 +502,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 12 February 2020 - [Rabajante JF. Insights from early mathematical models of 2019-nCoV acute respiratory disease (COVID-19) dynamics. February 2020. http://arxiv.org/abs/2002.05296.](http://arxiv.org/abs/2002.05296)
 
-11 February 2020 - [Chinazzi M, Davis JT, Ajelli M, et al. The effect of travel restrictions on the spread of the 2019 novel coronavirus (2019-nCoV) outbreak. medRxiv. February 2020:2020.02.09.20021261.](https://doi.org/10.1101/2020.02.09.20021261)
-
 11 February 2020 - [Hellewell J, Abbott S, Gimma A, et al. Feasibility of controlling 2019-nCoV outbreaks by isolation of cases and contacts. medRxiv. February 2020:2020.02.08.20021162.](https://doi.org/10.1101/2020.02.08.20021162)
 
 11 February 2020 - [Mostofa KMG. Potential Remedial Measures for the Epidemic Outbreaks of Novel Coronavirus by Control Fire Technique. Prepr. February 2020.](https://www.preprints.org/manuscript/202002.0141/v1)
@@ -506,9 +550,25 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="scenario"></a> Scenario Projections & Forecasting
+8 March 2020 - [Hernandez M, Milechin LE, Davis SK, DeLaura R, Claypool KT, Swiston A. The Impact of Host-Based Early Warning on Disease Outbreaks. medRxiv. March 2020:2020.03.06.20029793.](https://doi.org/10.1101/2020.03.06.20029793)
+
+8 March 2020 - [Hong N, He J, Ma Y, Jiang H, Han L, Su L, Zhu W, Long Y. Evaluating the secondary transmission pattern and epidemic prediction of the COVID-19 in metropolitan areas of China. medRxiv. March 2020:2020.03.06.20032177.](https://doi.org/10.1101/2020.03.06.20032177)
+
+8 March 2020 - [Li D, Lv J, Botwin G, Braun J, Cao W, Li L, McGovern DPB. Estimating the scale of COVID-19 Epidemic in the United States: Simulations Based on Air Traffic directly from Wuhan, China. medRxiv. March 2020:2020.03.06.20031880.](https://doi.org/10.1101/2020.03.06.20031880)
+
+6 March 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. March 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
+
+6 March 2020 - [Lauro F Di, Kiss IZ, Miller J. The timing of one-shot interventions for epidemic control. medRxiv. March 2020:2020.03.02.20030007.](https://doi.org/10.1101/2020.03.02.20030007)
+
+6 March 2020 - [Tang Z, Li X, Li H. Prediction of New Coronavirus Infection Based on a Modified SEIR Model. medRxiv. March 2020:2020.03.03.20030858.](https://doi.org/10.1101/2020.03.03.20030858)
+
+6 March 2020 - [Tuite A, Ng V, Rees E, Fisman D. Estimation of COVID-19 outbreak size in Italy based on international case exportations. medRxiv. March 2020:2020.03.02.20030049.](https://doi.org/10.1101/2020.03.02.20030049)
+
+6 March 2020 - [Willem L, Hoang TV, Funk S, Coletti P, Beutels P, Hens N. SOCRATES: An online tool leveraging a social contact data sharing initiative to assess mitigation strategies for COVID-19. medRxiv. March 2020:2020.03.03.20030627.](https://doi.org/10.1101/2020.03.03.20030627)
+
 5  March 2020 - [Li Y, Liang M, Yin X, Liu X, Hao M, Hu Z, Wang Y, Jin L. COVID-19 Epidemic Outside China: 34 Founders and Exponential Growth. medRxiv. March 2020:2020.03.01.20029819.](https://doi.org/10.1101/2020.03.01.20029819)
 
-3 March 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. March 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
+4 March 2020 - [Fan C, Liu L, Guo W, Yang A, Ye C, Jilili M, Ren M, Xu P, Long H, Wang Y. Prediction of Epidemic Spread of the 2019 Novel Coronavirus Driven by Spring Festival Transportation in China: A Population-Based Study. Int J Environ Res Public Health. 2020;17(5):1679.](https://doi.org/10.3390/ijerph17051679)
 
 3 March 2020 - [Lin Y-C, Chi W-J, Lin Y-T, Lai C-Y. The spatiotemporal estimation of the dynamic risk and the international transmission of 2019 Novel Coronavirus (COVID-19) outbreak: A global perspective. medRxiv. March 2020:2020.02.29.20029413.](https://doi.org/10.1101/2020.02.29.20029413)
 
@@ -567,6 +627,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 25 February 2020 - [Zhang KK, Xie L, Lawless L, Zhou H, Gao G, Xue C. Characterizing the transmission and identifying the control strategy for COVID-19 through epidemiological modeling. medRxiv. February 2020:2020.02.24.20026773.](https://doi.org/10.1101/2020.02.24.20026773)
 
 24 February 2020 - [Ge Y, McKay BK, Sun S, Zhang F, Handel A. Assessing the impact of a symptom-based mass screening and testing intervention during a novel infectious disease outbreak: The case of COVID-19. medRxiv. February 2020:2020.02.20.20025973.](https://doi.org/10.1101/2020.02.20.20025973)
+
+24 February 2020 - [Wang H, Wang Z, Dong Y, Chang R, Xu C, Yu X, Zhang S, Tsamlag L, Shang M, Huang J, Wang Y, Xu G, Shen T, Zhang X, Cai Y. Phase-adjusted estimation of the number of Coronavirus Disease 2019 cases in Wuhan, China. Cell Discov. 2020;6(1):10.](https://doi.org/10.1038/s41421-020-0148-0)
 
 23 February 2020 - [Li Y, Yin X, Liang M, Liu X, Hao M, Wang Y. A Note on NCP Diagnosis Number Prediction Model. medRxiv. February 2020:2020.02.19.20025262.](https://doi.org/10.1101/2020.02.19.20025262)
 
@@ -708,7 +770,27 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="impact"></a> Impact of Interventions
+8 March 2020 - [Aleta A, Hu Q, Ye J, Ji P, Moreno Y. A data-driven assessment of early travel restrictions related to the spreading of the novel COVID-19 within mainland China. medRxiv. March 2020:2020.03.05.20031740.](https://doi.org/10.1101/2020.03.05.20031740)
+
+8 March 2020 - [Peak CM, Kahn R, Grad YH, Childs LM, Li R, Lipsitch M, Buckee CO. Modeling the Comparative Impact of Individual Quarantine vs. Active Monitoring of Contacts for the Mitigation of COVID-19. medRxiv. March 2020:2020.03.05.20031088.](https://doi.org/10.1101/2020.03.05.20031088)
+
+6 March 2020 - Chinazzi M, Davis JT, Ajelli M, Gioannini C, Litvinova M, Merler S, Pastore y Piontti A, Mu K, Rossi L, Sun K, Viboud C, Xiong X, Yu H, Halloran ME, Longini IM, Vespignani A. The effect of travel restrictions on the spread of the 2019 novel coronavirus (COVID-19) outbreak. Science (80- ). March 2020:eaba9757.
+- [Science](https://doi.org/10.1126/science.aba9757)
+- [medRxiv](https://doi.org/10.1101/2020.02.09.20021261)
+
+6 March 2020 - [Fang Y, Nie Y, Penny M. Transmission dynamics of the COVID‐19 outbreak and effectiveness of government interventions: A data‐driven analysis. J Med Virol. March 2020:jmv.25750.](https://doi.org/10.1002/jmv.25750)
+
+6 March 2020 - [Lai S, Ruktanonchai NW, Zhou L, Prosper O, Luo W, Floyd JR, Wesolowski A, Zhang C, Du X, Yu H, Tatem AJ. Effect of non-pharmaceutical interventions for containing the COVID-19 outbreak: an observational and modelling study. medRxiv. March 2020:2020.03.03.20029843.](https://doi.org/10.1101/2020.03.03.20029843)
+
+6 March 2020 - [Wang C, Liu L, Hao X, Guo H, Wang Q, Huang J, He N, Yu H, Lin X, Pan A, Wei S, Wu T. Evolving Epidemiology and Impact of Non-pharmaceutical Interventions on the Outbreak of Coronavirus Disease 2019 in Wuhan, China. medRxiv. March 2020:2020.03.03.20030593.](https://doi.org/10.1101/2020.03.03.20030593)
+
+6 March 2020 - [Zhang Y, Jiang B, Yuan J, Tao Y. The impact of social distancing and epicenter lockdown on the COVID-19 epidemic in mainland China: A data-driven SEIQR model study. medRxiv. March 2020:2020.03.04.20031187.](https://doi.org/10.1101/2020.03.04.20031187)
+
+6 March 2020 - [Zhou X, Wu Z, Yu R, Cao S, Fang W, Jiang Z, Yuan F, Yan C, Chen D. Modelling-based evaluation of the effect of quarantine control by the Chinese government in the coronavirus disease 2019 outbreak. medRxiv. March 2020:2020.03.03.20030445.](https://doi.org/10.1101/2020.03.03.20030445)
+
 4 March 2020 - [Bi Q, Wu Y, Mei S, Ye C, Zou X, Zhang Z, Liu X, Wei L, Truelove SA, Zhang T, Gao W, Cheng C, Tang X, Wu X, Wu Y, Sun B, Huang S, Sun Y, Zhang J, et al. Epidemiology and Transmission of COVID-19 in Shenzhen China: Analysis of 391 cases and 1,286 of their close contacts. medRxiv. March 2020:2020.03.03.20028423.](https://doi.org/10.1101/2020.03.03.20028423)
+
+4 March 2020 - [Lin Q, Zhao S, Gao D, Lou Y, Yang S, Musa SS, Wang MH, Cai Y, Wang W, Yang L, He D. A conceptual model for the outbreak of Coronavirus disease 2019 (COVID-19) in Wuhan, China with individual reaction and governmental action. Int J Infect Dis. March 2020.](https://doi.org/10.1016/j.ijid.2020.02.058)
 
 3 March 2020 - [Jackson ML, Hart GR, McCulloch DJ, Adler A, Brandstetter E, Fay K, Han P, Lacombe K, Lee J, Sibley T, Nickerson DA, Rieder M, Starita L, Englund JA, Bedford T, Chu H, Famulare M, Investigators the SFS. Effects of weather-related social distancing on city-scale transmission of respiratory viruses. medRxiv. March 2020:2020.03.02.20027599.](https://doi.org/10.1101/2020.03.02.20027599)
 
@@ -757,8 +839,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 12 February 2020 - [Chen Z, Zhang Q, Lu Y, et al. Distribution of the 2019-nCoV Epidemic and Correlation with Population Emigration from Wuhan, China. medRxiv. February 2020:2020.02.10.20021824.](https://doi.org/10.1101/2020.02.10.20021824)
 
 12 February 2020 - [Zeng T, Zhang Y, Li Z, Liu X, Qiu B. Predictions of 2019-nCoV Transmission Ending via Comprehensive Methods. February 2020. http://arxiv.org/abs/2002.04945.](http://arxiv.org/abs/2002.04945)
-
-11 February 2020 - [Chinazzi M, Davis JT, Ajelli M, et al. The effect of travel restrictions on the spread of the 2019 novel coronavirus (2019-nCoV) outbreak. medRxiv. February 2020:2020.02.09.20021261.](https://doi.org/10.1101/2020.02.09.20021261)
 
 7 February 2020 - [Muniz-Rodriguez K, Chowell G, Cheung C-H, et al. Epidemic doubling time of the 2019 novel coronavirus outbreak by province in mainland China. medRxiv. 2020:2020.02.05.20020750.](https://doi.org/10.1101/2020.02.05.20020750)
 
@@ -894,6 +974,10 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="clinical"></a> Clinical and Community Trials
+8 March 2020 - [Qiu R, Wei X, Zhao M, Zhong C, Zhao C, Hu J, Li M, Huang Y, Han S, He T, Chen J, Shang H. Outcome reporting from protocols of clinical trials of Coronavirus Disease 2019 (COVID-19): a review. medRxiv. March 2020:2020.03.04.20031401.](https://doi.org/10.1101/2020.03.04.20031401)
+
+7 March 2020 - [Zhao Y, Wei Y, Shen S, Zhang M, Chen F. Appealing for Efficient, Well Organized Clinical Trials on COVID-19. medRxiv. March 2020:2020.03.05.20031476.](https://doi.org/10.1101/2020.03.05.20031476)
+
 3 March 2020 - [Zhu R, Gao R, Robert S-H, Gao J, Yang S, Zhu C. Systematic Review of the Registered Clinical Trials of Coronavirus Diseases 2019 (COVID-19). medRxiv. March 2020:2020.03.01.20029611. ](https://doi.org/10.1101/2020.03.01.20029611)
 
 19 February 2020 - [Gao J, Tian Z, Yang X. Breakthrough: Chloroquine phosphate has shown apparent efficacy in treatment of COVID-19 associated pneumonia in clinical studies. Biosci Trends. 2020:2020.01047.](https://doi.org/10.5582/bst.2020.01047)
