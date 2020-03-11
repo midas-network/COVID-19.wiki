@@ -33,7 +33,7 @@ To contribute to the COVID-19 repository with GitHub:
 
 ### <a id="data"></a>Contributing data
 1. Add your collection of files into the corresponding folder in YOUR fork repository
-2. Add a _collection_metadata.csv_ file describing the content of your collection, a template is available [here](https://github.com/midas-network/COVID-19/blob/master/information_for_contributors/collection_metadata_template_v1.2_11Feb2020.csv).
+2. Add a _collection_metadata.csv_ file describing the content of your collection, a template is available [here](https://github.com/midas-network/COVID-19/blob/master/information_for_contributors/collection_metadata_template_v1.3_11Mar2020.csv).
 3. Add a _date_guide.csv_ file, if necessary, describing the variables used in your data-set, a template is available [here](https://github.com/midas-network/COVID-19/blob/master/information_for_contributors/data_guide_template_v1_4Feb2020.csv).
 4. Create a pull-request to update your collection into the repository, a MIDAS staff member will review it before adding it to the repository. 
 
@@ -48,7 +48,7 @@ To contribute to the COVID-19 repository with GitHub:
 * For reports, you can also add files yourself into the corresponding folder or create a folder if necessary in the [documents folder](https://github.com/midas-network/COVID-19/tree/master/Documents/Reports), in YOUR fork repository. Documents are organized by geography (global or country) and collection.
      + If the report uploaded concerns more than one country, it should be upload into the global folder.
      + The report file uploaded should be named following the convention "DATE_short_title" (Date in the ISO Format YYYY-MM-DD)
-     + Don't forget to update the _collection_metadata.csv_ files, if a new collection is created, you will need to add a _collection_metadata.csv_ file describing the content of your collection, a template is available [here](https://github.com/midas-network/COVID-19/blob/master/information_for_contributors/collection_metadata_template_v1.2_11Feb2020.csv)
+     + Don't forget to update the _collection_metadata.csv_ files, if a new collection is created, you will need to add a _collection_metadata.csv_ file describing the content of your collection, a template is available [here](https://github.com/midas-network/COVID-19/blob/master/information_for_contributors/collection_metadata_template_v1.3_11Mar2020.csv)
     + Create a pull-request to update your collection into the repository, a MIDAS staff member will review it before adding it to the repository. 
 * For papers or reports, a MIDAS staff member will add the document ciration to the [Mendeley reference library](https://github.com/midas-network/COVID-19/tree/master/Documents/mendeley_library_files). The XML file for the reference library will be updated weekly. 
 
