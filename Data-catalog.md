@@ -84,12 +84,6 @@
 * Original source [here](https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/news--wuhan-coronavirus/)
 * Date range: 2020-01-09 to 2020-01-24
 
-### [New Coronavirus cases, travel path](https://github.com/midas-network/COVID-19/tree/master/data/cases/china/cases_travel)
-* Created by NoSugarTech
-* Format: csv
-* Original source [here](http://2019ncov.nosugartech.com/)
-* Date range: 2019-12-21 to 2020-02-28
-
 ## Europe
 ### [Situation update for the EU/EEA, the UK and Switzerland](https://github.com/midas-network/COVID-19/tree/master/data/cases/europe/europe_situation_updates)
 * Created by European Centre for Disease Prevention and Control
