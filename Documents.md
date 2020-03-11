@@ -90,6 +90,9 @@ All documents listed below have been added to a Mendeley reference library. An X
 ### China
 
 #### [Imperial College Modelling Reports](https://github.com/midas-network/COVID-19/tree/master/documents/reports/model_reports/china/reports_imperial_college) ([metadata](https://github.com/midas-network/COVID-19/blob/master/documents/reports/model_reports/china/reports_imperial_college/collection_metadata.csv))
+
+* 9 March 2020 - [Thompson H, Imai N, Dighe A, Baguelin M, Bhatia S, Boonyasiri A, Cori A, Cucunubá Z, Cuomo-Dannenburg G, Dorigatti I, Fitzjohn R, Fu H, Gaythorpe K, Ghani A, Green W, Hamlet A, Hinsley W, Laydon D, Nedjati-Gilani G, et al. Report 7: Estimating Infection Prevalence in Wuhan City from Repatriation Flights. London; 2020.](https://github.com/midas-network/COVID-19/blob/master/documents/reports/model_reports/china/reports_imperial_college/2020-03-09-Report_7_Estimating_Prevalence.pdf)
+
 * 21 February 2020 - [Bhatia S, Imai N, Cuomo-Dannenburg G, et al. Report 6: Relative sensitivity of international surveillance. London; 2020.](https://github.com/midas-network/COVID-19/blob/master/documents/reports/model_reports/china/reports_imperial_college/2020-02-21-Report_6_Sensitivity_Surveillance.pdf)
 
 * 15 February 2020 - [Volz E, Baguelin M, Bhatia S, et al. Report 5: Phylogenetic Analysis of SARS-CoV-2. London; 2020.](https://github.com/midas-network/COVID-19/blob/master/documents/reports/model_reports/china/reports_imperial_college/2020-02-15_Report_5_Phylogenetic_Analysis.pdf)
