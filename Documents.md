@@ -1,3 +1,5 @@
+### Announcement: Starting 16 March 2020, only COVID-19 modeling papers will continue to be updated on this page, due to the large number of COVID-19 papers published and alternatives to search the general body of COVID-19 literature. 
+
 |Contents|
 | ----- |
 | [Mendeley Library](#mendeley) |
