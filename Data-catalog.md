@@ -1,3 +1,6 @@
+
+## Announcement: This wiki page will be removed on 23 March 2020. Visit the [MIDAS Online COVID-19 Portal](https://midasnetwork.us/covid-19/) to [navigate and search datasets](https://midasnetwork.us/covid-19/#resources). This GitHub repository will be used to share [computable (CSV format) data and metadata files only](https://github.com/midas-network/COVID-19/tree/master/data). 
+
 |Contents|
 | ----- |
 | [Cases](#cases) |
