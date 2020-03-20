@@ -1,4 +1,4 @@
-### Announcement: Starting 16 March 2020, only COVID-19 modeling papers will continue to be updated on this page, due to the large number of COVID-19 papers published and alternatives to search the general body of COVID-19 literature. 
+### Announcement: Starting 16 March 2020, only COVID-19 modeling papers will continue to be updated on this page, due to the large number of COVID-19 papers published and the availability of alternative search methods for the general body of COVID-19 literature.
 
 |Contents|
 | ----- |
@@ -137,9 +137,25 @@ All documents listed below have been added to a Mendeley reference library. An X
 # <a id="preprint"></a> Pre-prints & Peer-Reviewed Papers
 
 ## <a id="estimate"></a> Estimating Epidemiological Parameters
+20 March 2020 - [Jia W, Han K, Song Y, Cao W, Wang S, Yang S, Wang J, Kou F, Tai P, Li J, Liu M, He Y. Extended SIR prediction of the epidemics trend of COVID-19 in Italy and compared with Hunan, China. medRxiv. March 2020:2020.03.18.20038570.](https://doi.org/10.1101/2020.03.18.20038570)
+
+20 March 2020 - [Kakimoto K, Kamiya H, Yamagishi T, Matsui T, Suzuki M, Wakita T. Initial Investigation of Transmission of COVID-19 Among Crew Members During Quarantine of a Cruise Ship - Yokohama, Japan, February 2020. MMWR Morb Mortal Wkly Rep. 2020;69(11):312-313.](https://doi.org/10.15585/mmwr.mm6911e2)
+
+20 March 2020 - [Ng Y, Li Z, Chua YX, Chaw WL, Zhao Z, Er B, Pung R, Chiew CJ, Lye DC, Heng D, Lee VJ. Evaluation of the Effectiveness of Surveillance and Containment Measures for the First 100 Patients with COVID-19 in Singapore - January 2-February 29, 2020. MMWR Morb Mortal Wkly Rep. 2020;69(11):307-311.](https://doi.org/10.15585/mmwr.mm6911e1)
+
+19 March 2020 - [Du Z, Xu X, Wu Y, Wang L, Cowling BJ, Meyers LA. Serial Interval of COVID-19 among Publicly Reported Confirmed Cases. Emerg Infect Dis. 2020;26(6).](https://doi.org/10.3201/eid2606.200357)
+
+19 March 2020 - [Kinross P, Suetens C, Gomes Dias J, Alexakis L, Wijermans A, Colzani E, Monnet DL. Rapidly increasing cumulative incidence of coronavirus disease (COVID-19) in the European Union/European Economic Area and the United Kingdom, 1 January to 15 March 2020. Eurosurveillance. March 2020.](https://doi.org/10.2807/1560-7917.ES.2020.25.11.2000285)
+
+19 March 2020 - [Mizumoto K, Kagaya K, Zarebski A, Chowell G. Estimating the asymptomatic proportion of coronavirus disease 2019 (COVID-19) cases on board the Diamond Princess cruise ship, Yokohama, Japan, 2020. Eurosurveillance. 2020;25(10):2000180.](https://doi.org/10.2807/1560-7917.ES.2020.25.10.2000180)
+
+19 March 2020 - [Volz E, Fu H, Wang H, Xi X, Chen W, Liu D, Chen Y, Tian M, Tan W, Zai J, Zan W, Li X, Nie Q. Genomic epidemiology of a densely sampled COVID19 outbreak in China. medRxiv. March 2020:2020.03.09.20033365.](https://doi.org/10.1101/2020.03.09.20033365)
+
 18 March 2020 - [Chong KC, Cheng W, Zhao S, Ling F, Mohammad K, Wang M, Zee B, Wei L, Xiong X, Liu H, Wang J, Chen E. Transmissibility of coronavirus disease 2019 (COVID-19) in Chinese cities with different transmission dynamics of imported cases. medRxiv. March 2020:2020.03.15.20036541.](https://doi.org/10.1101/2020.03.15.20036541)
 
 18 March 2020 - [Fenga L. CoViD--19: An Automatic, Semiparametric Estimation Method for the Population Infected in Italy. medRxiv. March 2020:2020.03.14.20036103.](https://doi.org/10.1101/2020.03.14.20036103)
+
+18 March 2020 - [Leung C. The difference in the incubation period of 2019 novel coronavirus (SARS-CoV-2) infection between travelers to Hubei and non-travelers: The need of a longer quarantine period. Infect Control Hosp Epidemiol. March 2020:1-8.](https://doi.org/10.1017/ice.2020.81)
 
 17 March 2020 - [Boelle P-Y, Sentinelles syndromic and viral surveillance group. Excess cases of Influenza like illnesses in France synchronous with COVID19 invasion. medRxiv. March 2020:2020.03.14.20035741.](https://doi.org/10.1101/2020.03.14.20035741)
 
@@ -188,8 +204,6 @@ All documents listed below have been added to a Mendeley reference library. An X
 13 March 2020 - [Tang B, Xia F, Bragazzi NL, Wang X, He S, Sun X, Tang S, Xiao Y, Wu J. Lessons drawn from China and South Korea for managing COVID-19 epidemic: insights from a comparative modeling study. medRxiv. March 2020:2020.03.09.20033464.](https://doi.org/10.1101/2020.03.09.20033464)
 
 13 March 2020 - [Verity R, Okell LC, Dorigatti I, Winskill P, Whittaker C, Imai N, Cuomo-Dannenburg G, Thompson H, Walker P, Fu H, Dighe A, Griffin J, Cori A, Baguelin M, Bhatia S, Boonyasiri A, Cucunuba ZM, Fitzjohn R, Gaythorpe KAM, et al. Estimates of the severity of COVID-19 disease. medRxiv. March 2020:2020.03.09.20033357.](https://doi.org/10.1101/2020.03.09.20033357)
-
-13 March 2020 - [Volz E, Fu H, Wang H, Xi X, Chen W, Liu D, Chen Y, Tian M, Tan W, Zai J, Zan W, Li X, Nie Q. Genomic epidemiology of a densely sampled COVID19 outbreak in China. medRxiv. March 2020:2020.03.09.20033365.](https://doi.org/10.1101/2020.03.09.20033365)
 
 13 March 2020 - [Wilson N, Kvalsvig A, Barnard LT, Baker MG. Case-Fatality Risk Estimates for COVID-19 Calculated by Using a Lag Time for Fatality. Emerg Infect Dis. 2020;26(6).](https://doi.org/10.3201/eid2606.200320)
 
@@ -281,6 +295,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 29 February 2020 - [Han H. Estimate the incubation period of coronavirus 2019 (COVID-19). medRxiv. February 2020:2020.02.24.20027474.](https://doi.org/10.1101/2020.02.24.20027474)
 
+29 February 2020 - [Mizumoto K, Chowell G. Transmission potential of the novel coronavirus (COVID-19) onboard the diamond Princess Cruises Ship, 2020. Infect Dis Model. 2020;5:264-270.](https://doi.org/10.1016/j.idm.2020.02.003)
+
 29 February 2020 - [Nishiura H. Backcalculating the Incidence of Infection with COVID-19 on the Diamond Princess. J Clin Med. 2020;9(3):657.](https://doi.org/10.3390/jcm9030657)
 
 29 February 2020 - [Porcheddu R, Serra C, Kelvin D, Kelvin N, Rubino S. Similarity in Case Fatality Rates (CFR) of COVID-19/SARS-COV-2 in Italy and China. J Infect Dev Ctries. 2020;14(02):125-128.](https://doi.org/10.3855/jidc.12600)
@@ -288,6 +304,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 28 February 2020 - [Chen T-M, Rui J, Wang Q-P, Zhao Z-Y, Cui J-A, Yin L. A mathematical model for simulating the phase-based transmissibility of a novel coronavirus. Infect Dis Poverty. 2020;9(1):24.](https://doi.org/10.1186/s40249-020-00640-3)
 
 28 February 2020 - [Park SW, Bolker BM, Champredon D, Earn DJD, Li M, Weitz JS, Grenfell BT, Dushoff J. Reconciling early-outbreak estimates of the basic reproductive number and its uncertainty: a new framework and applications to the novel coronavirus (2019-nCoV) outbreak. medRxiv. February 2020:2020.01.30.20019877.](https://doi.org/10.1101/2020.01.30.20019877)
+
+28 February 2020 - [Rocklöv J, Sjödin H, Wilder-Smith A. COVID-19 outbreak on the Diamond Princess cruise ship: estimating the epidemic potential and effectiveness of public health countermeasures. J Travel Med. 2020;2020.](https://doi.org/10.1093/jtm/taaa030/5766334)
 
 27 February - Boldog P, Tekeli T, Vizi Z, Denes A, Bartha F, Rost G. Risk assessment of novel coronavirus 2019-nCoV outbreaks outside China. medRxiv. February 2020:2020.02.04.20020503.
 - [medRxiv](https://doi.org/10.1101/2020.02.04.20020503)
@@ -486,6 +504,14 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="spread"></a> Spread and Possibility of Containment
+19 March 2020 - [Karako K, Song P, Chen Y, Tang W. Analysis of COVID-19 infection spread in Japan based on stochastic transition model. Biosci Trends. March 2020.](https://doi.org/10.5582/bst.2020.01482)
+
+18 March 2020 - [Gross B, Zheng Z, Liu S, Chen X, Sela A, Li J, Li D, Havlin S. Spatio-temporal propagation of COVID-19 epidemics. March 2020. http://arxiv.org/abs/2003.08382.](http://arxiv.org/abs/2003.08382)
+
+18 March 2020 - [Lampos V, Moura S, Yom-Tov E, Cox IJ, McKendry R, Edelstein M. Tracking COVID-19 using online search. March 2020. http://arxiv.org/abs/2003.08086.](http://arxiv.org/abs/2003.08086)
+
+18 March 2020 - [Nadim SS, Ghosh I, Chattopadhyay J. Short-term predictions and prevention strategies for COVID-2019: A model based study. March 2020. http://arxiv.org/abs/2003.08150.](http://arxiv.org/abs/2003.08150)
+
 17 March 2020 - [Pujari BS, Shekatkar SM. Multi-city modeling of epidemics using spatial networks: Application to 2019-nCov (COVID-19) coronavirus in India. medRxiv. March 2020:2020.03.13.20035386.](https://doi.org/10.1101/2020.03.13.20035386)
 
 17 March 2020 - [Qiu Y, Chen X, Shi W. Impacts of social and economic factors on the transmission of coronavirus disease (COVID-19) in China. medRxiv. March 2020:2020.03.13.20035238.](https://doi.org/10.1101/2020.03.13.20035238)
@@ -680,9 +706,19 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="scenario"></a> Scenario Projections & Forecasting
+20 March 2020 - [Jia W, Han K, Song Y, Cao W, Wang S, Yang S, Wang J, Kou F, Tai P, Li J, Liu M, He Y. Extended SIR prediction of the epidemics trend of COVID-19 in Italy and compared with Hunan, China. medRxiv. March 2020:2020.03.18.20038570.](https://doi.org/10.1101/2020.03.18.20038570)
+
+19 March 2020 - [Zhang Z, Long C, Yao W, Ying Q, Fu X. Forecasting the Cumulative Number of COVID-19 Deaths in China: Can More Lives Be Saved? medRxiv. March 2020:2020.03.02.20030064.](https://doi.org/10.1101/2020.03.02.20030064)
+
 18 March 2020 - [Dowd JB, Rotondi V, Adriano L, Brazel DM, Block P, Ding X, Liu Y, Mills MC. Demographic science aids in understanding the spread and fatality rates of COVID-19. medRxiv. March 2020:2020.03.15.20036293.](https://doi.org/10.1101/2020.03.15.20036293)
 
 18 March 2020 - [He X, Lau EH, Wu P, Deng X, Wang J, Hao X, Lau YC, Wong JY, Guan Y, Tan X, Mo X, Chen Y, Liao B, Chen W, Hu F, Zhang Q, Zhong M, Wu Y, Zhao L, et al. Temporal dynamics in viral shedding and transmissibility of COVID-19. medRxiv. March 2020:2020.03.15.20036707.](https://doi.org/10.1101/2020.03.15.20036707)
+
+18 March 2020 - [Ma Y, Zhao Y, Liu J, He X, Wang B, Fu S, Yan J, Niu J, Luo B. Effects of temperature variation and humidity on the mortality of COVID-19 in Wuhan. medRxiv. March 2020:2020.03.15.20036426.](https://doi.org/10.1101/2020.03.15.20036426)
+
+18 March 2020 - [Nadim SS, Ghosh I, Chattopadhyay J. Short-term predictions and prevention strategies for COVID-2019: A model based study. March 2020. http://arxiv.org/abs/2003.08150.](http://arxiv.org/abs/2003.08150)
+
+18 March 2020 - [Qiu HJ, Yuan LX, Huang XK, Zhou YQ, Wu QW, Zheng R, Yang QT. *Using the big data ofinternet to understand coronavirus disease 2019’s symptom characteristics: a big data study*. Zhonghua Er Bi Yan Hou Tou Jing Wai Ke Za Zhi. 2020;55(0):E004.](https://doi.org/10.3760/cma.j.cn115330-20200225-00128)
 
 18 March 2020 - [Li L, Yang Z, Dang Z, Meng C, Huang J, Meng H, Wang D, Chen G, Zhang J, Peng H. Propagation analysis and prediction of the COVID-19. medRxiv. March 2020:2020.03.14.20036202.](https://doi.org/10.1101/2020.03.14.20036202)
 
@@ -737,6 +773,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 12 March 2020 - [Anastassopoulou C, Russo L, Tsakris A, Siettos C. Data-Based Analysis, Modelling and Forecasting of the novel Coronavirus (2019-nCoV) outbreak. medRxiv. March 2020:2020.02.11.20022186.](https://doi.org/10.1101/2020.02.11.20022186)
 
 12 March 2020 - [Ferretti L, Wymant C, Kendall M, Zhao L, Nurtay A, Bonsall DG, Fraser C. Quantifying dynamics of SARS-CoV-2 transmission suggests that epidemic control and avoidance is feasible through instantaneous digital contact tracing. medRxiv. March 2020:2020.03.08.20032946.](https://doi.org/10.1101/2020.03.08.20032946)
+
+12 March 2020 - [Li C, Chen LJ, Chen X, Zhang M, Pang CP, Chen H. Retrospective analysis of the possibility of predicting the COVID-19 outbreak from Internet searches and social media data, China, 2020. Eurosurveillance. 2020;25(10).](https://doi.org/10.2807/1560-7917.ES.2020.25.10.2000199)
 
 11 March 2020 - [Jia L, Li K, Jiang Y, Guo X, zhao T. Prediction and analysis of Coronavirus Disease 2019. March 2020. http://arxiv.org/abs/2003.05447.](http://arxiv.org/abs/2003.05447)
 
