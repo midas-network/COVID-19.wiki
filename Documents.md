@@ -137,6 +137,14 @@ All documents listed below have been added to a Mendeley reference library. An X
 # <a id="preprint"></a> Pre-prints & Peer-Reviewed Papers
 
 ## <a id="estimate"></a> Estimating Epidemiological Parameters
+23 March 2020 - [Gao W, Sanna M, Wen CP. Geo temporal distribution of 1,688 Chinese healthcare workers infected with COVID-19 in severe conditions, a secondary data analysis. medRxiv. March 2020:2020.03.19.20032532.](https://doi.org/10.1101/2020.03.19.20032532)
+
+23 March 2020 - [Siwiak MM, Szczesny P, Siwiak MP. From a single host to global spread. The global mobility based modelling of the COVID-19 pandemic implies higher infection and lower detection rates than current estimates. medRxiv. March 2020:2020.03.21.20040444.](https://doi.org/10.1101/2020.03.21.20040444)
+
+23 March 2020 - [Stier AJ, Berman MG, Bettencourt LMA. COVID-19 attack rate increases with city size. March 2020. http://arxiv.org/abs/2003.10376.](http://arxiv.org/abs/2003.10376)
+
+23 March 2020 - [Tao Y, Cheng P, Chen W, Wan P, Chen Y, Yuan G, Chen J, Huo D, Guan G, Sun D, Tan J, Yang G, Zeng W, Zhu C. High incidence of asymptomatic SARS-CoV-2 infection, Chongqing, China. medRxiv. March 2020:2020.03.16.20037259.](https://doi.org/10.1101/2020.03.16.20037259)
+
 20 March 2020 - [Bandoy DDR, Weimer BC. Pandemic dynamics of COVID-19 using epidemic stage, instantaneous reproductive number and pathogen genome identity (GENI) score: modeling molecular epidemiology. medRxiv. March 2020:2020.03.17.20037481.](https://doi.org/10.1101/2020.03.17.20037481)
 
 20 March 2020 - [Cereda D, Tirani M, Rovida T, Demicheli V, Ajelli M, Poletti P, Trentini R, Guzzetta G, Marziano V, Barone A, Magoni M, Deandrea S, Diurno G, Lombardo M, Faccini M, Pan A, Bruno R, Pariani E, Grasselli G, et al. The early phase of the COVID-19 outbreak in Lombardy, Italy. March 2020. http://arxiv.org/abs/2003.09320.](http://arxiv.org/abs/2003.09320)
@@ -520,6 +528,10 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="spread"></a> Spread and Possibility of Containment
+23 March 2020 - [Coelho FC, Lana RM, Cruz OG, Codeco CT, Villela D, Bastos LS, Piontti AP y, Davis JT, Vespignani A, Gomes MFC. Assessing the potential impacts of COVID-19 in Brasil: Mobility, Morbidity and Impact to the Health System. medRxiv. March 2020:2020.03.19.20039131.](https://doi.org/10.1101/2020.03.19.20039131)
+
+23 March 2020 - [Siwiak MM, Szczesny P, Siwiak MP. From a single host to global spread. The global mobility based modelling of the COVID-19 pandemic implies higher infection and lower detection rates than current estimates. medRxiv. March 2020:2020.03.21.20040444.](https://doi.org/10.1101/2020.03.21.20040444)
+
 20 March 2020 - [Liu P, Beeler P, Chakrabarty RK. COVID-19 Progression Timeline and Effectiveness of Response-to-Spread Interventions across the United States. medRxiv. March 2020:2020.03.17.20037770.](https://doi.org/10.1101/2020.03.17.20037770)
 
 19 March 2020 - [Karako K, Song P, Chen Y, Tang W. Analysis of COVID-19 infection spread in Japan based on stochastic transition model. Biosci Trends. March 2020.](https://doi.org/10.5582/bst.2020.01482)
@@ -724,6 +736,24 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="scenario"></a> Scenario Projections & Forecasting
+23 March 2020 - [Caccavo D. Chinese and Italian COVID-19 outbreaks can be correctly described by a modified SIRD model. medRxiv. March 2020:2020.03.19.20039388.](https://doi.org/10.1101/2020.03.19.20039388)
+
+23 March 2020 - [Coelho FC, Lana RM, Cruz OG, Codeco CT, Villela D, Bastos LS, Piontti AP y, Davis JT, Vespignani A, Gomes MFC. Assessing the potential impacts of COVID-19 in Brasil: Mobility, Morbidity and Impact to the Health System. medRxiv. March 2020:2020.03.19.20039131.](https://doi.org/10.1101/2020.03.19.20039131)
+
+23 March 2020 - [Deasy J, Rocheteau E, Kohler K, Stubbs DJ, Barbiero P, Liò P, Ercole A. Forecasting ultra-early intensive care strain from COVID-19 in England. medRxiv. March 2020:2020.03.19.20039057.](https://doi.org/10.1101/2020.03.19.20039057)
+
+23 March 2020 - [Siegenfeld AF, Bar-Yam Y. Eliminating COVID-19: A Community-based Analysis. March 2020. http://arxiv.org/abs/2003.10086.](http://arxiv.org/abs/2003.10086)
+
+23 March 2020 - [Siwiak MM, Szczesny P, Siwiak MP. From a single host to global spread. The global mobility based modelling of the COVID-19 pandemic implies higher infection and lower detection rates than current estimates. medRxiv. March 2020:2020.03.21.20040444.](https://doi.org/10.1101/2020.03.21.20040444)
+
+23 March 2020 - [Zareie B, Roshani A, Mansournia MA, Rasouli MA, Moradi G. A model for COVID-19 prediction in Iran based on China parameters. medRxiv. March 2020:2020.03.19.20038950.](https://doi.org/10.1101/2020.03.19.20038950)
+
+22 March 2020 - [Fong SJ, Li G, Dey N, Crespo RG, Herrera-Viedma E. Composite Monte Carlo Decision Making under High Uncertainty of Novel Coronavirus Epidemic Using Hybridized Deep Learning and Fuzzy Rule Induction. March 2020. http://arxiv.org/abs/2003.09868.](http://arxiv.org/abs/2003.09868)
+
+22 March 2020 - [Giordano G, Blanchini F, Bruno R, Colaneri P, Di Filippo A, Di Matteo A, Colaneri M, Force the CISMPT. A SIDARTHE Model of COVID-19 Epidemic in Italy. March 2020. http://arxiv.org/abs/2003.09861.](http://arxiv.org/abs/2003.09861)
+
+22 March 2020 - [Teles P. Predicting the evolution Of SARS-Covid-2 in Portugal using an adapted SIR Model previously used in South Korea for the MERS outbreak. March 2020. http://arxiv.org/abs/2003.10047.](http://arxiv.org/abs/2003.10047)
+
 21 March 2020 - [DeCaprio D, Gartner JA, Burgess T, Kothari S, Sayed S, McCall CJ. Building a COVID-19 Vulnerability Index. medRxiv. March 2020:2020.03.16.20036723.](https://doi.org/10.1101/2020.03.16.20036723)
 
 20 March 2020 - [Bannister-Tyrrell M, Meyer A, Faverjon C, Cameron A. Preliminary evidence that higher temperatures are associated with lower incidence of COVID-19, for cases reported globally up to 29th February 2020. medRxiv. March 2020:2020.03.18.20036731.](https://doi.org/10.1101/2020.03.18.20036731)
@@ -737,6 +767,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 20 March 2020 - [Russo L, Anastassopoulou C, Tsakris A, Bifulco GN, Campana EF, Toraldo G, Siettos C. Tracing DAY-ZERO and Forecasting the Fade out of the COVID-19 Outbreak in Lombardy, Italy: A Compartmental Modelling and Numerical Optimization Approach. medRxiv. March 2020:2020.03.17.20037689.](https://doi.org/10.1101/2020.03.17.20037689)
 
 20 March 2020 - [Teles P. PREDICTING THE EVOLUTION OF COVID-19 IN PORTUGAL USING AN ADAPTED SIR MODEL PREVIOUSLY USED IN SOUTH KOREA FOR THE MERS OUTBREAK. medRxiv. March 2020:2020.03.18.20038612.](https://doi.org/10.1101/2020.03.18.20038612)
+
+20 March 2020 - [Volpert V, Banerjee M, Petrovskii S. On a quarantine model of coronavirus infection and data analysis. March 2020. http://arxiv.org/abs/2003.09444.](http://arxiv.org/abs/2003.09444)
 
 19 March 2020 - [Weber A, Ianelli F, Goncalves S. Trend analysis of the COVID-19 pandemic in China and the rest of the world. March 2020. http://arxiv.org/abs/2003.09032.](http://arxiv.org/abs/2003.09032)
 
