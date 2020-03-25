@@ -137,6 +137,10 @@ All documents listed below have been added to a Mendeley reference library. An X
 # <a id="preprint"></a> Pre-prints & Peer-Reviewed Papers
 
 ## <a id="estimate"></a> Estimating Epidemiological Parameters
+24 March 2020 - (Deb S, Majumdar M. A time series method to analyze incidence pattern and estimate reproduction number of COVID-19. March 2020. http://arxiv.org/abs/2003.10655.](http://arxiv.org/abs/2003.10655)
+
+24 March 2020 - (Ma S, Zhang J, Zeng M, Yun Q, Guo W, Zheng Y, Zhao S, Wang MH, Yang Z. Epidemiological parameters of coronavirus disease 2019: a pooled analysis of publicly reported individual data of 1155 cases from seven countries. medRxiv. March 2020:2020.03.21.20040329.](https://doi.org10.1101/2020.03.21.20040329)
+
 23 March 2020 - [Gao W, Sanna M, Wen CP. Geo temporal distribution of 1,688 Chinese healthcare workers infected with COVID-19 in severe conditions, a secondary data analysis. medRxiv. March 2020:2020.03.19.20032532.](https://doi.org/10.1101/2020.03.19.20032532)
 
 23 March 2020 - [Siwiak MM, Szczesny P, Siwiak MP. From a single host to global spread. The global mobility based modelling of the COVID-19 pandemic implies higher infection and lower detection rates than current estimates. medRxiv. March 2020:2020.03.21.20040444.](https://doi.org/10.1101/2020.03.21.20040444)
@@ -528,6 +532,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="spread"></a> Spread and Possibility of Containment
+24 March 2020 - [De Salazar PM, Niehus R, Taylor A, Buckee CO, Lipsitch M. Identifying Locations with Possible Undetected Imported Severe Acute Respiratory Syndrome Coronavirus 2 Cases by Using Importation Predictions. Emerg Infect Dis. 2020;26(7). ](https://doi.org/10.3201/eid2607.200250)
+
 23 March 2020 - [Coelho FC, Lana RM, Cruz OG, Codeco CT, Villela D, Bastos LS, Piontti AP y, Davis JT, Vespignani A, Gomes MFC. Assessing the potential impacts of COVID-19 in Brasil: Mobility, Morbidity and Impact to the Health System. medRxiv. March 2020:2020.03.19.20039131.](https://doi.org/10.1101/2020.03.19.20039131)
 
 23 March 2020 - [Siwiak MM, Szczesny P, Siwiak MP. From a single host to global spread. The global mobility based modelling of the COVID-19 pandemic implies higher infection and lower detection rates than current estimates. medRxiv. March 2020:2020.03.21.20040444.](https://doi.org/10.1101/2020.03.21.20040444)
@@ -736,6 +742,24 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="scenario"></a> Scenario Projections & Forecasting
+24 March 2020 - [Banerjee A, Pasea L, Harris S, Gonzalez-Izquierdo A, Torralbo A, Shallcross L, Noursadeghi M, Pillay D, Pagel C, Wong WK, Langenberg C, Williams B, Denaxas S, Hemingway H. Estimating excess 1- year mortality from COVID-19 according to underlying conditions and age in England: a rapid analysis using NHS health records in 3.8 million adults. medRxiv. March 2020:2020.03.22.20040287.](https://doi.org/10.1101/2020.03.22.20040287)
+
+24 March 2020 - [Fong SJ, Li G, Dey N, Crespo RG, Herrera-Viedma E. Finding an Accurate Early Forecasting Model from Small Dataset: A Case of 2019-nCoV Novel Coronavirus Outbreak. Int J Interact Multimed Artif Intell. 2020;InPress(InPress):1.](https://doi.org/10.9781/ijimai.2020.02.002)
+
+24 March 2020 - [Kissler SM, Tedijanto C, Lipsitch M, Grad Y. Social distancing strategies for curbing the COVID-19 epidemic. medRxiv. March 2020:2020.03.22.20041079.](https://doi.org/10.1101/2020.03.22.20041079)
+
+24 March 2020 - [Lu J. A New, Simple Projection Model for COVID-19 Pandemic. medRxiv. March 2020:2020.03.21.20039867.](https://doi.org/10.1101/2020.03.21.20039867)
+
+24 March 2020 - [Magal P, Webb G. Predicting the number of reported and unreported cases for the COVID-19 epidemic in South Korea, Italy, France and Germany. medRxiv. March 2020:2020.03.21.20040154.](https://doi.org/10.1101/2020.03.21.20040154)
+
+24 March 2020 - [Shi P, Dong Y, Yan H, Li X, Zhao C, Liu W, He M, Tang S, Xi S. The impact of temperature and absolute humidity on the coronavirus disease 2019 (COVID-19) outbreak - evidence from China. medRxiv. March 2020:2020.03.22.20038919.](https://doi.org/10.1101/2020.03.22.20038919)
+
+24 March 2020 - [Victor AO. MATHEMATICAL PREDICTIONS FOR COVID-19 AS A GLOBAL PANDEMIC. medRxiv. March 2020:2020.03.19.20038794.](https://doi.org/10.1101/2020.03.19.20038794)
+
+24 March 2020 - [Wang H, Zhang Y, Lu S, Wang S. Tracking and forecasting milepost moments of the epidemic in the early-outbreak: framework and applications to the COVID-19. medRxiv. March 2020:2020.03.21.20040139.](https://doi.org/10.1101/2020.03.21.20040139)
+
+23 March 2020 - [Botha AE, Dednam W. A simple iterative map forecast of the COVID-19 pandemic. March 2020. http://arxiv.org/abs/2003.10532.](http://arxiv.org/abs/2003.10532)
+
 23 March 2020 - [Caccavo D. Chinese and Italian COVID-19 outbreaks can be correctly described by a modified SIRD model. medRxiv. March 2020:2020.03.19.20039388.](https://doi.org/10.1101/2020.03.19.20039388)
 
 23 March 2020 - [Coelho FC, Lana RM, Cruz OG, Codeco CT, Villela D, Bastos LS, Piontti AP y, Davis JT, Vespignani A, Gomes MFC. Assessing the potential impacts of COVID-19 in Brasil: Mobility, Morbidity and Impact to the Health System. medRxiv. March 2020:2020.03.19.20039131.](https://doi.org/10.1101/2020.03.19.20039131)
