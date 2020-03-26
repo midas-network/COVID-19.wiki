@@ -141,6 +141,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 24 March 2020 - (Ma S, Zhang J, Zeng M, Yun Q, Guo W, Zheng Y, Zhao S, Wang MH, Yang Z. Epidemiological parameters of coronavirus disease 2019: a pooled analysis of publicly reported individual data of 1155 cases from seven countries. medRxiv. March 2020:2020.03.21.20040329.](https://doi.org10.1101/2020.03.21.20040329)
 
+24 March 2020 - [Xu B, Gutierrez B, Mekaru S, Sewalk K, Goodwin L, Loskill A, Cohn EL, Hswen Y, Hill SC, Cobo MM, Zarebski AE, Li S, Wu C-H, Hulland E, Morgan JD, Wang L, O’Brien K, Scarpino SV, Brownstein JS, et al. Epidemiological data from the COVID-19 outbreak, real-time case information. Sci Data. 2020;7(1):106.](https://doi.org/10.1038/s41597-020-0448-0)
+
 23 March 2020 - [Gao W, Sanna M, Wen CP. Geo temporal distribution of 1,688 Chinese healthcare workers infected with COVID-19 in severe conditions, a secondary data analysis. medRxiv. March 2020:2020.03.19.20032532.](https://doi.org/10.1101/2020.03.19.20032532)
 
 23 March 2020 - [Siwiak MM, Szczesny P, Siwiak MP. From a single host to global spread. The global mobility based modelling of the COVID-19 pandemic implies higher infection and lower detection rates than current estimates. medRxiv. March 2020:2020.03.21.20040444.](https://doi.org/10.1101/2020.03.21.20040444)
@@ -172,6 +174,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 19 March 2020 - [Kinross P, Suetens C, Gomes Dias J, Alexakis L, Wijermans A, Colzani E, Monnet DL. Rapidly increasing cumulative incidence of coronavirus disease (COVID-19) in the European Union/European Economic Area and the United Kingdom, 1 January to 15 March 2020. Eurosurveillance. March 2020.](https://doi.org/10.2807/1560-7917.ES.2020.25.11.2000285)
 
 19 March 2020 - [Mizumoto K, Kagaya K, Zarebski A, Chowell G. Estimating the asymptomatic proportion of coronavirus disease 2019 (COVID-19) cases on board the Diamond Princess cruise ship, Yokohama, Japan, 2020. Eurosurveillance. 2020;25(10):2000180.](https://doi.org/10.2807/1560-7917.ES.2020.25.10.2000180)
+
+19 March 2020 - [Nicastri E, D’Abramo A, Faggioni G, De Santis R, Mariano A, Lepore L, Molinari F, Petralito G, Fillo S, Munzi D, Corpolongo A, Bordi L, Carletti F, Castiletti C, Colavita F, Lalle E, Bevilacqua N, Giancola ML, Scorzolini L, et al. Coronavirus disease (COVID-19) in a paucisymptomatic patient: epidemiological and clinical challenge in settings with limited community transmission, Italy, February 2020. Eurosurveillance. 2020;25(11).](https://doi.org/10.2807/1560-7917.ES.2020.25.11.2000230)
 
 19 March 2020 - [Volz E, Fu H, Wang H, Xi X, Chen W, Liu D, Chen Y, Tian M, Tan W, Zai J, Zan W, Li X, Nie Q. Genomic epidemiology of a densely sampled COVID19 outbreak in China. medRxiv. March 2020:2020.03.09.20033365.](https://doi.org/10.1101/2020.03.09.20033365)
 
@@ -532,7 +536,13 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="spread"></a> Spread and Possibility of Containment
+25 March 2020 - [Acioli PH. Diffusion as a First Model of Spread of Viral Infection. March 2020. http://arxiv.org/abs/2003.11449.](http://arxiv.org/abs/2003.11449)
+
 24 March 2020 - [De Salazar PM, Niehus R, Taylor A, Buckee CO, Lipsitch M. Identifying Locations with Possible Undetected Imported Severe Acute Respiratory Syndrome Coronavirus 2 Cases by Using Importation Predictions. Emerg Infect Dis. 2020;26(7). ](https://doi.org/10.3201/eid2607.200250)
+
+24 March 2020 - [Saire JEC, Navarro RC. What is the people posting about symptoms related to Coronavirus in Bogota, Colombia? March 2020. http://arxiv.org/abs/2003.11159.](http://arxiv.org/abs/2003.11159)
+
+23 March 2020 - [Da Candido DS, Watts A, Abade L, Kraemer MU, Pybus OG, Croda J, de Oliveira W, Khan K, Sabino EC, Faria NR. Routes for COVID-19 importation in Brazil Running title: COVID-19 importation in Brazil. J Travel Med. 2020;taaa042.](https://doi.org/10.1093/jtm/taaa042/5809508)
 
 23 March 2020 - [Coelho FC, Lana RM, Cruz OG, Codeco CT, Villela D, Bastos LS, Piontti AP y, Davis JT, Vespignani A, Gomes MFC. Assessing the potential impacts of COVID-19 in Brasil: Mobility, Morbidity and Impact to the Health System. medRxiv. March 2020:2020.03.19.20039131.](https://doi.org/10.1101/2020.03.19.20039131)
 
@@ -742,6 +752,18 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="scenario"></a> Scenario Projections & Forecasting
+25 March 2020 - [Bhattacharjee S. Statistical investigation of relationship between spread of coronavirus disease (COVID-19) and environmental factors based on study of four mostly affected places of China and five mostly affected places of Italy. March 2020. http://arxiv.org/abs/2003.11277.](http://arxiv.org/abs/2003.11277)
+
+25 March 2020 - [Giannakeas V, Bhatia D, Warkentin MT, Bogoch I, Stall NM. Estimating the maximum daily number of incident COVID-19 cases manageable by a healthcare system. medRxiv. March 2020:2020.03.25.20043711.](https://doi.org/10.1101/2020.03.25.20043711)
+
+25 March 2020 - [Kumar J, Hembram KPSS. Epidemiological study of novel coronavirus (COVID-19). March 2020. http://arxiv.org/abs/2003.11376.](http://arxiv.org/abs/2003.11376)
+
+25 March 2020 - [Sameni R. Mathematical Modeling of Epidemic Diseases; A Case Study of the COVID-19 Coronavirus. March 2020. http://arxiv.org/abs/2003.11371.](http://arxiv.org/abs/2003.11371)
+
+25 March 2020 - [Teles P. PREDICTING THE EVOLUTION OF COVID-19 IN PORTUGAL USING AN ADAPTED SIR MODEL PREVIOUSLY USED IN SOUTH KOREA FOR THE MERS OUTBREAK. medRxiv. March 2020:2020.03.18.20038612.](https://doi.org/10.1101/2020.03.18.20038612)
+
+25 March 2020 - [Toda AA. Susceptible-Infected-Recovered (SIR) Dynamics of COVID-19 and Economic Impact. March 2020. http://arxiv.org/abs/2003.11221.](http://arxiv.org/abs/2003.11221)
+
 24 March 2020 - [Banerjee A, Pasea L, Harris S, Gonzalez-Izquierdo A, Torralbo A, Shallcross L, Noursadeghi M, Pillay D, Pagel C, Wong WK, Langenberg C, Williams B, Denaxas S, Hemingway H. Estimating excess 1- year mortality from COVID-19 according to underlying conditions and age in England: a rapid analysis using NHS health records in 3.8 million adults. medRxiv. March 2020:2020.03.22.20040287.](https://doi.org/10.1101/2020.03.22.20040287)
 
 24 March 2020 - [Fong SJ, Li G, Dey N, Crespo RG, Herrera-Viedma E. Finding an Accurate Early Forecasting Model from Small Dataset: A Case of 2019-nCoV Novel Coronavirus Outbreak. Int J Interact Multimed Artif Intell. 2020;InPress(InPress):1.](https://doi.org/10.9781/ijimai.2020.02.002)
@@ -759,6 +781,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 24 March 2020 - [Wang H, Zhang Y, Lu S, Wang S. Tracking and forecasting milepost moments of the epidemic in the early-outbreak: framework and applications to the COVID-19. medRxiv. March 2020:2020.03.21.20040139.](https://doi.org/10.1101/2020.03.21.20040139)
 
 23 March 2020 - [Botha AE, Dednam W. A simple iterative map forecast of the COVID-19 pandemic. March 2020. http://arxiv.org/abs/2003.10532.](http://arxiv.org/abs/2003.10532)
+
+23 March 2020 - [Da Candido DS, Watts A, Abade L, Kraemer MU, Pybus OG, Croda J, de Oliveira W, Khan K, Sabino EC, Faria NR. Routes for COVID-19 importation in Brazil Running title: COVID-19 importation in Brazil. J Travel Med. 2020;taaa042.](https://doi.org/10.1093/jtm/taaa042/5809508)
 
 23 March 2020 - [Caccavo D. Chinese and Italian COVID-19 outbreaks can be correctly described by a modified SIRD model. medRxiv. March 2020:2020.03.19.20039388.](https://doi.org/10.1101/2020.03.19.20039388)
 
@@ -1100,6 +1124,10 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="impact"></a> Impact of Interventions
+25 March 2020 - [Zhang S, Wang Z, Chang R, Wang H, Xu C, Yu X, Tsamlag L, Dong Y, Wang H, Cai Y. COVID-19 containment: China provides important lessons for global response. Front Med. March 2020.](https://doi.org/10.1007/s11684-020-0766-9)
+
+21 March 2020 - [Zhang Z, Yao W, Wang Y, Long C, Fu X. Wuhan and Hubei COVID-19 mortality analysis reveals the critical role of timely supply of medical resources. J Infect. March 2020.](https://doi.org/10.1016/j.jinf.2020.03.018)
+
 20 March 2020 - [Nesteruk I. Comparison of the coronavirus pandemic dynamics in Europe, USA and South Korea. medRxiv. March 2020:2020.03.18.20038133.](https://doi.org/10.1101/2020.03.18.20038133)
 
 20 March 2020 - [Xie Q, Wang J, You J, Zhu S, Zhou R, Tian Z, Wu H, Lin Y, Chen W, Xiao L, Jin X, Li J, Dong J, Wu H, Zhang W, Li J, Xu X, Yin Y, Mu F, et al. Effect of large-scale testing platform in prevention and control of the COVID-19 pandemic: an empirical study with a novel numerical model. medRxiv. March 2020:2020.03.15.20036624.](https://doi.org/10.1101/2020.03.15.20036624)
