@@ -752,6 +752,8 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 
 ## <a id="scenario"></a> Scenario Projections & Forecasting
+27 March 2020 - [Ficetola GF, Rubolini D. Climate affects global patterns of COVID-19 early outbreak dynamics. medRxiv. March 2020:2020.03.23.20040501.](https://doi.org/10.1101/2020.03.23.20040501)
+
 25 March 2020 - [Bhattacharjee S. Statistical investigation of relationship between spread of coronavirus disease (COVID-19) and environmental factors based on study of four mostly affected places of China and five mostly affected places of Italy. March 2020. http://arxiv.org/abs/2003.11277.](http://arxiv.org/abs/2003.11277)
 
 25 March 2020 - [Giannakeas V, Bhatia D, Warkentin MT, Bogoch I, Stall NM. Estimating the maximum daily number of incident COVID-19 cases manageable by a healthcare system. medRxiv. March 2020:2020.03.25.20043711.](https://doi.org/10.1101/2020.03.25.20043711)
