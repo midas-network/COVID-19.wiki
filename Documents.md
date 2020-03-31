@@ -203,9 +203,9 @@ All documents listed below have been added to a Mendeley reference library. An X
 
 26 March 2020 - [Perkins A, Cavany SM, Moore SM, Oidtman RJ, Lerch A, Poterek M. Estimating unobserved SARS-CoV-2 infections in the United States. medRxiv. March 2020:2020.03.15.20036582.](https://doi.org/10.1101/2020.03.15.20036582)
 
-24 March 2020 - (Deb S, Majumdar M. A time series method to analyze incidence pattern and estimate reproduction number of COVID-19. March 2020. http://arxiv.org/abs/2003.10655.](http://arxiv.org/abs/2003.10655)
+24 March 2020 - [Deb S, Majumdar M. A time series method to analyze incidence pattern and estimate reproduction number of COVID-19. March 2020. http://arxiv.org/abs/2003.10655.](http://arxiv.org/abs/2003.10655)
 
-24 March 2020 - (Ma S, Zhang J, Zeng M, Yun Q, Guo W, Zheng Y, Zhao S, Wang MH, Yang Z. Epidemiological parameters of coronavirus disease 2019: a pooled analysis of publicly reported individual data of 1155 cases from seven countries. medRxiv. March 2020:2020.03.21.20040329.](https://doi.org10.1101/2020.03.21.20040329)
+24 March 2020 - [Ma S, Zhang J, Zeng M, Yun Q, Guo W, Zheng Y, Zhao S, Wang MH, Yang Z. Epidemiological parameters of coronavirus disease 2019: a pooled analysis of publicly reported individual data of 1155 cases from seven countries. medRxiv. March 2020:2020.03.21.20040329.](https://doi.org10.1101/2020.03.21.20040329)
 
 24 March 2020 - [Xu B, Gutierrez B, Mekaru S, Sewalk K, Goodwin L, Loskill A, Cohn EL, Hswen Y, Hill SC, Cobo MM, Zarebski AE, Li S, Wu C-H, Hulland E, Morgan JD, Wang L, O’Brien K, Scarpino SV, Brownstein JS, et al. Epidemiological data from the COVID-19 outbreak, real-time case information. Sci Data. 2020;7(1):106.](https://doi.org/10.1038/s41597-020-0448-0)
 
