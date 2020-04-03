@@ -1,4 +1,31 @@
-### Announcement: Starting 16 March 2020, only COVID-19 modeling papers will continue to be updated on this page, due to the large number of COVID-19 papers published and the availability of alternative search methods for the general body of COVID-19 literature.
+### Announcement: As of April 1, we are modifying our approach for searching and displaying publications related to COVID-19 modeling. While this is in process, this page will not be updated.  We are providing COVID-19 specific searches and pages for pre-print servers, journals, and publishers as well as databases that aggregate this information separately.  We hope to have a new and more useful system in place soon.
+
+
+
+[arXiv](https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=COVID-19&terms-0-field=title&terms-1-operator=OR&terms-1-term=SARS-CoV-2&terms-1-field=abstract&terms-3-operator=OR&terms-3-term=COVID-19&terms-3-field=abstract&terms-4-operator=OR&terms-4-term=SARS-CoV-2&terms-4-field=title&terms-5-operator=OR&terms-5-term=coronavirus&terms-5-field=title&terms-6-operator=OR&terms-6-term=coronavirus&terms-6-field=abstract&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=all_dates&date-year=&date-from_date=&date-to_date=&date-date_type=submitted_date&abstracts=show&size=200&order=-announced_date_first&source=home-covid-19)
+
+[medRxiv & bioRxiv](https://connect.biorxiv.org/relate/content/181)
+
+[The Lancet](https://www.thelancet.com/coronavirus)
+
+[New England Journal of Medicine](https://www.nejm.org/coronavirus)
+
+[JAMA](https://jamanetwork.com/journals/jama/pages/coronavirus-alert)
+
+[Science](https://www.sciencemag.org/tags/coronavirus)
+
+[Elsevier](https://www.elsevier.com/connect/coronavirus-information-center)
+
+[Oxford Academic](https://academic.oup.com/journals/pages/coronavirus)
+
+[SpringerNature](https://www.springernature.com/gp/researchers/campaigns/coronavirus)
+
+
+[WHO Publication Database](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
+
+Semantic Scholar COVID Reporter provides a resource for accessing open-access peer-reviewed publications and pre-prints on medRxiv and bioRxiv (json). They also provide a complete list of peer-reviewed publications regardless of accessibility and pre-prints on medRxiv and bioRxiv (csv). This list is updated weekly:
+- [Access the entire database here](https://pages.semanticscholar.org/coronavirus-research)
+- [Search it here](https://cord-19.apps.allenai.org)
 
 |Contents|
 | ----- |
